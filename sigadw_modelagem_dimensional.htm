@@ -1,0 +1,33 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Modelagem Star Schema</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Modelagem </span><span class="f_Heading1" style="font-style: italic;">Star Schema</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Uma implementação de DW no SigaDW geralmente acontece da seguinte maneira:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As partes interessadas definem o que querem analisar, sempre do ponto de vista de análises gerenciais e nunca operacionais. As entrevistas com as partes interessadas são guiadas pela área de TI da organização ou por consultores externos, que analisam a relevância dos indicadores pedidos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Feito todo o levantamento lógico das necessidades, o próximo passo é desenhar como será o DW, através da modelagem conhecida como </span><span class="f_CorpodoTexto" style="font-style: italic;">Star Schema</span><span class="f_CorpodoTexto"> (esquema estrela). Nesta modelagem, são definidos o que será analisado, ou seja, suas quebras e indicadores. As quebras, chamadas de dimensões, definem as entidades que serão analisadas (por exemplo: produtos, clientes, datas etc.) e os indicadores são os números.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O esquema que será apresentado pode conter informações relacionadas de áreas distintas, como financeiro, faturamento, contábil etc.. Esta é a essência de um DW. Caso o modelo contenha dados de apenas um setor da empresa, chamamos de </span><span class="f_CorpodoTexto" style="font-style: italic;">datamart, </span><span class="f_CorpodoTexto">que é uma subdivisão de </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Uma vez mapeado o modelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Star Schema</span><span class="f_CorpodoTexto">, basta definir onde estão os dados de cada dimensão e indicador. Feito isso, é necessário executar a extração, a transformação e a carga dos dados. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estes dados podem estar espalhados em vários sistemas em uma organização. São também chamados de fontes de dados, lidos de seus sistemas e armazenados em um grande banco de dados, chamado de </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto">. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este não é o banco de dados operacional, mas sim, um banco de dados que é atualizado periodicamente. Estas operações são feitas pela área de TI da organização, que detém todo o conhecimento dos sistemas e dos dados que serão ‘carregados’ para o SigaDW.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esses dados extraídos, transformados e carregados para o </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto"> são, então, usados para a geração de consultas gerenciais.</span></p>
+<p class="p_ExemploTopico" style="text-align: center;"><img src="sigadw_001.jpg" width="954" height="614" border="0" alt="sigadw_001"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essas consultas podem ser criadas tanto pelo administrador do SigaDW como pelos usuários finais.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

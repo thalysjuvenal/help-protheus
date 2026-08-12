@@ -1,0 +1,770 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Arc.Novidades</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Arc. Novidades</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"> <img src="dom.jpg" width="27" height="18" border="0" alt="dom"></span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A finalidade do Arquivo de Novidades é informar junto com a TSS </span><span class="f_CorpodoTexto" style="font-style: italic;">Tesorería de la Seguridad Social </span><span class="f_CorpodoTexto">e à DGII </span><span class="f_CorpodoTexto" style="font-style: italic;">Dirección General de Impuestos Internos </span><span class="f_CorpodoTexto">sobre as mudanças na folha de pagamento para um período específico para que sejam registrados na base de dados destas instituições. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso tenham se gerado a notificação do pagamento de SDSS e a liquidação de ISR, este processo gera novos números de referência e valores a pagar para este período para cada verba (Arquivo de Novidades SDSS e ISR)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Podem ser enviados tantos arquivos de novidades como o empregador quiera reportar.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A rotina utiliza a informação do Histórico de Acumulados considerando todos os processos e períodos de cálculo que fazem parte do mês de envio. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Pode-se gerar um único arquivo que contenha a informação mensal de vários processos.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo: </span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto" style="font-weight: bold;">Senha Folha de Pagamento (processo) &nbsp; &nbsp; &nbsp; &nbsp;Descrição &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Periodicidade</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">001  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Operacionais &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Semanal</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">002 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Administrativos &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Quinzenal</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">003 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Diretores  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Mensal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A sequencia dos registros do arquivo deve estar organizada por Filial, Senha da Folha de Pagamento, Matrícula, respeitando primeiro a ordem de trabalhadores operacionais, depois administrativos e por último os diretores.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Solicitam-se os seguintes parâmetros de entrada:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" bgcolor="#ebf0ff" style="width:192px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetros</span></p>
+</td>
+<td valign="top" width="291" bgcolor="#ebf0ff" style="width:291px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" bgcolor="#ebf0ff" style="width:192px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo</span></p>
+</td>
+<td valign="top" width="291" bgcolor="#ebf0ff" style="width:291px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comentario</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">De Filial</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard </span><span class="f_FontedaTabela" style="font-weight: bold;">Filiais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A Filial</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard </span><span class="f_FontedaTabela" style="font-weight: bold;">Filiais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">De processo</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard arquivo de </span><span class="f_FontedaTabela" style="font-weight: bold;">processo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A processo</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard arquivo de </span><span class="f_FontedaTabela" style="font-weight: bold;">processo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">De Matrícula</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard </span><span class="f_FontedaTabela" style="font-weight: bold;">empregados</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A Matrícula</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard </span><span class="f_FontedaTabela" style="font-weight: bold;">empregados</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">¿Periodo de Aplicação? (da novidade</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mes / Ano </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de Autodeterminação</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AM=Mensal, AR=Retroativa</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="192" style="width:192px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Arquivo</span></p>
+</td>
+<td valign="top" width="291" style="width:291px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Proporcionar caminho e nome do arquivo</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulta standard </span><span class="f_FontedaTabela" style="font-weight: bold;">DIR</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A partir do Processo e Periodo de Aplicação slecionam-se da tabela RG7 os registros do mes e ano proporcionado.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Ejemplo: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_ExemploTexto">Se no parâmetro de entrada </span><span class="f_ExemploTexto" style="font-weight: bold;">Periodo de Aplicação </span><span class="f_ExemploTexto">captura-se</span><span class="f_ExemploTexto" style="font-weight: bold;"> 012011</span><span class="f_ExemploTexto"> extraem-se os acumulados do mes 01, do ano = 2011 e Critério de Acumulação = 01 (definido como padrão que equivale ao acumulado mensal contábil)</span></td></tr></table></div><p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O arquivo terá este layout:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<th valign="top" width="211" bgcolor="#ebf0ff" style="width:211px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba</span></p>
+</th>
+<th valign="top" width="25" bgcolor="#ebf0ff" style="width:25px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</th>
+<th valign="top" width="23" bgcolor="#ebf0ff" style="width:23px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Req</span></p>
+</th>
+<th valign="top" width="33" bgcolor="#ebf0ff" style="width:33px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Long.</span></p>
+</th>
+<th valign="top" width="35" bgcolor="#ebf0ff" style="width:35px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Desde</span></p>
+</th>
+<th valign="top" width="32" bgcolor="#ebf0ff" style="width:32px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Hasta</span></p>
+</th>
+<th valign="top" width="241" bgcolor="#ebf0ff" style="width:241px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Observação</span></p>
+</th>
+<th valign="top" width="251" bgcolor="#ebf0ff" style="width:251px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fonte</span></p>
+</th>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="8" valign="top" width="948" bgcolor="#ebf0ff" style="width:948px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CABEÇALHO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de registro</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">E</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Constante</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Processo</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">NV</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Constante</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Chave do empregador RNC ou Cédula do empregador</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">14</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RNC ou Cédula do empregador.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Justificado à direita e preenchido com espaços em branco se &lt; 11</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela S012</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Período da novidade</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Período de aplicação da novidade, </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">formato MMAAAA</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetro de entrada</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="8" valign="top" width="948" bgcolor="#ebf0ff" style="width:948px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DETALHE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de registro</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Constante</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Chave da Folha</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Chave da folha formato 999</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do trabalhador informados</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de novidade</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IN=Receita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">SA=Saída</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">VC=Férias</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LV=Licença Voluntária</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LM=Licença maternidade</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LD=Licença por incapacidade</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">AD=Atualização de dados do trabalhador </span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Identifica-se a data inicial e final do mês capturado;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se a data da novidade estiver entre as datas obtidas, informe o prefixo correspondente;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para tabela (SRA)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">IN =Se data de ingresso;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">SA=Se data de baixa;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">AD=Se data modif.;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para Ausências</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">VC= Se data aus. do ID 0072</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LV= Se data aus. do ID 0442</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LM= Se data aus. do ID 0040 </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">LD = Se data aus. do ID 0439 o 0583</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de inicio</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">14</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme tipo de novedade:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">IN= data de Ingresso</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">SA=data de Saída</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">VC, LV, LM, LD=data de inicio de.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">AD=Atualização de Dados do trabalhador</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Formato: DDMMAAAA</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de inicio da novidade dependiendo do campo anterior</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se IN data de ingresso;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se SA &nbsp;data de baja;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se AD data modif.;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para Ausências</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se VC data inicial aus. do ID 0072</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se LV data inicial aus. do ID 0442</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se LM data inicial aus. do ID 0040 </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se LD &nbsp;data inicial aus. do ID 0439 ou 0583</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de fim</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">22</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme o tipo de novidade:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">VC, LV, LM, LD=data de inicio de</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Formato: DDMMAAAA</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de documento</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">23</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">23</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de documento do trabalhador:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">C=Cédula, N=NSS, P=Passaporte</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informar qualquer dos três campos seguintes:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Cédula ID</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Número de SS</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Passaporte</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se a Cédula de Identidad contêm informação informar </span><span class="f_FontedaTabela" style="font-weight: bold;">C</span><span class="f_FontedaTabela"> ou</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">si o Número de Seguridade Social contêm informação informar </span><span class="f_FontedaTabela" style="font-weight: bold;">N</span><span class="f_FontedaTabela">, se estes campos não contêm informação, verificar o Número de Passaporte e informar</span><span class="f_FontedaTabela" style="font-weight: bold;"> P</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Número de documento</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">24</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">48</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Número do documento. Justificado à esquerda. Sem hífen e sem caracteres especiais.</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme o campo anterior informado</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se</span><span class="f_FontedaTabela" style="font-weight: bold;"> C</span><span class="f_FontedaTabela"> informar Cédula de identidade,</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se </span><span class="f_FontedaTabela" style="font-weight: bold;">N</span><span class="f_FontedaTabela"> informar Número de Seguridade Social,</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se </span><span class="f_FontedaTabela" style="font-weight: bold;">P</span><span class="f_FontedaTabela"> informar Número de Passaporte;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nomes</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">50</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">49</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">98</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Primeiro e segundo nome do trabalhador (obrigatório para estrangeiros sem cédula)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Concatenar se Tipo de documento =</span><span class="f_FontedaTabela" style="font-weight: bold;">C </span><span class="f_FontedaTabela">não informar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Primeiro sobrenome</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">40</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">99</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">138</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Primeiro sobrenome do trabalhador (obrigatório para estrangeiros sem cédula)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Se Tipo de documento =</span><span class="f_FontedaTabela" style="font-weight: bold;">C</span><span class="f_FontedaTabela"> não informar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Segundo sobrenome</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">40</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">139</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">178</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Segundo sobrenome do trabalhador (obrigatório para estrangeiros sem cédula)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Se Tipo de documento = </span><span class="f_FontedaTabela" style="font-weight: bold;">C</span><span class="f_FontedaTabela"> não informar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sexo</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">179</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">179</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M Masculino F Feminino (validado apenas para estrangeiros sem identidade)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Se Tipo de documento =</span><span class="f_FontedaTabela" style="font-weight: bold;">C</span><span class="f_FontedaTabela"> não informar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de nascimento</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">180</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">187</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data formato DDMMAAA</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(obrigatório para estrangeiros sem cédula)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Se Tipo de documento =</span><span class="f_FontedaTabela" style="font-weight: bold;">C</span><span class="f_FontedaTabela"> não informar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário SS</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">188</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">203</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário do período aplicavel à SS, informado com zeros à esquerda com 2 decimais (formato 9999999999999.99)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL= 0019</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Contribuição Ordinária Voluntário</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">204</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">219</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Contribuição ordinária voluntaria do período realizado pela empresa ou o empregador. Informado com zeros à esquerda com 2 decimais (formato 9999999999999.99)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL = 1040</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Tendo XX correspondendo ao mês proporcionado </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário ISR</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">220</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">235</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário do período </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa se é diferente o Salário SS</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Informado com zeros à esquerda com 2 decimais (formato 9999999999999.99)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL = 0015</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Outras remunerações do trabalhador no mês aplicáveis ao ISR</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">236</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">251</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Soma de outros benefícios do período aplicaveis à ISR, obtido pelo trabalhador no mes que se informa</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Informado com zeros à esquerda com 2 decimais (formato 9999999999999.99)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL = 0443</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RNC ou Cédula do agente de retenção do ISR</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">252</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">262</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RNC ou Cédula do agente de retenção.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Justificado à direita e preenchido com espaços em branco se tem menos de 11 posições</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Deixar em branco</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Remunerações de outros empregadores</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">263</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">278</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Soma de todos os salários do período aplicaveis ao ISR obtido pelo trabalhador em outros empregadores. (Aplica-se apenas quando o empregador que informa o arquivo de autodeterminação é o agente de retenção único do trabalhador para fim de IRS. (formato 9999999999999.99)</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL = 1118</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Receitas isentas de ISR</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">279</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">294</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Receitas extraordinarias isentas de ISR recebido pelo trabalhador no período (Ex. Salário de natal, formato 9999999999999.99</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com = 0565</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saldo a favor do período</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">295</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">310</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saldo a favor disponivel para o trabalhador no período que se informa. Só para tipos de novidade IN, AD e SA. Formato 9999999999999.99</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL = 0477</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário base Infotep</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">311</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">326</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário cotizavel para INFOTEP do período (deve informarse apenas se é diferente do salário SS.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Informado com zeros à esquerda com 2 decimais.</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RG7àRG7_ACUMXX da Verba com RV_CODFOL= 1179.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de receita</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">327</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">330</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de remuneração do funcionário</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Normal =0001</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Trabalhador temporário (não fixo)=0002</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Assalariado por hora ou trabalha em tempo parcial = 0003</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não trabalhou o mês completo por várias razões = 0004</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo do trabalhador</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o trabalhador teve ausências ( SR8 entre as datas inicio e fim do mês) informar 0004</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o empregado entrou posteriormente ao inicio do mês informar 0004 (RA_ADMISSA &gt; &nbsp;data de inicio do mês)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="8" valign="top" width="948" bgcolor="#ebf0ff" style="width:948px; height:11px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SUMARIO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de registro</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; height:11px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Constante</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="211" style="width:211px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de registros</span></p>
+</td>
+<td valign="top" width="25" style="width:25px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+<td valign="top" width="23" style="width:23px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33" style="width:33px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="35" style="width:35px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7</span></p>
+</td>
+<td valign="top" width="241" style="width:241px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de registros que contêm o arquivo incluindo o cabeçalho e o sumario. Preenchido com zeros à esquerda.</span></p>
+</td>
+<td valign="top" width="251" style="width:251px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Calculado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ID de Cálculo requeridos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" bgcolor="#ebf0ff" style="width:390px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba</span></p>
+</td>
+<td valign="top" width="203" bgcolor="#ebf0ff" style="width:203px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ID de Cálculo (SRV àRV_CODFOL)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Contribuição Ordinária Voluntária</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1040</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário SS</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0019</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário ISR</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0015</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Outras remunerações do trabalhador no mês aplicavel ao ISR</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0084</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Remunerações de outros empregadores</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1118</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Receita isenta de ISR</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0544</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saldo a favor do período</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0477</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="390" style="width:390px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário base INFOTEP</span></p>
+</td>
+<td valign="top" width="203" style="width:203px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1179</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Arquivo Novidades</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Observe as perguntas disponíveis e informe-as com a ajuda do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Para confirmar clique em </span><span class="f_Topicos" style="font-weight: bold;">OK. </span><span class="f_Topicos">Visualize o inicio do processo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">O Sistema mostra a janela de geração concluída com sucesso.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

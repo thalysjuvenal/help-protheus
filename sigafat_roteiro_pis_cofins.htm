@@ -1,0 +1,165 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Roteiro Proc. Cálc. Retenção e Ap. PIS/Cofins/CSLL</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Roteiro do processo para cálculo de retenção e apuração PIS/Cofins/CSLL</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cálculo do PIS/Cofins/CSLL, o Sistema avalia as definições das alíquotas conforme a seguinte prioridade de preenchimento:</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Para Retenção</span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="sigafat_t.htm">MV_TPALPIS</a> - indica como obter a alíquota do PIS para retenção:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Apenas do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Naturezas</span><span class="f_Conttopicos">;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_Conttopicos">, ou do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Naturezas</span><span class="f_Conttopicos">, ou do parâmetro <a href="sigafat_t.htm">MV_TXCOFIN</a> (conteúdo padrão). </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema considera o primeiro percentual que estiver preenchido, nesta seqüência de prioridade.</span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="sigafat_t.htm">MV_TPALCOF</a> - Indica como obter a alíquota da Cofins para retenção:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Apenas do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Naturezas</span><span class="f_Conttopicos">;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Ou do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_Conttopicos">, ou do </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Naturezas</span><span class="f_Conttopicos">, ou do parâmetro <a href="sigafat_t.htm">MV_TXCOFIN</a> (conteúdo padrão). </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema considera o primeiro percentual que estiver preenchido, nesta seqüência de prioridade.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Para cálculo da CSLL, o Sistema avalia as configurações conforme a seguinte prioridade</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_Topicos"> - percentuais definidos pelo campo </span><span class="f_Topicos" style="font-weight: bold;">Percentual CSLL</span><span class="f_Topicos">.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Cadastro de Naturezas Financeiras</span><span class="f_Topicos"> - percentuais definidos para a natureza financeira.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Se os percentuais referentes à CSLL estiverem zerados, nestes dois cadastros, </span><span class="f_Conttopicos" style="font-weight: bold;">o Sistema não calcula a CSLL</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Para Apuração de PIS/Cofins</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_Topicos"> - Percentuais definidos nos campos Percentual Cofins e Percentual PIS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos"> - Percentuais definidos pelos parâmetros </span><span class="f_Topicos" style="font-weight: bold;"><a href="sigafat_t.htm">MV_TXPIS</a></span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;"><a href="sigafat_t.htm">MV_TXCOFIN</a></span><span class="f_Topicos">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Exemplo de configuração do cálculo da Cofins/PIS/CSLL</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Parâmetros Utilizados:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_t.htm">MV_TXPIS</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_t.htm">MV_TXCOFIN</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_v.htm">MV_VRETCOF</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_v.htm">MV_VRETPIS</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_v.htm">MV_VRETCSL</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_r.htm">MV_RTIPFIN</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_d.htm">MV_DEDBPIS</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_d.htm">MV_DEDBCOF</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_t.htm">MV_TPALPIS</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos"><a href="sigafat_t.htm">MV_TPALCOF</a></span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Campos utilizados</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Produto</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Informe os percentuais de Cofins, PIS ou CSLL, de acordo com a operação da nota fiscal e se o produto calcula ou não impostos para retenção.</span></p>
+<p class="p_CorpodoTexto"><span class="f_Exemplo">Campos</span><span class="f_CorpodoTexto" style="font-weight: bold; text-decoration: underline;">:</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_PCOFINS - </span><span class="f_CorpodoTexto">Percentual Cofins;</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_PPIS -</span><span class="f_CorpodoTexto">P</span><span class="f_CorpodoTexto">ercentual PIS;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_PCSLL - </span><span class="f_CorpodoTexto">P</span><span class="f_CorpodoTexto">ercentual CSLL;</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_PIS - </span><span class="f_CorpodoTexto">Calcula PIS;</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_COFINS - </span><span class="f_CorpodoTexto">Calcula Cofins;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">B1_CSLL - </span><span class="f_CorpodoTexto">Calcula CSLL</span><span class="f_CorpodoTexto" style="font-weight: bold;">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de TES </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efeito de crédito/débito do PIS/Cofins, configure estes campos:</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Campos:</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Calcula PIS/Cofins</span><span class="f_CorpodoTexto"> - </span><span class="f_CorpodoTexto" style="font-weight: bold;">F4_PISCOF</span><span class="f_CorpodoTexto">; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Credita PIS/Cofins</span><span class="f_CorpodoTexto"> - </span><span class="f_CorpodoTexto" style="font-weight: bold;">F4_PISCRED</span><span class="f_CorpodoTexto">;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cálculo correto do custo de entrada, configure corretamente estes campos:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cred. PIS/COF</span><span class="f_CorpodoTexto"> - </span><span class="f_CorpodoTexto" style="font-weight: bold;">F4_PISCRED</span><span class="f_CorpodoTexto">, informe se o imposto será creditado ou debitado e </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Atu. Estoque</span><span class="f_CorpodoTexto"> - </span><span class="f_CorpodoTexto" style="font-weight: bold;">F4_ESTOQUE</span><span class="f_CorpodoTexto"> com </span><span class="f_CorpodoTexto" style="font-weight: bold;">Sim</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Naturezas </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Informe a retenção/cálculo dos tributos (PIS, Cofins e CSLL) no módulo Financeiro.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Campos:</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span><span class="f_CorpodoTexto"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ED_CALCCOF</span><span class="f_CorpodoTexto"> - Calcula; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ED_CALCCSL - </span><span class="f_CorpodoTexto">Calcula CSLL;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ED_PERCCOF - </span><span class="f_CorpodoTexto">Percentual</span><span class="f_CorpodoTexto"> Cofins;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ED_PERCPIS - </span><span class="f_CorpodoTexto">P</span><span class="f_CorpodoTexto">ercentual PIS;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">ED_PERCCSL- </span><span class="f_CorpodoTexto"> Percentual CSLL</span><span class="f_CorpodoTexto" style="font-weight: bold;">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É obrigatorio informar a natureza financeira no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro Cliente</span><span class="f_CorpodoTexto">. Para o fornecedor, pode-se informar a natureza financeira no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro de Fornecedores</span><span class="f_CorpodoTexto"> ou na digitação do </span><span class="f_CorpodoTexto" style="font-weight: bold;">Documento de Entrada.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Fornecedor</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Define-se quem retem os tributos na entrada da nota fiscal.</span></p>
+<p class="p_CorpodoTexto"><span class="f_Exemplo">Campos</span><span class="f_CorpodoTexto" style="font-weight: bold;">: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A2_RECPIS - </span><span class="f_CorpodoTexto">Recolhe PIS;</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A2_RECCOFI - </span><span class="f_CorpodoTexto">Recolhe Cofins;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A2_RECCSLL -</span><span class="f_CorpodoTexto">Recolhe CSLL.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se estes campos estiverem configurados com </span><span class="f_CorpodoTexto" style="font-weight: bold;">Sim</span><span class="f_CorpodoTexto">, significa que o fornecedor recolheu os tributos, assim, não serão gerados títulos dos impostos no módulo Financeiro. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste caso, o Sistema não verifica as configurações da natureza financeira e do produto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se estes campos estiverem configurados com </span><span class="f_CorpodoTexto" style="font-weight: bold;">Não</span><span class="f_CorpodoTexto">, significa que a empresa deve recolher os tributos, assim, no módulo Financeiro, são gerados títulos do tipo </span><span class="f_CorpodoTexto" style="font-weight: bold;">TX</span><span class="f_CorpodoTexto"> com base na configuração do </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">Naturezas</span><span class="f_CorpodoTexto"> (para retenção dos tributos) e no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro de TES</span><span class="f_CorpodoTexto"> (para apuração do PIS/Cofins), respeitando a quantidade de parcelas definido pela condição de pagamento.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Clientes</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Definição em três campos para o cálculo de PIS, Cofins e CSLL da nota fiscal de saída, considerando os cadastros de natureza financeira, produto e TES.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Campos:</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A1_RECPIS - </span><span class="f_CorpodoTexto">Calcula PIS;</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A1_RECCOFI - </span><span class="f_CorpodoTexto">Calcula Cofins;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">A1_RECCSLL</span><span class="f_CorpodoTexto"> - Calcula CSLL.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estes campos são preenchidos com:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Sim</span><span class="f_CorpodoTexto"> - Títulos de abatimento (CF-, CS- e PI-) a favor do cliente, relativos aos valores de cada um dos tributos, indicando que o próprio cliente irá recolhê-los.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Não</span><span class="f_CorpodoTexto"> - Sem geração de título de abatimento, indicando que o cliente não recolhe os tributos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As configurações sobre o cálculo de PIS, Cofins e CSLL, nos Cadastros de Clientes e Fornecedores, são utilizadas no cálculo da retenção destes tributos, não afetando suas apurações.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Documento de Entrada </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao registrar o documento fiscal de entrada, os valores do PIS, Cofins e CSLL são visualizados na pasta </span><span class="f_CorpodoTexto" style="font-weight: bold;">Impostos</span><span class="f_CorpodoTexto">. Nela, o Sistema demonstra o </span><span class="f_CorpodoTexto" style="font-weight: bold;">Código, Descrição, Base do Imposto, Alíquota e Valor</span><span class="f_CorpodoTexto">, sendo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" bgcolor="#efeff8" style="width:73%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código</span></p>
+</td>
+<td valign="top" width="48%" bgcolor="#efeff8" style="width:48%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Referente a</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" style="width:73%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PIS</span></p>
+</td>
+<td valign="top" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Retenção do PIS</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" style="width:73%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">COF</span></p>
+</td>
+<td valign="top" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Retenção da Cofins</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" style="width:73%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PS2</span></p>
+</td>
+<td valign="top" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Apuração do PIS</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" style="width:73%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CF2</span></p>
+</td>
+<td valign="top" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Apuração da Cofins</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="73%" style="width:73%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CSLL</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Esta informação será apresentada se foram criados os campos </span><span class="f_FontedaTabela" style="font-weight: bold;">D1_VALIMP4, D1_BASIMP4 e D1_ALQIMP4.</span></p>
+</td>
+<td valign="top" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Retenção da CSLL</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Necessária a atualização do repositório do Microsiga Protheus®.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A retenção ocorre no documento de entrada e na implantação manual de um título a pagar, diferenciando-se somente pelos parâmetros de cálculo dos tributos:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Títulos a Pagar</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Na implantação de um título a pagar, o cálculo e a retenção ocorrem quando a natureza financeira indica o cálculo dos tributos e o fornecedor não os recolhe.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Documento de Entrada</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">No documento de entrada, o cálculo do tributo ocorre, utilizando-se o TES e o produto, conforme o exemplo descrito. A retenção também ocorre quando a natureza financeira indica o cálculo do tributo e o fornecedor não faz o recolhimento.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Note que a diferença está no cálculo e não na retenção dos tributos.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Apuração de Impostos no módulo Financeiro </span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">FINA375 - antiga Apuração de IRRF</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">A rotina </span><span class="f_Conttopicos" style="font-weight: bold;">Apuração de Impostos</span><span class="f_Conttopicos">, no módulo Financeiro, atende a apuração de valores de PIS, Cofins e CSLL e a geração de títulos de impostos quando os valores retidos no período forem menores que os valores mínimos de apuração. A rotina Apura IRRF, PIS, Cofins e CSLL.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Para apuração dos valores mínimos de recolhimento dos impostos PIS, Cofins, CSLL, na retenção conjunta (código de retenção 5952), será aplicado o somatório dos impostos dividido pela média simples dos valores contidos nos parâmetros </span><span class="f_Conttopicos" style="font-weight: bold;"><a href="sigafat_v.htm">MV_VRETPIS</a>, <a href="sigafat_v.htm">MV_VRETCOF</a> e <a href="sigafat_v.htm">MV_VRETCSL</a></span><span class="f_Conttopicos">, de acordo com a </span><span class="f_Conttopicos" style="font-weight: bold;">MP 135</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">No caso da aplicação do código de retenção 5952 para os impostos, estes serão gerados separadamente (um titulo para PIS, um título para Cofins e outro para CSLL). Neste caso, devem conter o mesmo código de retenção e serão agrupados na geração da DIRF ou impressão da DARF.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Na implantação de uma </span><span class="f_ExemploTexto" style="font-weight: bold;">DP</span><span class="f_ExemploTexto">, o valor de PIS é inferior ao mínimo de apuração, R$ 10,00 atual, portanto, não há geração do titulo de PIS.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Observe porém que se, no período de apuração aplicado a essa rotina, os valores de retenção de PIS forem maiores que o mínimo de retenção, haverá geração do titulo de PIS.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Vencimento dos títulos de PIS, Cofins e CSLL no Contas a Receber</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A gravação das datas de vencimento dos títulos de PIS, Cofins e CSLL, gerados pelo contas a receber na forma de títulos de abatimento (CS-, CF- e PI-), são iguais às datas de vencimento do título principal.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Gera Pré-Matrícula</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Gera Pré-Matrícula</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina irá gerar uma pré-matrícula para o próximo período letivo de todos os alunos de um determinado curso, gerando boletos de matrícula, quando necessário.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que os títulos sejam gerados, é necessário observar o campo "Cobra Matrícula?” no <a href="acaa110.htm" target="_top" class="weblink">Cadastro de Cursos Vigentes</a>, em que:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">quando o conteúdo estiver preenchido com “1=Sim”, o sistema gera o boleto de matrícula do aluno;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">quando o conteúdo do campo for preenchido com “2=Não”, o sistema não gera o boleto da primeira parcela como matrícula, mas como mensalidade, quando a rotina "<a href="acaa680.htm" target="_top" class="weblink">Geração de Boletos</a>" for executada.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Visando a otimizar o processamento desta rotina e a facilitar o controle das disciplinas obrigatórias e optativas que serão associadas ao aluno, ou seja, agilizar a pré-matrícula, a matrícula ou a promoção do aluno para todas ou algumas disciplinas da grade de aulas do curso, a pergunta "Promoção conforme grade curr:" deve ser tratada da seguinte forma:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">quando o conteúdo estiver preenchido com “Sim”, o sistema irá considerar todas as disciplinas obrigatórias e optativas do curso. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">quando o conteúdo do campo for preenchido com “Não”, o sistema irá considerar somente as disciplinas obrigatórias do curso.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 14px;"><span class="f_CorpodoTexto">Se já há subturma cadastrada em períodos anteriores, o aluno será promovido automaticamente para a mesma subturma do próximo período letivo. Se ele não possui subturma cadastrada anteriormente e no próximo período letivo possui subturma na grade de aulas, ao realizar a promoção será exibida a tela para o usuário informar a subturma de destino.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 14px;"><span class="f_CorpodoTexto">A seleção da subturma de destino valerá para todos os alunos da turma conforme o filtro, ou seja, ao selecionar a subturma para o próximo período, os alunos da turma serão alocados na mesma subturma.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para gerar uma pré-matrícula:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de manutenção de Gera Pré-Matrícula, será apresentada uma janela com a descrição da rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Pressione o botão "Parâmetros".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será apresentada a tela de parametrização da rotina.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Os parâmetros desta rotina possuem preenchimento auto-explicativo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">O sistema apresenta novamente a tela de descrição da rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Confirme, por meio do botão "OK", para que o sistema inicie o processamento de geração das pré-matrículas.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

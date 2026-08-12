@@ -1,0 +1,69 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Elaborar Fórmulas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Elaborando Fórmulas" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Elaborar Fórmulas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As fórmulas utilizadas devem obrigatoriamente ser escritas em sintaxe AdvPL para que o Sistema possa interpretá-las.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para elaborar fórmulas:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Indicação de um campo de outro arquivo</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Fórmula:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">SE1-&gt;E1_Valor = valor da moeda 1 do arquivo SE1- Arquivo de Títulos a Receber.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Operação entre campos ou partes fixas (alfanumérica)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Utilizado para montar um dado com a junção de informações que estão em campos diferentes ou com uma parte considerada fixa. Seu complemento é referenciado pelo nome de um campo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Fórmulas:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">CONTA CONTÁBIL = SA1-&gt;A1_CONTA + SE1-&gt; E1_NATUREZ</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">HISTÓRICO = “Referente a pagamento de duplicata” + SE1-&gt;E1_NUM</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Operações matemáticas, com e sem condição, são utilizadas na obtenção de um valor representado em vários campos, assim como uma informação cujas fórmulas matemáticas devem ser aplicadas sobre um determinado campo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Fórmulas:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">PREÇO DE VENDA =</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">IIF(DAY(Dbase)=15,B1_PRV2*0,10,B1_PRV1)</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">TOTAL DE COMISSÃO PAGA A UM TÍTULO =</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">(SE1-&gt;E1_COMIS1+SE1-&gt;E1_COMIS2+SE1-&gt;E1_COMIS3+ SE1-&gt;E1_COMIS4 + SE1-&gt;COMIS5)</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Operação com a </span><span class="f_Conttopicos" style="font-style: italic;">UserFunction</span><span class="f_Conttopicos"> e campos do Sistema.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Aplicação Prática</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Utilização do campo</span><span class="f_CorpodoTexto"> </span><span class="f_CorpodoTexto" style="font-weight: bold;">Fórmula Prazo</span><span class="f_CorpodoTexto"> do cadastro</span><span class="f_CorpodoTexto"> de produtos para criar uma </span><span class="f_CorpodoTexto" style="font-style: italic;">UserFunction</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Crie uma </span><span class="f_Topicos" style="font-style: italic;">userfunction</span><span class="f_Topicos"> para o cálculo do prazo de entrega. Exemplo:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">UserFunction</span><span class="f_Conttopicos"> FORMPRZ()</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Return</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No </span><span class="f_Topicos" style="font-weight: bold;">Cadastro de Fórmulas</span><span class="f_Topicos">,</span><span class="f_Topicos"> é necessário associar uma </span><span class="f_Topicos" style="font-style: italic;">userfunction</span><span class="f_Topicos"> a uma fórmula para o cálculo do prazo de entrega:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="366" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="32%" bgcolor="#efeff8" style="width:32%; background-color:#efeff8; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código</span></p>
+</td>
+<td valign="middle" width="68%" bgcolor="#ffffff" style="width:68%; background-color:#ffffff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="32%" bgcolor="#efeff8" style="width:32%; background-color:#efeff8; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="68%" style="width:68%; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula prazo de entrega</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="32%" bgcolor="#efeff8" style="width:32%; background-color:#efeff8; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula</span></p>
+</td>
+<td valign="middle" width="68%" style="width:68%; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">EXECBLOCK("FORMPRZ",.F.,.F.)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Nesse momento, a </span><span class="f_Conttopicos" style="font-style: italic;">userfunction</span><span class="f_Conttopicos"> é executada para teste (validação). Se apresentar alguma inconsistência, o sistema não permite a gravação da fórmula.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Após o cadastramento da fórmula, é necessário alterar a </span><span class="f_Topicos" style="font-style: italic;">userfunction</span><span class="f_Topicos"> para definir a forma do cálculo do prazo de entrega. E</span><span class="f_CorpodoTexto">xemplo:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">UserFunction</span><span class="f_Conttopicos"> FORMPRZ()</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">// O prazo de entrega mínimo válido para cada 100 peças é o período informado no</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">// campo </span><span class="f_Conttopicos" style="font-weight: bold;">Entrega </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Return Max((QUANTIDADE/100)*SB1-&gt;B1_PE,SB1-&gt;B1_PE)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Informe no campo </span><span class="f_Topicos" style="font-weight: bold;">Prazo Entrega </span><span class="f_Topicos">o código</span><span class="f_Topicos"> da fórmula cadastrada, neste caso "001".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">A variável </span><span class="f_Topicos" style="font-weight: bold;">QUANTIDADE </span><span class="f_Topicos">utilizada no exemplo da </span><span class="f_Topicos" style="font-style: italic; font-weight: bold;">UserFunction</span><span class="f_Topicos" style="font-weight: bold;"> FORMPRZ() </span><span class="f_Topicos">existirá na execução da função criada e associada à fórmula do prazo.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

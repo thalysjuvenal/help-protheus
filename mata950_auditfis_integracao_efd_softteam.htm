@@ -1,0 +1,160 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Auditfis - Integração EFD Softteam</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">AUDITFIS - Integração EFD SOFTTEAM</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina permite que sejam gerados os arquivos para a integração com o Sistema de validação do SPED Fiscal da SOFTTEAM. A geração desses arquivos é feita a partir de um arquivo ini, o AUDITFIS.ini.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Serão processadas as movimentações do período informado e gerados os arquivos no formato estabelecido no </span><span class="f_CorpodoTexto" style="font-style: italic;">layout</span><span class="f_CorpodoTexto"> publicado pela SOFTTEAM.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="1" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A quem se destina</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Às empresas que tenham interesse em transmitir as informações fiscais para o sistema da SOFTTEAM, a fim de validá-las.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objetivo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Compartilhamento de informações fiscais com o sistema da SOFTTEAM.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Versão do leiaute contemplada </span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0.16</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Tipos de registros gerados</span></p>
+<div style="text-align: justify; text-indent: -24px; padding: 0px 0px 0px 0px; margin: 4px 0px 8px 72px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom44.gif" width="26" height="21" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O </span><span class="f_FontedaTabela" style="font-style: italic;">layout</span><span class="f_FontedaTabela"> está organizado em arquivos no formato de texto, no qual cada tipo de registro é gerado em um arquivo diferente. Os nomes dos arquivos serão gerados com a seguinte estrutura: </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">AAMMEEEEFFFF.XX, onde:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">AA = Dois últimos dígitos do ano;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">MM = Número do mês;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">EEEE = Empresa (com 2 zeros a esquerda, pois no ambiente Microsiga Protheus® a empresa é identificada por 2 caracteres)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">FFFF = Filial (com 2 zeros a esquerda, pois no ambiente Microsiga Protheus® a filial é identificada por 2 caracteres)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">XX = Número do registro estabelecido pelo </span><span class="f_FontedaTabela" style="font-style: italic;">layout</span><span class="f_FontedaTabela">.</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 75 - Produtos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de produtos (SB1).</span></p>
+<div style="text-align: justify; text-indent: -24px; padding: 0px 0px 0px 0px; margin: 4px 0px 8px 72px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom44.gif" width="26" height="21" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para a correta geração do Registro 75 – (Produto) é preciso que o Sistema contemple o campo </span><span class="f_FontedaTabela" style="font-weight: bold;">Data da Vigência do Produto</span><span class="f_FontedaTabela">, no </span><span class="f_FontedaTabela" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_FontedaTabela">, e que este seja preenchido antes de gerar os arquivos. Caso não seja criado, o Sistema considerará o campo </span><span class="f_FontedaTabela" style="font-weight: bold;">Data do Consumo Inicial</span><span class="f_FontedaTabela">, também presente no </span><span class="f_FontedaTabela" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_FontedaTabela"> e usado anteriormente, para compor as informações.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 140 – Unidades De Medida</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de unidades de medida (SAH).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 180 - Fatores De Conversão De Unidades</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de produtos (SB1).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 150 - Natureza De Operação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de TES (SF4).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 801 - Clientes / Fornecedores (Participantes)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de Clientes (SA1) e Fornecedores (SA2).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 160 – Informações Complementares Do Documento Fiscal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são obtidas do cadastro de Informações Complementares (CCE).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 170 - Cadastro De Informações Complementares</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse registro é gerado a partir das observações e lançamentos de apuração dos documentos fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 301 - Notas Fiscais - Mestre Saídas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto por todos os modelos de notas fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 303 - Notas Fiscais - Itens Saídas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto por todos os modelos de notas fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 310 - Notas Fiscais - Mestre Entrada</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto por todos os modelos de notas fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 311 - Notas Fiscais - Itens Entrada</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto por todos os modelos de notas fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 190 - Compl. Nota Fiscal - Informações Complementares</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse registro é gerado a partir dos complementos dos documentos fiscais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 191 - Compl. Nota Fiscal - Processos Referenciados</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Processos Referenciados (CDG).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 193 - Compl. Nota Fiscal - Documento Referenciado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Documentos Referenciados (CDD).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 194 - Compl. Nota Fiscal - Cupom Fiscal Referenciado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Cupons Referenciados (CDE).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 195 - Compl. Nota Fiscal - Local Da Coleta E Entrega</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Local de Coleta/Entrega (CDF).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 196 - Documento De Arrecadação Referenciado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Guia de Recolhimento Referenciado (CDC).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 200 - Compl. Nota Fiscal – Fatura</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir dos arquivos de Títulos (SE1 e SE2), sendo considerados os títulos gerados a partir das Notas Fiscais dentro de período da escrituração.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 201 - Compl. Nota Fiscal - Parcelas Da Fatura</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir dos arquivos de Títulos (SE1 e SE2), sendo considerados os títulos gerados a partir das Notas Fiscais dentro de período da escrituração.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 305 - Complemento Nota Fiscal De Serviços – Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais conjugadas (ISS+ICMS).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 306 - Complemento Nota Fiscal De Serviços – Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais conjugadas (ISS+ICMS).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 110M - Complemento Nota Fiscal De Agua Canalizada – Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir dos arquivos de Itens de Nota Fiscal (SD1 e SD2), e é composto de notas fiscais de tipo ‘S’ (serviço).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 110I - Complemento Nota Fiscal De Água Canalizada – Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais do seguinte modelo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Fornecimento de Água, Modelo 29.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 120M - Complemento Nota Fiscal De Gás Canalizado – Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais do seguinte modelo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Fornecimento de Água, Modelo 29.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 120I - Complemento Nota Fiscal Gás Canalizado – Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais do seguinte modelo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal Consumo de Gás, Modelo 28.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 130M - Complemento Nota Fiscal De Energia Elétrica – Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais do seguinte modelo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal/Conta de Energia Elétrica, Modelo 6.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 130I - Complemento Nota Fiscal De Energia Elétrica – Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais dos seguintes modelos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal/Conta de Energia Elétrica, Modelo 6.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 100M - Complemento Nota Fiscal De Comunicação/Telecomunicação – Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais dos seguintes modelos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Serviço de Comunicação, Modelo 21;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Serviço de Telecomunicação, Modelo 22.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 100I - Complemento Nota Fiscal De Comunicação/Telecomunicação – Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal, e é composto de notas fiscais dos seguintes modelos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Serviço de Comunicação, Modelo 21;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Serviço de Telecomunicação, Modelo 22.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 250 - Compl. Nota Fiscal - Observações Do Documento Fiscal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Lançamentos do Documento Fiscal do Documento (CDA).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 251 - Compl. Nota Fiscal - Outras Obrigações Tributárias, Ajustes E Informações De Valores Provenientes De Documento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Lançamentos do Documento Fiscal do Documento (CDA) e Cadastro de Lançamentos Apuração do ICMS (CC6).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 210 - Compl. Nota Fiscal - Operações Com Combustíveis (Transporte)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Combustíveis (CD6).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 211 - Compl. Do Item Da Nota Fiscal - Armazenamento De Combustíveis</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Combustíveis (CD6).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 220 - Compl. Do Item Da Nota Fiscal – Medicamentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Medicamentos (CD7).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 230 - Compl. Do Item Da Nota Fiscal - Armas De Fogo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Armas de Fogo (CD8).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 240 - Compl. Do Item Da Nota Fiscal - Veículos Novos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Veículos Automotores (CD9).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 85 - Complemento De Nota Fiscal – Exportação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Exportação (CDL).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 90 - Complemento Nota Fiscal De Importação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Complementos de Importação (CD5).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 260 - Compl. Nota Fiscal – Transportes</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do livro fiscal somente se existir integração com o TMS, e é composto de notas fiscais dos seguintes modelos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Nota Fiscal de Serviço de Transporte, Modelo 7.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Conhecimento de Transporte Rodoviário, Modelo 8.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Conhecimento de Transporte Aquaviário, Modelo 9.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Conhecimento de Transporte Aéreo, Modelo 10.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Conhecimento de Transporte Ferroviário, Modelo 11.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 74 – Inventário</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este regisão obtidas das Tabelas SB1 (Produtos), SB6 (Saldo em poder de Terceiros) e SB9 (Saldos Iniciais).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Histórico</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 91 – Histórico de Participantes</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Histórico de Alterações (AIF).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 92 - Histórico de Produtos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Histórico de Alterações (AIF).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cupom Fiscal</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 60A – Cupom Fiscal - Analítico</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir dos arquivos de Cupom Fiscal (SFI/SLG).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 60E – Cupom Fiscal - Máquina</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Cupom Fiscal (SLG).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 60I – Cupom Fiscal - Itens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir dos arquivos de Cupom Fiscal e Livros Fiscais (SFI/SLG/SFT).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro tipo 60M – Cupom Fiscal - Mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro é gerado a partir do arquivo de Cupom Fiscal (SFI).</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

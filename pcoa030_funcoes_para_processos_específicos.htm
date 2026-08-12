@@ -1,0 +1,48 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Funções específicas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Funções para processos específicos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando o cliente necessitar ou tiver, por exemplo, uma rotina de gravação de títulos a pagar específica, e esta rotina precisa alimentar os saldos do sistema Planejamento e Controle Orçamentário (PCO), este processo deverá ser cadastrado e configurado nos processos do PCO. Porém o programa específico também deverá estar preparado com as funções de integração com os lançamentos do PCO.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estas funções executam a chamada da gravação dos lançamentos permitindo assim que o cliente faça integrações de rotinas específicas do controle orçamentário.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir temos a sintaxe das funções:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">PcoIniLan ([Código do Processo])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Função responsável pela inicialização da gravação dos lançamentos do orçamento. Deverá sempre ser chamada antes da gravação do processo e antes da Transação (Begin Transaction).</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">PcoDetLan ([Código do Processo], [Item do Processo], [Nome do Programa], [Exclusão])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Função responsável pela chamada do ponto de lançamento durante a gravação. Esta função executa a macro execução do ponto de lançamento no registro de origem, gerando assim o lançamento do controle orçamentário. Tratando-se de exclusão, o parâmetro |Exclusão deverá ser preenchido como .T. e a função deverá ser chamada antes da exclusão (dbDelete()) do registro origem.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">PcoFinLan ([Código do Processo])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Função responsável pela finalização da gravação dos lançamentos do orçamento. Deverá sempre ser chamada após a gravação do processo e após a Transação (End Transaction).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo de utilização das funções (MATA110 - Solicitação de Compras):</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//³ Inicializa a gravacao dos lancamentos do SIGAPCO ³</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoIniLan("000051")</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Begin Transaction</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">…</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">…</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">End Transaction</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//³ Finaliza a gravacao dos lancamentos do SIGAPCO ³</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoFinLan("000051")</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após a gravação do Item na alteração ou inclusão :</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//³ Grava os lancamentos nas contas orcamentarias SIGAPCO ³</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoDetLan("000051","01","MATA110")</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>D.S.R.</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">D.S.R. - Descanso Semanal Remunerado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Desconto do DSR é realizado quando o funcionário deixou de cumprir integralmente o horário de trabalho durante a semana, sem justificativa legal e/ou perdão da empresa em relação à faltas, atrasos e saídas durante o expediente. O sistema possui diversos mecanismos para calcular o Desconto de DSR.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Eventos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todos os eventos apresentam o campo Desc. DSR, no qual o usuário poderá definir se o evento cadastrado será considerado na base do cálculo do Desconto de DSR. Geralmente, compreende eventos de faltas, atrasos e saídas durante o expediente.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tabela de Arredondamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A Tabela de Arredondamento apresenta a opção de Desconto de DSR para que sejam definidas faixas de valores que irão determinar a quantidade do desconto a ser realizado. Por exemplo, se o funcionário apresentou 9 horas de faltas/atrasos num período pode-se definir que, na ocorrência de 0,01 a 999,99, a quantidade a ser descontada seja de 7,20 horas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Devem ser verificados os seguintes parâmetros:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pona110_parametros.htm">MV_LIMDSR</a></span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O padrão do sistema é calcular o Desconto de DSR a cada ocorrência de DSR independente do período de apuração do mesmo, de forma que, na hipótese em que esse período seja mensal e um funcionário tenha realizado faltas/atrasos em cada semana, pode-se obter 1 desconto por ocorrência, dependendo dos valores fixados na tabela de arredondamento. Com a utilização desse parâmetro pode ser determinado que seja gerado o Desconto de DSR por período de apuração. Confome exemplo sugerido, será obtido um único desconto no mês.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pona110_parametros.htm">MV_DSRPROP</a></span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O padrão do sistema é o uso da Tabela de Arredondamentos para o cálculo do Desconto de DSR. Como alternativa, foi criado este parâmetro para limitar o desconto de horas até o total de horas realizadas em 1 (um) dia de trabalho normal. Assim, não será utilizada a tabela de arredondamento para cálculo de Desconto de DSR.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Abonos/Justificativas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As horas de faltas, atrasos e saídas constituem a base de horas para calcular o Desconto de DSR.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Para determinar que algumas faltas/atrasos não façam parte dessa base deve-se:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Criar um ou mais motivos de abonos em Motivo Abono / Justif., &nbsp;visto que, o campo </span><span class="f_Topicos" style="font-weight: bold;">Abona DSR</span><span class="f_Topicos"> possua o conteúdo </span><span class="f_Topicos" style="font-weight: bold;">Sim</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Abonar as horas de faltas, atrasos e saída no expediente com os motivos criados.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>SIENRO</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">SIENRO - Sistema de Entrada de Notas Fiscais - RO</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite a geração do arquivo pré-formatado para a importação do SIEN o qual trata exclusivamente das informações referentes às Notas Fiscais de Produtos Primários.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="1" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A quem se destina</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A todas as empresas de Rondônia que efetuarem compras de produtos primários com origem no estado, para fins de comercialização e/ou industrialização.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objetivo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Gerar arquivo magnético pré-formatado para a importação do Sistema de Entrada de Notas Fiscais - SIEN</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Competência</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estadual – Rondônia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prazo de entrega</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Anual</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SIEN</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Versão do aplicativo contemplada pelo Microsiga Protheus®</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5.1.1.3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Onde encontrar</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="http://www.sefin.ro.gov.br/" target="_blank" class="weblink">http://www.sefin.ro.gov.br/</a></span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Legislação Contemplada</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Resolução Conjunta nº 04/2002/CRE/SEFIN</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Tipos de Registros Gerados</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Registro Único - Notas Fiscais</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Cada registro refere-se a uma Nota Fiscal.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom45.gif" width="27" height="22" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para que o SIEN seja gerado corretamente, será necessário o preenchimento com a sigla RO no endereço, do Cadastro de Fornecedores.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A sigla do Estado do Fornecedor da Nota Fiscal deve ser o mesmo da sigla do estado da empresa usuária do Sistema.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Lcto Despesas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Lcto Despesas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem por objetivo lançar as despesas fixas na ficha do paciente afim de que estas também sejam consideradas como despesas a serem faturadas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As despesas fixas são lançadas na ficha de atendimento do paciente através de um lançamento automático que é feito pela combinação do convênio e o tipo de acomodação, em <a href="hspahaa8.htm" target="_top" class="weblink">"Lançamentos Automáticos".</a></span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao informar na ficha de atendimento um leito que possua o tipo de acomodação e o plano do paciente compatíveis com a regra do lançamento automático, serão lançadas as despesas de taxas e diárias na pasta</span><span class="f_CorpodoTexto"> "Despesas Fixas", localizadas no atendimento: </span><span class="f_CorpodoTexto">internação; Pronto Atendimento; Posto e Centro Cirúrgico.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estas despesas ainda não são consideradas para o faturamento, pois podem haver despesas informadas na regra que não serão cobradas para o paciente. Por isso, é necessário marcar somente as que serão cobradas e executar esta rotina (Atualização de Despesas Fixas) para a confirmação do lançamento das despesas fixas na conta do paciente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Observe que as despesas que estavam na </span><span class="f_CorpodoTexto">pasta "Despesas Fixas" e foram marcadas e atualizadas, agora não são mais apresentadas nesta pasta, e sim apresentadas na pasta "Taxas e Diárias", já que neste momento elas são consideradas como despesas a serem faturadas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A atualização das despesas pode ser feita nas guias que ainda estão no atendimento, como também pode ser feita nas guias que estão em processo de auditoria de contas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao realizar o schedule das despesas fixas, verifique se o "Tipo de Guia" que está lançada na ficha de atendimento aceita o lançamento de despesas de Taxas e Diárias, pois este é um fator que impede o faturamento das despesas fixas.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela"> </span><span class="f_FontedaTabela" style="font-weight: bold;">Importante </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A atualização das despesas fixas também pode ser feita automaticamente através do schedule de um horário para atualização das guias. Esta &nbsp;atualização é feita diariamente pelo sistema através do parâmetro "<a href="sigahsp_parametros_h.htm" class="weblink">MV_HORINDF</a>". Nesse parâmetro, deve ser informado o horário a ser realizado a atualização destas despesas, não necessitando executar esta rotina de atualização.</span></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cadastrar despesas fixas é necessário que já estejam preparadas as seguintes rotinas:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 31px;"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_CorpodoTexto"><a href="hspahaa8.htm" target="_top" class="weblink">Lançamento Automático</a>/ <a href="hspm24pa.htm" target="_top" class="weblink">Pronto Atendimento/</a> <a href="hspm24ai.htm" target="_top" class="weblink">Atendimento de Internação/</a> <a href="hspahm30.htm" target="_top" class="weblink">Posto de Enfermagem/</a> <a href="hspahp12.htm" target="_top" class="weblink">Auditoria de Contas</a>.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas relacionadas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações do cadastro de despesas fixas serão utilizadas pelas seguintes rotinas:</span></p>
+<p class="p_CorpodoTexto"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_CorpodoTexto"><a href="hspahp12.htm" target="_top" class="weblink">Auditoria de Contas</a></span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar uma atualização de despesas fixas: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos"> Ao acessar a rotina o sistema apresenta a seguinte pergunta "Deseja atualizar as despesas fixas?"</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos"> Ao confirmar o sistema atualizará as despesas fixas e fará com que elas sejam lançadas da pasta "Despesas Fixas" para a pasta "Taxas/ Diárias"</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Observe o(s) registro(s) de atendimento que possuem despesas fixas e as veja na pasta "Taxas e Diárias".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">A partir deste momento a despesa fixa passa a ser considerada como uma despesa a faturar.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

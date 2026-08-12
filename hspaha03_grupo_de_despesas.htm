@@ -1,0 +1,80 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Grupo de despesas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1"> Grupo de Despesas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A função de um grupo de despesas é classificar as despesas de taxas/diárias, procedimentos e produtos (materiais e medicamentos) segundo suas características comuns, como por exemplo, suas finalidades ou áreas de aplicação.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando as despesas de taxas/ diárias, procedimentos e produtos estão reunidas em grupos, é mais prático selecioná-los nas operações de processamentos, como por exemplo, a geração de fatura para os convênios, geração de consultas e emissão de relatórios. Basta informar um grupo ou intervalo de grupos, para que todas as despesas, neles contidas, sejam consideradas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Outra vantagem da classificação de despesas, é a possibilidade da organização dos dados de relatórios, das quebras e de totalização por grupos de despesas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O objetivo desta rotina é criar os grupos de despesas, atribuindo-lhes código e descrição. Uma vez que os grupos são cadastrados, quando uma nova taxa/diária, procedimento ou produto for incluído, será possível selecionar a qual grupo pertencem. Assim, nas rotinas que possuem parametrização por grupo de despesas, basta que seja informado um intervalo de grupos para que sejam consideradas todas as despesas por eles classificadas.</span></p>
+<p style="border-color: #4b4e79; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; padding: 5px 5px 5px 5px; margin: 14px -5px 14px 33px;"><span style="font-size: 9pt; font-weight: bold; color: #4b4e79;">Quando utilizar esta rotina</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os grupos de despesas podem ser incluídos a qualquer momento, quando uma nova classe de despesas de taxas/diárias, procedimentos &nbsp;ou produtos (materiais e medicamentos) com características semelhantes, for detectada.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O relatório <a href="hspahrc6.htm" target="_top" class="weblink">Descritivo da Fatura</a>, também, permite apresentar os materiais e medicamentos especiais separados dos demais itens. Para isto, o usuário precisa criar um grupo de despesas de materiais e medicamentos especiais nesta rotina e vinculá-lo ao produto, através do campo “Grp Despesas”, localizado em <a href="hspaha53.htm" target="_top" class="weblink">Produto</a> no cadastro da Farmácia.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="border-color: #4b4e79; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; padding: 5px 5px 5px 5px; margin: 14px -5px 14px 33px;"><span style="font-size: 9pt; font-weight: bold; color: #4b4e79;">Rotinas Relacionadas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações do cadastro de Grupos de despesas serão utilizadas pelas seguintes rotinas:</span></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"><a href="hspaha28.htm" target="_top" class="weblink">Cadastro de Procedimentos</a> / <a href="hspaha21.htm" target="_top" class="weblink">Cadastro de Taxas e Diárias</a> / <a href="hspaha53.htm" target="_top" class="weblink">Cadastro de Produtos</a></span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de Grupos de Despesas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="50%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="36%" bgcolor="#efeff8" style="width:36%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cód. Grupo Despesas:</span></p>
+</td>
+<td valign="middle" width="64%" style="width:64%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="36%" bgcolor="#efeff8" style="width:36%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição:</span></p>
+</td>
+<td valign="middle" width="64%" style="width:64%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Taxas de Internação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="36%" bgcolor="#efeff8" style="width:36%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estatística:</span></p>
+</td>
+<td valign="middle" width="64%" style="width:64%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 48px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_ImageCaption"> </span><span class="f_FontedaTabela" style="font-weight: bold;">Dica:</span></p>
+<p class="p_Importante"><span class="f_Importante">O campo "Estatística", atualmente, é apenas informativo; está reservado para futuras implementações do Gestão Hospitalar.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar a inclusão de um grupo de despesas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Na janela de Manutenção de Grupo de Despesas, selecione a opção "Incluir".</span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">O Sistema apresenta a tela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Preencha os dados conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Confira os dados e confirme.</span></td></tr></table></div><p style="border-color: #4b4e79; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; padding: 5px 5px 5px 5px; margin: 14px -5px 14px 33px;"><span style="font-size: 9pt; font-weight: bold; color: #4b4e79;">Exclusão do grupo de despesas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se houver algum procedimento vinculado ao grupo de despesas, não será possível exclui-lo.</span></p>
+<p style="text-align: justify; margin: 0px 0px 0px 35px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p style="text-align: justify; margin: 13px 0px 0px 37px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p style="margin: 13px 0px 0px 0px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

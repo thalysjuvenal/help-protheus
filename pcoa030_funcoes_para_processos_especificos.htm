@@ -1,0 +1,55 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="pcoa030.htm?pcoa030_funcoes_para_processos_especificos.htm"; }
+else { parent.lazysync('pcoa030_funcoes_para_processos_especificos.htm'); }
+//-->
+</script>
+   <title>Fun&#231;&#245;es espec&#237;ficas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Fun&ccedil;&otilde;es para processos espec&iacute;ficos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando o cliente necessitar ou tiver, por exemplo, uma rotina de grava&ccedil;&atilde;o de t&iacute;tulos a pagar espec&iacute;fica, e esta rotina precisa alimentar os saldos do sistema Planejamento e Controle Or&ccedil;ament&aacute;rio (PCO), este processo dever&aacute; ser cadastrado e configurado nos processos do PCO. Por&eacute;m o programa espec&iacute;fico tamb&eacute;m dever&aacute; estar preparado com as fun&ccedil;&otilde;es de integra&ccedil;&atilde;o com os lan&ccedil;amentos do PCO.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estas fun&ccedil;&otilde;es executam a chamada da grava&ccedil;&atilde;o dos lan&ccedil;amentos permitindo assim que o cliente fa&ccedil;a integra&ccedil;&otilde;es de rotinas espec&iacute;ficas do controle or&ccedil;ament&aacute;rio.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir temos a sintaxe das fun&ccedil;&otilde;es:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">PcoIniLan ([C&oacute;digo do Processo])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Fun&ccedil;&atilde;o respons&aacute;vel pela inicializa&ccedil;&atilde;o da grava&ccedil;&atilde;o dos lan&ccedil;amentos do or&ccedil;amento. Dever&aacute; sempre ser chamada antes da grava&ccedil;&atilde;o do processo e antes da Transa&ccedil;&atilde;o (Begin Transaction).</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">PcoDetLan ([C&oacute;digo do Processo], [Item do Processo], [Nome do Programa], [Exclus&atilde;o])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Fun&ccedil;&atilde;o respons&aacute;vel pela chamada do ponto de lan&ccedil;amento durante a grava&ccedil;&atilde;o. Esta fun&ccedil;&atilde;o executa a macro execu&ccedil;&atilde;o do ponto de lan&ccedil;amento no registro de origem, gerando assim o lan&ccedil;amento do controle or&ccedil;ament&aacute;rio. Tratando-se de exclus&atilde;o, o par&acirc;metro |Exclus&atilde;o dever&aacute; ser preenchido como .T. e a fun&ccedil;&atilde;o dever&aacute; ser chamada antes da exclus&atilde;o (dbDelete()) do registro origem.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">PcoFinLan ([C&oacute;digo do Processo])</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Fun&ccedil;&atilde;o respons&aacute;vel pela finaliza&ccedil;&atilde;o da grava&ccedil;&atilde;o dos lan&ccedil;amentos do or&ccedil;amento. Dever&aacute; sempre ser chamada ap&oacute;s a grava&ccedil;&atilde;o do processo e ap&oacute;s a Transa&ccedil;&atilde;o (End Transaction).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo de utiliza&ccedil;&atilde;o das fun&ccedil;&otilde;es (MATA110 - Solicita&ccedil;&atilde;o de Compras):</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Uacute;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&iquest;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&sup3; Inicializa a gravacao dos lancamentos do SIGAPCO &sup3;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Agrave;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Ugrave;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoIniLan(&quot;000051&quot;)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Begin Transaction</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">…</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">…</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">End Transaction</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Uacute;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&iquest;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&sup3; Finaliza a gravacao dos lancamentos do SIGAPCO &sup3;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Agrave;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Ugrave;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoFinLan(&quot;000051&quot;)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ap&oacute;s a grava&ccedil;&atilde;o do Item na altera&ccedil;&atilde;o ou inclus&atilde;o :</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Uacute;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&iquest;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&sup3; Grava os lancamentos nas contas orcamentarias SIGAPCO &sup3;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">//&Agrave;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Auml;&Ugrave;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PcoDetLan(&quot;000051&quot;,&quot;01&quot;,&quot;MATA110&quot;)</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

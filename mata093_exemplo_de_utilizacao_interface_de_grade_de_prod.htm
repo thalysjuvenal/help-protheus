@@ -1,0 +1,515 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Exemplo de utilização</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Exemplo de utilização</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Configuração do cadastro de família de produtos para a utilização do configurador de produto em conjunto com o recurso de grade de produtos.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Roteiro de utilização:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Considere a necessidade de gerar automaticamente os códigos dos produtos para todas as combinações da família de produtos </span><span class="f_CorpodoTexto" style="font-weight: bold;">Meia</span><span class="f_CorpodoTexto">, com as características de tipo, material, cor e tamanho, sendo as duas últimas formadoras da grade de produtos. Esse exemplo demonstra como utilizar a interface de grade no configurador de produtos.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No ambiente Configurador, rotina </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">, configure o conteúdo do parâmetro </span><span class="f_Topicos" style="font-weight: bold;">MV_GRADE</span><span class="f_Topicos"> para </span><span class="f_Topicos" style="font-weight: bold;">T</span><span class="f_Topicos"> (habilitado).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Em seguida, no ambiente Controle e Planejamento de Produção ou Estoque e Custos, em </span><span class="f_Topicos" style="font-weight: bold;">Família Produtos</span><span class="f_Topicos">, cadastre uma nova família de produtos com as seguintes características:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Cabeçalho:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conteúdo</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Máscara</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">@!</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Disp. p/ Uso</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cód. Padrão</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" bgcolor="#ebf0ff" style="width:35%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo Pad.</span></p>
+</td>
+<td valign="middle" width="105" style="width:105px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Itens das características:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0001</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0002</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0003</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">004</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ID. Fórmula</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TIPO</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MATERIAL</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">COR</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Característ.</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da meia</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Material da meia</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cor da meia</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho da meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Máscara</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">@!</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">@!</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">@!</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">@!</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da Meia</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Material da Meia</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cor da Meia</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho da Meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Secundário</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Secundário</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Secundário</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Secundário</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Interf. Grade</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Grade Linha</span></p>
+</td>
+<td valign="middle" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Grade Coluna</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Para definir, manualmente, as características da família de produto </span><span class="f_Topicos" style="font-weight: bold;">MEIA</span><span class="f_Topicos">, em </span><span class="f_Topicos" style="font-weight: bold;">Codificação</span><span class="f_Topicos">, posicione sobre cada item e cadastre os seguintes dados:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Características do tipo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#ebf0ff" style="width:34%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cod. Caract.</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ET</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SC</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#ebf0ff" style="width:34%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esporte</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Social</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#ebf0ff" style="width:34%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descr. (prd)</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esporte</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Social</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#ebf0ff" style="width:34%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Características do material:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" bgcolor="#ebf0ff" style="width:25%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cod. Caract.</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AL</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SE</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MX</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" bgcolor="#ebf0ff" style="width:25%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Algodão</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Seda</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mix ALG/POL</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" bgcolor="#ebf0ff" style="width:25%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descr. (prd)</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Algodão</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Seda</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mix ALG/POL</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" bgcolor="#ebf0ff" style="width:25%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Características da cor:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cod. Caract.</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AZ</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BR</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MR</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PT</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esporte</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Branca</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Marrom</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Preta</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descr. (prd)</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esporte</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Branca</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Marrom</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Preta</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="top" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Características do tamanho:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#ebf0ff" style="width:30%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cod. Caract.</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#ebf0ff" style="width:30%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho 01</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho 02</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho 03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#ebf0ff" style="width:30%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descr. (prd)</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 01</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 02</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#ebf0ff" style="width:30%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Para definir os dados padrões da família de produto </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Dados Padrões</span><span class="f_Topicos"> disponível no menu da rotina &nbsp;e informe as seguintes características:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descr. (prd)</span></p>
+</td>
+<td valign="middle" width="51%" style="width:51%; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="51%" style="width:51%; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Unidade</span></p>
+</td>
+<td valign="middle" width="51%" style="width:51%; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">UN</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Armazém Pad.</span></p>
+</td>
+<td valign="middle" width="51%" style="width:51%; border-color : #ebeae6 #aca899 #aca899 #ebeae6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Na seqüência, altere a família de produto </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos">, disponibilizando-a para uso. Para isso, configure o campo </span><span class="f_Topicos" style="font-weight: bold;">Dias p/Uso</span><span class="f_Topicos"> com </span><span class="f_Topicos" style="font-weight: bold;">Sim</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Para verificar todas as combinações possíveis para a família de produto </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos">, execute a opção </span><span class="f_Topicos" style="font-weight: bold;">Gera Autom</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será apresentada a janela </span><span class="f_Conttopicos" style="font-weight: bold;">Configurador de Produtos - Gera Autom</span><span class="f_Conttopicos">, exibindo todas as combinações possíveis para a família do produto </span><span class="f_Conttopicos" style="font-weight: bold;">Meia</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-weight: bold;">Exemplos:</span><span class="f_Conttopicos"> MEIAETALAZ01, MEIAETALBR02, MEIAETSEAZ03 etc.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Selecione os códigos desejados e clique em </span><span class="f_Topicos" style="font-weight: bold;">Ok</span><span class="f_Topicos">, para confirmar a geração automática dos produtos.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">Selecione as combinações desejadas para a família de produtos </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos"> e clique em </span><span class="f_Topicos" style="font-weight: bold;">Ok</span><span class="f_Topicos">, para confirmar a geração automática.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Serão gerados os códigos de produto para família de produtos </span><span class="f_Conttopicos" style="font-weight: bold;">Meia</span><span class="f_Conttopicos"> conforme a seleção.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">8.</span></td><td><span class="f_Topicos">O processo de geração de códigos de produtos, para todas as combinações da família </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos">, não é obrigatório, pois o código inteligente pode ser gerado na primeira utilização das rotinas. Porém, quando utilizada a interface de grade, é desejável que, nesse momento, sejam gerados os códigos inteligentes com características padrões da família do produto, o que agiliza o preenchimento automático desses campos. Dessa forma, conforme o exemplo descrito no tópico 4, se o código inteligente for gerado previamente, os campos </span><span class="f_Topicos" style="font-weight: bold;">Descr., Tipo, Unidade</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Armazém Pad</span><span class="f_Topicos">. serão automaticamente preenchidos.</span></td></tr></table></div><p class="p_CorpodoTexto" style="margin: 11px 0px 11px 38px;"><span class="f_CorpodoTexto">A seguir, observe o tratamento, quando os códigos dos produtos não são gerados automaticamente em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Configurador de Produtos</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo prático, quando os códigos dos inteligentes não são gerados previamente</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Ordem de Produção</span><span class="f_Topicos">, foi registrada uma ordem de produção para o produto da família </span><span class="f_Topicos" style="font-weight: bold;">Meia</span><span class="f_Topicos"> com os seguintes dados:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Número da OP</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Seqüência</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Produto</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MEIA</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Ao informar o código do produto, são exibidas suas características comuns. Nesse exemplo, é apresentada uma nova janela com características </span><span class="f_Topicos" style="font-weight: bold;">TIPO</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">MATERIAL</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Para cada característica do produto, foram selecionados seus detalhes/itens.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Exemplos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="48%" bgcolor="#ebf0ff" style="width:48%; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cód. Caract.</span></p>
+</td>
+<td valign="middle" width="52%" bgcolor="#ebf0ff" style="width:52%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ET</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esporte</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SC</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Social</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Material da meia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="48%" bgcolor="#ebf0ff" style="width:48%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cód. Caract.</span></p>
+</td>
+<td valign="top" width="52%" bgcolor="#ebf0ff" style="width:52%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AL</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Algodão</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SE</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Seda</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MX</span></p>
+</td>
+<td valign="middle" width="52%" style="width:52%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Os demais campos são preenchidos normalmente, porém, no preenchimento do campo </span><span class="f_Topicos" style="font-weight: bold;">Quantidade</span><span class="f_Topicos">, será exibida uma nova janela para a seleção das características de grade e suas quantidades.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cor/Tamanho</span></p>
+</td>
+<td valign="top" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 01</span></p>
+</td>
+<td valign="top" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 02</span></p>
+</td>
+<td valign="top" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TAM 03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Azul</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Branca</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">25,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Marrom</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">40,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="24%" bgcolor="#ebf0ff" style="width:24%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Preta</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+<td valign="middle" width="26%" style="width:26%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">00,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Como não foram gerados automaticamente os códigos dos produtos pela rotina </span><span class="f_Topicos" style="font-weight: bold;">Config. Produtos</span><span class="f_Topicos">, ao confirmar a quantidade por cor x tamanho (grade) pela primeira vez, será exibida uma mensagem para a inclusão do item no cadastro de produtos (inclusão do código inteligente).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Neste caso, os campos padrões como </span><span class="f_Topicos" style="font-weight: bold;">Armazém</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Unid. Medida</span><span class="f_Topicos"> não foram preenchidos automaticamente, pois ao selecionar o item a ser produzido, ele não existia no cadastro de produtos, uma vez que não houve a geração prévia da configuração padrão.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Assim, para dar continuidade a inclusão da ordem de produção, retorne ao campo </span><span class="f_Conttopicos" style="font-weight: bold;">Produto</span><span class="f_Conttopicos"> e digite novamente o código com todas as suas características.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">Se os códigos dos produtos já estivessem previamente cadastrados, o processo de inclusão da ordem de produção seria mais rápido e fácil, pois ao informar a família do produto na OP, os campos padrões seriam preenchidos automaticamente e não seria necessário incluir item a item.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

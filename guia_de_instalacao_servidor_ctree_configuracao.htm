@@ -1,0 +1,35 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Configuração do Servidor cTree®</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Configuração do Servidor cTree</span><span class="f_Heading1" style="font-size: 9pt; vertical-align: super;">®</span><span class="f_Heading1"> para o Protheus</span><span class="f_Heading1" style="font-size: 9pt; vertical-align: super;">®</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para utilização adequado do Ctree Server é necessário alterar o arquivo de configuração do Protheus Server </span><span class="f_CorpodoTexto" style="font-weight: bold;">AppServer.ini</span><span class="f_CorpodoTexto"> com as seguintes seções e chaves.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. Finalize o </span><span class="f_Topicos" style="font-weight: bold;">Protheus Server</span><span class="f_Topicos">. Para alterar o arquivo de configuração do </span><span class="f_Topicos" style="font-weight: bold;">AppServer.ini</span><span class="f_Topicos">, o Protheus Server </span><span class="f_Topicos" style="font-weight: bold;">não</span><span class="f_Topicos"> deve estar em execução. </span></p>
+<p class="p_Topicos"><span class="f_Topicos">2. Inclua no arquivo de configuração AppServer.ini: </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">[GENERAL] </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">ctreemode=server </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">[ctreeserver] </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">ctuserid=ADMIN ctuserpass=ADMIN </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">ctservername=FAIRCOMS@ip_do_servidor </span></p>
+<p class="p_Topicos"><span class="f_Topicos">3. Na chave </span><span class="f_Topicos" style="font-weight: bold;">CTSERVERNAME</span><span class="f_Topicos">, no lugar de IP_do_servidor, deve ser colocado o IP do servidor em que o CtreeServer está sendo executado. Exemplo:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">[CTREESERVER] </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">CTSERVERNAME=FAIRCOMS@183.34.63.01 </span></p>
+
+</td></tr></table>
+
+</body>
+</html>

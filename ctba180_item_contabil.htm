@@ -1,0 +1,101 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Item Contábil</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Item Contábil</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina efetua o cadastro dos itens contábeis e pode ser visualizada no formato tradicional ou em estrutura de árvore.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Principais campos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Item Contab.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica qual o código do Item Contábil. O tamanho de um Item Contábil pode variar entre 9 e 20 caracteres. O tamanho padrão é de 9 caracteres, sendo que para alterá-lo basta utilizar o módulo Configurador. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Classe</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica a classe contábil do Item Contábil, sendo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1 = Sintética: Itens Contábeis Totalizadores dos Itens Analíticos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2 = Analítica: Itens Contábeis que recebem os valores dos lançamentos contábeis.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Ao contrário das Contas Contábeis, nas quais a classe Sintética precisa existir para a emissão dos Demonstrativos Contábeis, essa regra não se aplica para os Itens Contábeis. Porém, recomenda-se que os Itens sejam cadastrados da mesma forma que um Plano de Contas (em níveis Analíticos e Sintéticos).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cond. Normal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a classificação do item contábil &nbsp;e pode ser 0 = Nenhum, 1 = Receita e 2 = Despesa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Desc. Moeda1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a Nomenclatura do Item Contábil na Moeda 01. O módulo contabilidade gerencial permite que a descrição do Item Contábil seja cadastrada nas demais moedas. Para tal, coloque em uso o respectivo campo, por exemplo, a descrição na Moeda 3 utilizará o campo CTD_DESC03).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Item Bloq</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica se o Item Contábil está ou não bloqueado para os lançamentos contábeis. Se o Item Contábil for bloqueado, nenhum lançamento contábil poderá ser feito com esse Item.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se não for especificada data de bloqueio, o Item Contábil é considerado bloqueado para qualquer data. Para bloquear as datas, coloque em uso os campos </span><span class="f_FontedaTabela" style="font-weight: bold;">CTD_DTBLIN</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">CTD_DTBLFI</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Dt. Ini. Exist. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica qual a Data de Início de Existência para este Item Contábil. Não são permitidos lançamentos contábeis que utilizam esse Item e possuam datas anteriores a esta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Item L/P</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica o Item Contábil de Apuração de Resultado. Nesse Item Contábil é informado que os valores apurados de lucros e perdas, são lançados &nbsp;durante o processamento da rotina especificada. O Sistema preenche automaticamente esse campo com o mesmo conteúdo do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Item</span><span class="f_CorpodoTexto"> </span><span class="f_CorpodoTexto" style="font-weight: bold;">Contab.</span><span class="f_CorpodoTexto"> Se esse campo não for preenchido, a rotina Apuração de Resultado não considera esse Item Contábil para efeito de cálculo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tecle &lt;F3&gt; para selecionar um Item Contábil já cadastrado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Item Ponte</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica o Item Contábil Ponte de Apuração de Resultado. Se informado, esse Item é utilizado como contra-partida do lançamento contábil de Apuração &nbsp;de Resultado, deixando, dessa forma intactos os saldos do Item Contábil no qual se apurou a diferença. Se esse campo não for preenchido, a rotina de Apuração de Resultado não considera esse Item para efeito de lançamentos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tecle &lt;F3&gt; para selecionar um Item Contábil já cadastrado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Conf.Livros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse é o elo entre o cadastro Configuração de Livros e o Item Contábil. Informe nesse campo a qual/quais livro(s) pertence esse Item Contábil. Separe os códigos dos Livros por “/”. Exemplo: 001/003/004</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao informar em um relatório, se é desejável obter o livro 001, esse Item Contábil aparece neste livro. Entretanto, quando for informado o livro 002, esse Item não aparecerá.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Item Superior</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual é o Item Contábil superior ao que está sendo cadastrado (dentro da hierarquia dos Itens Contábeis). Esse Item Contábil é utilizado para calcular os valores dos saldos nos Itens Contábeis superiores.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tecle &lt;F3&gt; para selecionar um Item Contábil já cadastrado que será o Item Superior.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Esse campo não precisa ser preenchido quando não existem Itens Contábeis sintéticos no Plano de Itens Contábeis.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cód. Red. Bem</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica um </span><span class="f_CorpodoTexto" style="font-weight: bold;">apelido</span><span class="f_CorpodoTexto"> para o Item Contábil, que pode conter letras ou números e que pode ser utilizado, para facilitar a digitação dos lançamentos contábeis.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o código reduzido de sua empresa for menor que o sugerido pelo Sistema, altere no módulo Configurador o tamanho desse campo</span><span class="f_FontedaTabela" style="font-weight: bold;">CTD_RES</span><span class="f_FontedaTabela"> antes de iniciar o cadastramento dos Itens Contábeis.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para utilizar o Código Reduzido de uma entidade, configure o parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_REDUZID</span><span class="f_FontedaTabela">. Ao configurar esse parâmetro com </span><span class="f_FontedaTabela" style="font-weight: bold;">S</span><span class="f_FontedaTabela">, o Sistema passa a considerar que a digitação de qualquer entidade contábil será feita pelo seu código reduzido. Se o parâmetro for mantido com </span><span class="f_FontedaTabela" style="font-weight: bold;">N</span><span class="f_FontedaTabela">, a digitação de qualquer código reduzido deve ser precedido de * (asterisco). Ao digitar o código reduzido, o Sistema o converte automaticamente para a entidade original. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Todo e qualquer lançamento é gravado com os códigos das entidades originais.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cnt. Reg. Niv1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a Contra-Regra de Nível 1, isto é, a regra de amarração que será utilizada durante o Lançamento Contábil. A Contra-Regra Nível 1 é a ligação entre uma entidade qualquer (nesse caso o Item Contábil) e a Conta Contábil. Este é um recurso que poderá ser utilizado para evitar que Itens Contábeis sejam lançados com Contas Contábeis erradas, por exemplo. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cnt .Reg. Niv2</span><span class="f_CorpodoTexto">: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a Contra-Regra de Nível 2, isso é, a regra de amarração que será utilizada durante o Lançamento Contábil. A Contra-Regra Nível 2 é a ligação entre uma entidade qualquer (neste caso o Item Contábil) e os Centros de Custo. Esse é um recurso que pode ser &nbsp;utilizado para evitar que Itens Contábeis sejam lançados em Centros de Custo errados, por exemplo. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Regra Nível 3</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a regra de amarração será utilizada durante o Lançamento Contábil. A Regra Nível 3 é a ligação entre uma entidade qualquer, nesse caso o Item Contábil e a Classe de Valor. Esse é um recurso que poder ser utilizado para evitar que Itens Contábeis sejam lançados em Classes de Valores erradas, por exemplo. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para mais detalhes, consulte a rotina <a href="ctba250.htm" target="_top" class="weblink">Amarrações</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cl. Vlr. Obrig.</span><span class="f_CorpodoTexto">: indica a obrigatoriedade de informar a classe de valor. Ao selecionar </span><span class="f_CorpodoTexto" style="font-weight: bold;">S</span><span class="f_CorpodoTexto"> para</span><span class="f_CorpodoTexto" style="font-weight: bold;"> </span><span class="f_CorpodoTexto">esse campo, no momento de efetuar o lançamento contábil, o Sistema não grava os dados do lançamento contábil, enquanto a classe de valor não for informada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Ac. Cl. Valor.: </span><span class="f_CorpodoTexto">indica que a classe de valor pode ser informada ao efetuar um lançamento contábil com esse item contábil. Ao selecionar </span><span class="f_CorpodoTexto" style="font-weight: bold;">N</span><span class="f_CorpodoTexto"> para este campo, no momento de efetuar o lançamento contábil, o Sistema não permite informar a classe de valor.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

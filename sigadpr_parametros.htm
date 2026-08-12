@@ -1,0 +1,101 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Parâmetros</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if (location.search.lastIndexOf("toc=0")<=0) {
+  if (parent.frames.length==0) { parent.location.href="sigadpr.htm?sigadpr_parametros.htm"; }
+  else { parent.lazysync('sigadpr_parametros.htm'); }
+}
+//-->
+</script>
+<script type="text/javascript" src="highlight.js"></script></head>
+<body style="margin: 0px 0px 0px 0px; background: #FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table width="100%" border="0" cellspacing="0" cellpadding="5"><tr valign="top"><td align="left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Parâmetros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Protheus pode utilizar em suas rotinas configurações padronizadas ou específicas, chamadas de parâmetros.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Um parâmetro é uma variável que atua como elemento chave na execução de determinados processamentos. De acordo com seu conteúdo é possível obter diferentes resultados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as variáveis são iniciadas pelo prefixo </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_ </span><span class="f_CorpodoTexto">e agem sobre diversas operações no sistema, como por exemplo, a variável </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_ESTADO </span><span class="f_CorpodoTexto">que identifica a sigla do Estado da empresa usuária do sistema, para efeito de cálculo do ICMS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O módulo TOTVS Desenvolvedor de Proudutos utiliza alguns parâmetros que são comuns a outros ambientes do sistema. Caso estes sejam alterados, o novo conteúdo será considerado para os demais ambientes. Alguns parâmetros são apenas configurações genéricas, como a moeda padrão da empresa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Veja a seguir a relação dos parâmetros específicos do ambiente TOTVS Desenvolvedor de Produtos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="97%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Parâmetro</span></p>
+</td>
+<td valign="top" width="612" bgcolor="#efeff8" style="width:612px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Conteúdo Padrão</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_INTDPR</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se a integração existente é com o Datasul ou com o Protheus ou se não existe integração.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 </span><span class="f_Topicos">– </span><span class="f_FontedaTabela">Não Integra;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 </span><span class="f_Topicos">–</span><span class="f_FontedaTabela"> Protheus;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 </span><span class="f_Topicos">– </span><span class="f_FontedaTabela">Datasul.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_DPRHIST</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim – indica que é possível manter o histórico da versão, impossibilitando o reversionamento de uma versão já liberada para a engenharia.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_DPRLIST</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim – indica que é necessário que o</span><span class="f_FontedaTabela" style="font-style: italic;"> check-list</span><span class="f_FontedaTabela"> de critérios da versão tenha sido efetuado para que ela possa ser aprovada/liberada.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_DPRESTR</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o intervalo que será sugerido para o código dos componentes.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_DPROPER</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o intervalo que será sugerido para o código das operações.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">MV_DPRPROT</span></p>
+</td>
+<td valign="top" width="612" style="width:612px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o código do Produto Protótipo, sugerido sempre na criação de Produto Desenvolvido.</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

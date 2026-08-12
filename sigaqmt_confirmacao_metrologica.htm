@@ -1,0 +1,74 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Confirmação Metrológica</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Confirmação Metrológica</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Avalia se o instrumento está apto a ser aplicado no processo ao qual ele se relaciona, através da avaliação e comparação dos erros encontrados durante sua calibração, perante os erros máximos toleráveis no processo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A confirmação metrológica é composta por três critérios:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Critério de Exatidão</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se existir a precisão do instrumento no Cadastro de Instrumentos. Valida o desvio encontrado perante a precisão ou tolerância do instrumento.</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_exatidao1.jpg" width="190" height="96" border="0" alt="sigaqmt_criterio_exatidao1" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso contrário:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_exatidao2.jpg" width="183" height="39" border="0" alt="sigaqmt_criterio_exatidao2" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">onde:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">E: Precisão do Instrumento (atribuído no Cadastro de Instrumentos)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">db: Desvio Médio da Calibração</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TR: Tolerância do Padrão/Família (atribuído no Cadastro de Famílias)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">VR: Valor do Padrão (atribuído no Cadastro de Padrões)</span></p>
+<p class="p_CorpodoTexto"><img src="sigaqmt_x_media.jpg" width="16" height="21" border="0" alt="sigaqmt_x_media"><span class="f_CorpodoTexto">: Média das Leituras</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Critério de Aceitabilidade</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O critério de aceitabilidade verifica se a soma dos desvios e incertezas encontrados na calibração do instrumento são pelo menos 25% inferiores à tolerância máxima do processo, ao qual o instrumento está aplicado, adotando-se um nível de confiança, normalmente variando entre 3 e 10.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O critério de aceitabilidade é representado pela fórmula algébrica a seguir, conforme definida no parâmetro <a href="sigaqmt_q.htm">MV_QCALINC:</a></span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_aceitabilidade.jpg" width="228" height="58" border="0" alt="sigaqmt_criterio_aceitabilidade" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ou, dependendo da instalação do Ambiente Metrologia, é representada pela fórmula quadrática seguinte, conforme parâmetro MV_QCALINC, também:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_aceitabilidade_quadratica.jpg" width="285" height="58" border="0" alt="sigaqmt_criterio_aceitabilidade_quadratica" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o parâmetro <a href="sigaqmt_d.htm">MV_DESQUAD</a> possuir o conteúdo "S" (Sim), o critério de aceitabilidade não calcula o quadrado do desvio médio:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_aceitabilidade_desvio.jpg" width="285" height="58" border="0" alt="sigaqmt_criterio_aceitabilidade_desvio" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">onde:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">db: Desvio Médio da Calibração</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II: Incerteza do Instrumento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">IR: Incerteza do Padrão</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RR: Índice de Repetibilidade e Reprodutibilidade</span></p>
+<p class="p_CorpodoTexto"><img src="sigaqmt_delta.jpg" width="13" height="15" border="0" alt="sigaqmt_delta"><span class="f_CorpodoTexto">: Especificação &nbsp;do Processo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Capacidade requerida pela medida (atribuída no Cadastro de Instrumentos)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">X: Redutor do Processo (3 a 10)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nível de Confiança (atribuído no Cadastro de Instrumentos)</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Critério de Adequação ao Uso</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O critério de adequação avalia se a soma dos desvios e das incertezas encontradas durante a calibração dos instrumentos estão compatíveis com a tolerância do processo, ao qual encontram-se aplicados, adotando-se um nível de confiança, normalmente, variando entre 3 e 10.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A representação da fórmula algébrica do critério de adequação ao uso está expressa da seguinte maneira, conforme parâmetro <a href="sigaqmt_q.htm">MV_QCALINC:</a></span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_adequacao.jpg" width="171" height="58" border="0" alt="sigaqmt_criterio_adequacao" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ou, dependendo da instalação do Ambiente Metrologia, na forma quadrática, conforme parâmetro <a href="sigaqmt_q.htm">MV_QCALINC:</a></span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_adequacao_quadratica.jpg" width="238" height="58" border="0" alt="sigaqmt_criterio_adequacao_quadratica" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o parâmetro <a href="sigaqmt_d.htm">MV_DESQUAD</a> possuir o conteúdo "S" (Sim), o critério de adequação ao uso não calcula o quadrado do desvio médio:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="sigaqmt_criterio_adequacao_desvio.jpg" width="228" height="58" border="0" alt="sigaqmt_criterio_adequacao_desvio" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">onde:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">db: Desvio Médio</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II: Incerteza do Instrumento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">IR: Incerteza do Padrão</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RR: Índice de Repetibilidade e Reprodutibilidade</span></p>
+<p class="p_CorpodoTexto"><img src="sigaqmt_delta.jpg" width="13" height="15" border="0" alt="sigaqmt_delta"><span class="f_CorpodoTexto">: Especificação do Processo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Capacidade requerida pela medida (atribuída no Cadastro de Instrumentos)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">X: Redutor do Processo (3 a 10)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nível de Confiança (atribuído no Cadastro de Instrumentos)</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

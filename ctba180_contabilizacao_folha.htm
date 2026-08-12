@@ -1,0 +1,35 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Contabilização da Folha de Pagamento</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Contabilização da Folha de Pagamento</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Melhoria de Performance</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O ponto de entrada </span><span class="f_CorpodoTexto" style="font-weight: bold;">GP110QRY</span><span class="f_CorpodoTexto"> permite a inclusão de novos campos nas tabelas SRV – Cadastro de Verbas e CTT/SI3 – Centro de Custo, utilizadas em <a href="gpem110.htm" target="_top" class="weblink">Contabilização da Folha de Pagamento</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Além do ponto de entrada, é necessário configurar o parâmetro <a href="sigagpe_c.htm" class="weblink">MV_CPOSCC</a>, que permite posicionar no registro, da tabela CTT/SI3 – Centro de Custo, referente ao centro de custo do lançamento contabilizado. Ao optar pelo não posicionamento do centro de custo, haverá ganho de </span><span class="f_CorpodoTexto" style="font-style: italic;">performance</span><span class="f_CorpodoTexto">, na execução da contabilização.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao final do processo de Contabilização, será emitido um </span><span class="f_CorpodoTexto" style="font-style: italic;">log</span><span class="f_CorpodoTexto"> (histórico), informando o tempo de processamento da rotina e as inconsistências encontradas durante sua execução.</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">O conteúdo do parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_CPOSCC</span><span class="f_FontedaTabela"> é respeitado, independente do banco de dados utilizado. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Somente nos casos em que os campos da tabela CTT/SI3 – Centro de Custo não são usados, para composição das informações dos lançamentos padrão, poderá ser feita a opção de não posicionamento nos registros e no caso da utilização do ponto de entrada </span><span class="f_FontedaTabela" style="font-weight: bold;">GP110QRY</span><span class="f_FontedaTabela">, para informar os campos desejados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Caso contrário, na contabilização o centro de custo posicionado no momento da geração do lançamento contábil, não corresponderá ao centro de custo a que pertence este lançamento, portanto não deve utilizar informações da tabela CTT/SI3, para composição do lançamento padrão.</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Configurando pelo Wizard</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Configurando pelo </span><span class="f_Heading1" style="font-style: italic;">Wizard</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">A configuração do arquivo </span><span class="f_CorpodoTexto" style="font-weight: bold;">AppServer.ini</span><span class="f_CorpodoTexto"> do servidor é necessária para o SigaDW. Esta configuração deverá ser feita através do programa wizard.exe, localizado no diretório do </span><span class="f_CorpodoTexto" style="font-style: italic;">smartclient</span><span class="f_CorpodoTexto"> do Sistema. </span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As configurações que devem ser feitas neste programa para o SigaDw estão classificadas a seguir. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Ambientes</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Crie um novo ambiente para o SigaDW, em que o </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto"> será gerado. A configuração </span><span class="f_CorpodoTexto">TOTVS | </span><span class="f_CorpodoTexto" style="font-style: italic;">DbAccess</span><span class="f_CorpodoTexto"> deste ambiente deverá estar apontando para o banco de dados criado especificamente para o SigaDW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não se esqueça de criar uma conexão no </span><span class="f_CorpodoTexto">TOTVS | </span><span class="f_CorpodoTexto" style="font-style: italic;">DbAccess</span><span class="f_CorpodoTexto"> para este novo banco de dados. Deverão existir conexões </span><span class="f_CorpodoTexto">TOTVS | </span><span class="f_CorpodoTexto" style="font-style: italic;">DbAccess</span><span class="f_CorpodoTexto"> apontando para os bancos de dados que serviram de fontes de dados para o SigaDW. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Servidor Internet (http/ftp)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É necessário ativar o serviço http do Sistema, pois o SigaDw é uma ferramenta </span><span class="f_CorpodoTexto" style="font-style: italic;">web</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Módulos Web</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É neste item que é configurado o SigaDW. Os passos a serem seguidos são:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Clique em Novo Módulo para adicionar um novo Módulo W</span><span class="f_CorpodoTexto" style="font-style: italic;">eb</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Selecione o módulo DW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Na caixa Nome da Instância coloque um nome que identificará essa instância. O programa preencherá automaticamente</span><span class="f_CorpodoTexto"> o campo</span><span class="f_CorpodoTexto"> Diretório Raiz das Imagens. Neste diretório ficará o </span><span class="f_CorpodoTexto" style="font-style: italic;">site</span><span class="f_CorpodoTexto"> do DW (páginas HTMLs, imagens etc.), que será instalado após uma pergunta. Este </span><span class="f_CorpodoTexto" style="font-style: italic;">site</span><span class="f_CorpodoTexto"> sempre deverá ser atualizado após a aplicação de algum </span><span class="f_CorpodoTexto" style="font-style: italic;">patch</span><span class="f_CorpodoTexto"> da ferramenta. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Selecione o ambiente criado especificamente para o SigaDW. Caso queira que o serviço do SigaDW seja iniciado ao se iniciar o </span><span class="f_CorpodoTexto" style="font-style: italic;">server</span><span class="f_CorpodoTexto"> do Sistema, marque a opção Habilitar processos na inicialização do Servidor. Caso contrário ele será ativado somente na primeira chamada ao SigaDW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Clique em Avançar.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6. Na tela seguinte, informe o </span><span class="f_CorpodoTexto" style="font-style: italic;">host</span><span class="f_CorpodoTexto"> (</span><span class="f_CorpodoTexto" style="font-style: italic;">site</span><span class="f_CorpodoTexto"> ou diretório virtual, por exemplo server/dw); selecione para quais empresas e filiais ele será válido e clique em “Relacionar”. Ele será então incluído na lista de </span><span class="f_CorpodoTexto" style="font-style: italic;">hosts</span><span class="f_CorpodoTexto">. </span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela" style="font-weight: bold;">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não use o Default Host como host do SigaDW. </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpodoTexto">7. Clique em “Avançar”.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">8. Informe o número mínimo e máximo de usuários que acessarão simultaneamente o SigaDW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">9. Clique então em “Finalizar”.</span></p>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Pronto! O SigaDW está pronto para ser usado. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Relembrado os passos que deverão ser feitos para o uso do SigaDW:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_CorpodoTexto">Criar um banco de dados no servidor de banco de dados exclusivo para o SigaDW.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_CorpodoTexto">Criar uma conexão</span><span class="f_CorpodoTexto"> TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto" style="font-style: italic;"> </span><span class="f_CorpodoTexto">para este banco de dados. Também deverá haver conexões desse tipo para os bancos de dados que servirão de fonte de dados para o </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_CorpodoTexto">No programa wizard.exe:</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">a. Criar um ambiente para o SigaDW;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">b. Habilitar o serviço http do Sistema;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">c. Definir as configurações para o </span><span class="f_CorpodoTexto" style="font-style: italic;">site</span><span class="f_CorpodoTexto"> do SigaDW;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">d. Informar o número mínimo e máximo de usuários simultâneos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para executar o SigaDW, basta abrir o </span><span class="f_CorpodoTexto" style="font-style: italic;">browser</span><span class="f_CorpodoTexto"> de Internet e digitar o </span><span class="f_CorpodoTexto" style="font-style: italic;">host</span><span class="f_CorpodoTexto"> definido (por exemplo: http://srv01/sigadw). O usuário padrão administrador é DWADMIN e a sua senha é A. Mude esta senha para sua segurança.</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela" style="font-weight: bold;">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso haja problemas na execução, revise todos os passos acima.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

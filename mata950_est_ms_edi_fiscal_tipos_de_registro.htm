@@ -1,0 +1,53 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Tipos de registros gerados&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tipos de registros gerados</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 10 – Dados da carga (viagem)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro se baseia na viagem, e tem algumas restrições:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">É considerado o número da viagem informado na primeira tela de perguntas, em que se informa "Número da viagem".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Serão consideradas</span><span class="f_CorpodoTexto"> apenas as viagens em que o status seja maior ou igual a 2 (trânsito) e diferente de 9 (cancelada).</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - O campo com a hora de saída é preenchido de acordo com a operação de transporte de saída. Para que o mesmo seja preenchido corretamente é necessário que o parâmetro "<a href="sigafis_a.htm" class="weblink">MV_ATIVSAI</a>" esteja configurado adequadamente.)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 20 – Dados dos lacres</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são geradas a partir do arquivo de lacres.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 30 – Dados do manifesto</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são geradas a partir do arquivo de manifestos.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 40 – Dados dos documentos (NFs dos clientes)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são geradas a partir do arquivo do arquivo de notas fiscais dos clientes.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 50 – Dados dos itens de documentos (Itens de notas fiscais)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são geradas a partir do arquivo de itens de NFs dos clientes.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação</span><span class="f_FontedaTabela" style="font-style: italic;">:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">O registro tipo 50 somente será gerado quando o produto da nota fiscal correspondente for tipo 2 (agricultura) ou 3 (pecuária). </span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">O Sistema busca o tipo do produto na tabela "Grupo de produtos" (SBM) no campo ICMS retido (BM_TIPGRU).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Registro Tipo 60 – Fim do arquivo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações contidas neste registro são apenas para identificar o fim do arquivo.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

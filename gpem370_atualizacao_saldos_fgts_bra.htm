@@ -1,0 +1,54 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Atualização de Saldos do FGTS</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Atualização de Saldos do FGTS</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina aplica o índice de correção e juros sobre o saldo anterior do FGTS(*) e atualiza o arquivo de saldos com a inclusão do depósito mensal.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A Atualização de Saldo também ocorre a partir do abatimento do <a href="gpem360.htm" target="_top" class="weblink">Valor de Saque</a> feito pelo funcionário, tendo em vista a necessidade de apuração do Saldo para fins rescisórios e do <a href="gpem360.htm" target="_top" class="weblink">Saldo Real</a> a ser considerado como Saldo Anterior do mês.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No <a href="tcfa120_menu_rh_online.htm" class="weblink">menu RH-ONLINE</a>, por meio da opção </span><span class="f_CorpodoTexto" style="font-weight: bold;">Consulta de Extrato de FGTS</span><span class="f_CorpodoTexto"> é possível visualizar toda a movimentação do FGTS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Nos casos em que existam faltas a serem descontadas na rescisão e o valor delas seja superior ao saldo salarial percebido, a base do FGTS é afetada. Para estes casos, utilize o parâmetro <a href="gpem370_parametros_bra.htm">MV_ZERBASE</a> que permite zerar ou não a base negativa de FGTS no <a href="gpem040.htm" target="_top" class="weblink">Cálculo da Rescisão</a> e se o sistema deve abater as faltas no Aviso Prévio, quando estas forem superiores aos proventos de salário que são base para FGTS.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para calcular a rescisão não considerando as faltas no Aviso Prévio, o parâmetro <a href="gpem370_parametros_bra.htm">MV_ZERBASE</a> deve ser definido como </span><span class="f_FontedaTabela" style="font-weight: bold;">.T.</span><span class="f_FontedaTabela"> (</span><span class="f_FontedaTabela" style="font-style: italic;">true</span><span class="f_FontedaTabela"> – verdadeiro), caso contrário, para considerar essas faltas, deve ser definido como </span><span class="f_FontedaTabela" style="font-weight: bold;">.F.</span><span class="f_FontedaTabela"> (</span><span class="f_FontedaTabela" style="font-style: italic;">false</span><span class="f_FontedaTabela"> – falso).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">(*) FGTS - Fundo de Garantia por Tempo de Serviço.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para atualizar os saldos de FGTS:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em Atualização do Saldo, clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Informe os dados conforme orientação dos </span><span class="f_Topicos" style="font-style: italic;">helps</span><span class="f_Topicos"> de campo, com atenção especial ao seguinte parâmetro:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Percentual de Reajuste</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2">Informe o índice de juros e correção monetária a ser aplicado ao saldo anterior. Para apuração do saldo atual é realizado o seguinte cálculo:</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">Saldo Anterior + % Reajuste + Depósito do Mês = Saldo Atual.</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O Saldo Anterior também contém o Saldo Real do mês anterior ao que está sendo realizada Atualização de Saldo, sendo assim:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Saldo Real = Saldo Anterior + Valor de Juros + Valor Depósito - Valor do Saque.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Confirme novamente para iniciar a atualização de saldos do FGTS.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="gpem360.htm" target="_top" class="weblink">Manutenção de Saldo de FGTS</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

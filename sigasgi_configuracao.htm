@@ -1,0 +1,129 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Configuração</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Configurações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Aqui serão explicados os passos para se configurar o ambiente do SIGASGI no Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto">. Lembre-se que, conforme explicado anteriormente, o SIGASGI é um ambiente web, não sendo possível seu acesso por meio do remote do Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto"> , como em outros ambientes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para configurar corretamente o SIGASGI, deve-se utilizar o programa auxíliar do Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto">: o Wizard de Configuração.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Configurando pelo Wizard</span></p>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A configuração do arquivo </span><span class="f_CorpodoTexto" style="font-weight: bold;">AppServer.Ini</span><span class="f_CorpodoTexto"> do Protheus Server é necessária para o SIGASGI. Esta configuração deverá ser feita no programa wizard.exe, localizado no diretório do </span><span class="f_CorpodoTexto" style="font-style: italic;">smartclient</span><span class="f_CorpodoTexto"> do Protheus®.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As configurações que devem ser feitas neste programa para o SIGASGI estão classificadas a seguir.</span></p>
+<p>&nbsp;</p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Ambientes</span></p>
+<p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">Crie um novo ambiente para o SIGASGI. A  </span><span class="f_CorpodoTexto">configuração TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto"> deste ambiente deverá estar vinculada ao banco de dados criado especificamente para o SIGASGI.</span></p>
+<p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">Não se esqueça de criar uma conexão no</span><span class="f_CorpodoTexto" style="font-style: italic;"> </span><span class="f_CorpodoTexto">TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto"> para este novo banco de dados. </span></p>
+<p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">Deverão existir conexões TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto"> vinculadas a bancos de dados que serviram de fontes de dados para o SIGASGI.</span></p>
+<p>&nbsp;</p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Servidor Internet (http/ftp):</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É necessário ativar o serviço http do Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto">, pois o SIGASGI é uma ferramenta </span><span class="f_CorpodoTexto" style="font-style: italic;">web</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Módulos Web</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É neste item que é configurado o SigaSGI. Os passos a serem seguidos são:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Novo Módulo</span><span class="f_CorpodoTexto">, para adicionar um novo módulo </span><span class="f_CorpodoTexto" style="font-style: italic;">web</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Selecione o módulo SGI – Sistema de Gestão de Indicadores.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Na caixa</span><span class="f_CorpodoTexto" style="font-weight: bold;"> Nome da Instância</span><span class="f_CorpodoTexto"> coloque um nome que identificará essa instância. O programa preencherá automaticamente o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Diretório Raiz das Imagens</span><span class="f_CorpodoTexto">. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste diretório ficará o </span><span class="f_CorpodoTexto" style="font-style: italic;">site</span><span class="f_CorpodoTexto"> do SIGASGI (páginas HTMLs, imagens etc.), que será instalado após uma pergunta. Este site deverá ser atualizado constantemente, após cada aplicação de algum </span><span class="f_CorpodoTexto" style="font-style: italic;">patch</span><span class="f_CorpodoTexto"> da ferramenta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Selecione o ambiente criado especificamente para o SIGASGI. Para que o serviço do SIGASGI seja iniciado ao se iniciar o servidor do Microsiga Protheus®, marque a opção ‘Habilitar processos na inicialização do Servidor’. Caso contrário ele será ativado somente na primeira chamada ao SIGASGI via </span><span class="f_CorpodoTexto" style="font-style: italic;">browser</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Avançar</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6. Na tela seguinte, informe o </span><span class="f_CorpodoTexto" style="font-style: italic;">host</span><span class="f_CorpodoTexto"> (o </span><span class="f_CorpodoTexto" style="font-style: italic;">host</span><span class="f_CorpodoTexto"> preferencialmente deve ser composto do nome ou IP do servidor acrescido de um diretório virtual. Ex.: server/SGI).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">7. Selecione para quais empresas e filiais ele será válido e clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Relacionar</span><span class="f_CorpodoTexto">. Ele será então incluído na lista de </span><span class="f_CorpodoTexto" style="font-style: italic;">hosts</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_ImageCaption"> </span><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não use o </span><span class="f_CorpodoTexto" style="font-style: italic;">Default Host</span><span class="f_CorpodoTexto"> como </span><span class="f_CorpodoTexto" style="font-style: italic;">host</span><span class="f_CorpodoTexto"> do SIGASGI.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">8. Clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Avançar</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">9. Informe o número mínimo e máximo de usuários que acessarão simultaneamente o SIGASGI.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">10. Clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Finalizar</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Pronto! O SIGASGI está pronto para ser usado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Relembrado os passos que deverão ser feitos para o uso do SIGASGI:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1.Criar um banco de dados no servidor de banco de dados exclusivo para o SIGASGI.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2.Criar uma conexão </span><span class="f_CorpodoTexto">TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto"> (</span><span class="f_CorpodoTexto" style="font-style: italic;">Top Connect</span><span class="f_CorpodoTexto">) para este banco de dados. Também deverá haver conexões </span><span class="f_CorpodoTexto" style="font-style: italic;">Top Connect</span><span class="f_CorpodoTexto"> para os bancos de dados que servirão de fonte de dados para o SIGASGI.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. No programa wizard.exe:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto">a. Criar um ambiente para o SIGASGI</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto">b. Habilitar o serviço http do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto">c. Definir as configurações para o site do SIGASGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">d. Informar o número mínimo e máximo de usuários simultâneos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para executar o SIGASGI, basta abrir o </span><span class="f_CorpodoTexto" style="font-style: italic;">browser</span><span class="f_CorpodoTexto"> de Internet e digitar o</span><span class="f_CorpodoTexto" style="font-style: italic;"> host</span><span class="f_CorpodoTexto"> definido (por exemplo: http://meuServidor/SGI). </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. O usuário padrão administrador é SGIADMIN e a sua senha é SGI. Para sua segurança, altere esta senha.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso haja problemas na execução, revise todos os passos acima.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Arquivo AppServer.ini</span></p>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Com o processo de configuração do SIGASGI, o arquivo AppServer.ini, que é o arquivo de configurações do servidor do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto">, seria modificado com as configurações para o SIGASGI. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta alteração no arquivo AppServer.ini é realizada automaticamente pelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Wizard</span><span class="f_CorpodoTexto"> de instalação e deverá ser configurado única e exclusivamente pelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Wizard</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto"> A Seção do ambiente em que o SIGASGI trabalhará deverá apontar para o banco de dados (por meio da configuração do Top padrão) em que estará o SGI. Ou seja, deverá ser criada uma base de dados no Banco de Dados exclusivo para o SIGASGI e uma conexão TOTVS | </span><span class="f_CorpodoTexto">DbAccess</span><span class="f_CorpodoTexto"> apontando para esta base de dados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto"> Deverá existir, também, ambientes apontando para a(s) base(s) de dados que será(ão) a(s) fonte(s) do SIGASGI.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto"> A configuração para ativar o servidor HTTP do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto"> deverá estar criada. Peça ajuda ao suporte TOTVS sobre como ativar este servidor.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto"> Abaixo mostramos um exemplo de um AppServer.ini para que o SIGASGI seja executado corretamente. As sessões e/ou chaves que não constam deste exemplo não devem ser alteradas.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Observe que esta sessão de descrição do ambiente é utilizada em outras sessões do arquivo AppServer.ini. Ajuste-as para que apontem para esta sessão.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Exemplo do AppServer.ini:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[HTTP] </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENABLE=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PORT=81 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[SGI]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Comentário – Informe os diretórios de acordo com a sua instalação do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SourcePath=C:\Protheus11\apo\</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RootPath=C:\ Protheus11\protheus_data</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">StartPath=\SYSTEM\</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RpoDb=TOP</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RpoLanguage=Portuguese</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RpoVersion=110</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">LocalFiles=ADS</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">dbServer= &lt;Servidor TOP Connect&gt;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">dbDatabase= &lt;Tipo da base de dados. ( MSSQL, DB2, etc.) &gt;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">dbAlias= &lt;Alias definido no Top Connect&gt; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">HELPSERVER=C:\ Protheus11\protheus10HELP\PORTUGUESE</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[&lt;MeuServidor&gt;:&lt;PortaHTTP&gt;/SIGASGI]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENABLE=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PATH=C:\ Protheus11\protheus_data\web\SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENVIRONMENT= SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">INSTANCENAME=SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RESPONSEJOB=JOB_SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">DEFAULTPAGE=default.htm</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[JOB_SGI]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TYPE=WEBEX</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENVIRONMENT= SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">INSTANCES= 1,1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SIGAWEB=SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">INSTANCENAME=SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONSTART=STARTWEBEX</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONCONNECT=CONNECTWEBEX</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONEXIT=FINISHWEBEX</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SGIPATH=\web\SGI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SCHEDINIT= &lt;1 ativa e 0 desativa o scheduler do SGI&gt;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[ONSTART]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Comentário – Informe os diretórios de acordo com a sua instalação do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">JOBS=JOB_SGI</span></p>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Recomendamos a configuração para carga inicial do SIGASGI e o agendamento na inicialização do serviço para obter ganho de performance na primeira conexão ao SIGASGI.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

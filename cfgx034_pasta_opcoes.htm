@@ -1,0 +1,135 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Pasta Opções</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Pasta Opções</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para preencher a pasta Opções:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_CorpodoTexto">Clique na pasta </span><span class="f_CorpodoTexto" style="font-weight: bold;">Opções</span><span class="f_CorpodoTexto"> para cadastrar as opções disponíveis para o campo;</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Preencha os campos conforme descrição a seguir.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Lista Opções</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando o campo for acessado no ambiente, será aberta uma lista de opções permitindo ao usuário selecionar uma delas, agilizando o trabalho de digitação.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para utilizar este recurso:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">a) Defina o parâmetro </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_BOX</span><span class="f_CorpodoTexto"> com </span><span class="f_CorpodoTexto" style="font-weight: bold;">S</span><span class="f_CorpodoTexto"> (opção </span><span class="f_CorpodoTexto" style="font-weight: bold;">Parâmetros</span><span class="f_CorpodoTexto"> menu Ambiente);</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">b) Efetue a inclusão do campo que deve ser tipo caracter;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">c) No campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Lista de Opções</span><span class="f_CorpodoTexto">, informe os itens que devem ser apresentados na caixa de opções (combo box), da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&lt;opção&gt;=&lt;descrição&gt;;&lt;opção&gt;=&lt;descrição&gt;;...</span></p>
+<p class="p_Exemplo" style="text-align: left;"><span class="f_Exemplo" style="font-style: normal;">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">R = Representante; C = Consumidor ; L = Rural ; X = Exportador</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O conteúdo do campo será o que estiver à esquerda do sinal de igual </span><span class="f_CorpodoTexto">=</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso o conteúdo tenha mais que uma posição, deverá ser informado na lista de opções com todo o seu conteúdo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo: IRF = Imposto de Renda;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ISS = Imposto sobre Serviço;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">IPI = Imposto s/ Prod Industrial.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para definir qual a opção preferencial, ou seja, em qual opção o cursor estará posicionado quando o campo for acessado, basta preencher o inicializador padrão do campo. No exemplo anterior, poderíamos definir que a opção preferencial será o IPI, colocando-se </span><span class="f_CorpodoTexto" style="font-weight: bold;">IPI</span><span class="f_CorpodoTexto"> no Inicializador Padrão deste campo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Os sinais de igual (=) e ponto e vírgula (;) &nbsp;são fundamentais para a funcionalidade da operação.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Se estiver em uso a função de "Lista de Opções", não será possível definir a "Consulta Padrão via [F3]". O usuário deve optar por utilizar apenas uma destas funções.</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Lista Espanhol</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Informe o mesmo conteúdo do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Lista Opções</span><span class="f_CorpodoTexto"> em espanhol.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Lista Inglês</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Informe o mesmo conteúdo do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Lista Opções</span><span class="f_CorpodoTexto"> em inglês.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Inicializador Padrão</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Informar o conteúdo inicial padrão para o campo. Este dado será sugerido na inclusão de um novo registro.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo" style="font-style: normal;">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">DATE() + 30</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ddatabase + X (onde X = número)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para definição do conteúdo inicial podem ser utilizadas fórmulas em linguagem AdvPL e Microsiga Protheus®, conforme abaixo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ProxReg &nbsp;Adiciona o número especificado ao conteúdo do campo chave do último registro do arquivo e o atribui ao campo chave do próximo registro.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Sintaxe: ProxReg(ExpN1,ExpN2)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ExpN1: Número de incremento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ExpN2: Número de dígitos a serem apresentados.</span></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><span class="f_Exemplo" style="font-style: normal;">Exemplo:</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> ProxReg(1,10)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Formula &nbsp; Utiliza a fórmula referenciada para iniciar o conteúdo do campo. A fórmula deve ser criada previamente no arquivo de fórmula.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Sintaxe: Formula(ExpC1)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ExpC1: Código da fórmula no arquivo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo: Código da fórmula: 001</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Função : Formula(</span><span class="f_CorpodoTexto" style="font-weight: bold;">001</span><span class="f_CorpodoTexto">)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Inic. </span><span class="f_CorpodoTexto" style="font-style: italic;">Browse</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo X3_INIBRW irá suportar a apresentação de um campo virtual com qualquer conteúdo durante a função mBbrowse. Assim, este campo deverá possuir um comando (execblock, por exemplo), que devolve um campo ou expressão de qualquer outro lugar.</span></p>
+<p class="p_CorpodoTexto"><span class="f_Exemplo" style="font-style: normal;">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Demonstrar a descrição da conta contábil no browse de lançamentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A. Criar um campo virtual no SI2</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">B. Escrever uma função que lê o SI1(Plano de Contas) pelo campo da conta contábil do SI2</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">C. Devolver a descrição da Conta Contábil</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Modo Edição</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo X3_WHEN permite a edição de um campo apenas quando determinada condição for verdadeira. A regra poderá ser uma condição, função ou execblock. Note que o retorno obrigatoriamente deverá ser do tipo Lógico (</span><span class="f_CorpodoTexto" style="font-style: italic;">True</span><span class="f_CorpodoTexto"> ou </span><span class="f_CorpodoTexto" style="font-style: italic;">False</span><span class="f_CorpodoTexto">).</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Consulta Padrão [F3]</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste campo deve ser informado o nome da consulta padrão ou número da tabela a ser chamada sempre que a tecla [F3] for acionada. Clique na &nbsp;caixa de opções (combo box) para selecionar.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Sistema suporta rotinas externas na função de acesso à arquivos via [F3]. Para tal, foi criada uma nova classe de registro no arquivo SXBnn0 que deverá possuir a seguinte característica:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">No campo XB_COLUNA deverá ter </span><span class="f_CorpodoTexto" style="font-weight: bold;">RE</span><span class="f_CorpodoTexto"> ( Rotina Externa)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">No XB_TIPO = 2 (rodapé da Consulta) colocar Execblock( ExpC1,ExpL1,ExpL2,ExpX1,ExpL3)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">No XB_TIPO = 5 o próprio retorno da Consulta</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina não chamará a consulta e sim executará a rotina em questão no momento em que for teclado [F3].</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo" style="font-style: normal;">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table width="98%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">XB_ALIAS</span></p>
+</td>
+<td valign="top" width="13%" bgcolor="#efeff8" style="width:13%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">XB_TIPO</span></p>
+</td>
+<td valign="top" width="12%" bgcolor="#efeff8" style="width:12%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">XB_SEQ</span></p>
+</td>
+<td valign="top" width="16%" bgcolor="#efeff8" style="width:16%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">XB_COLUNA</span></p>
+</td>
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">CB_DESCRI</span></p>
+</td>
+<td valign="top" width="24%" bgcolor="#efeff8" style="width:24%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">XB_CONTEM</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RE</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Clientes</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SA1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Execblock (!XXX",.f.,.f.)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SA1-&gt;A1_COD</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">  </span></p>
+
+</td></tr></table>
+
+</body>
+</html>

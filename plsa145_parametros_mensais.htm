@@ -1,0 +1,53 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Parâmetros Mensais</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Parâmetros Mensais</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina é o nível mais genérico do sistema <a href="sigapls.htm" target="_top" class="weblink">Plano de Saúde</a> para cálculo de honorário médico e custo operacional, ou seja, ao realizar o cálculo, caso o sistema não encontre uma configuração mais específica, ele considera os dados aqui cadastrados para pagamento ou cobrança de honorário médico.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Devem ser informados o mês e ano de vigência do valor da unidade serviço (US), que será multiplicada pela quantidade de CH's definida nos procedimentos da rotina <a href="plsa140.htm" target="_top" class="weblink">Tb Dinâmica de Eventos</a>, e que resultará no cálculo do honorário médico (HM) e/ou custo operacional (COP).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo 1:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 15px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_ExemploTopico">Situação A:</span></td></tr></table></div><p class="p_ExemploTexto"><span class="f_ExemploTexto">Consulta Eletiva 0001001-4</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Composição do procedimento</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">HM = 100CH</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">U.S = 0,30 (Parâmetro Mensal)</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Sendo assim o sistema calcula U.S x CH = R$ 30,00</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 15px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_ExemploTopico">Situação B:</span></td></tr></table></div><p class="p_ExemploTexto"><span class="f_ExemploTexto">Tomografia 3401002-5</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Composição do procedimento</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">HM = 160CH</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">COP = 745CH</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">FIL = 1,5680</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">U.S = 0,30 (Parâmetro Mensal)</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O Sistema irá calcular o HM e o COP x U.S. Já o filme é calculado de acordo a tabela do filme cadastrada no sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Desta forma, se a operadora não tiver regras especificas de U.S para valorização dos procedimentos pode utilizar apenas este nível (esta rotina) para pagamento e cobrança. Porém, caso exista alguma regra diferenciada para pagamento e cobrança, é possível cadastrá-la em níveis mais específicos do sistema, conforme explicação do tópico <a href="plsa145_niveis_de_checagem.htm">níveis de checagem</a>.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo 2</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Caso a operadora pratique o valor de U.S a 0,30 para a maioria dos prestadores, e para apenas alguns o valor U.S seja de 0,35, nesta rotina deve-se informar o valor de U.S a 0,30 e em um nível mais específico, para os demais prestadores, cadastra-se o valor de U.S a 0,35. Assim, no momento da checagem para valorização, o sistema faz a busca do nível mais específico para o mais genérico e considera o valor que encontrar primeiro.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4f78;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante!</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">As informações cadastradas nesta rotina serão utilizadas pelas rotinas de Atendimento e no Contas Médicas.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Rotinas Prévias</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto"><a href="plsa010.htm" target="_top" class="weblink">Operadora de Saúde</a> </span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para cadastrar os parâmetros mensais:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos"> de mensais, clique em </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme orientação do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span><span style="font-size: 8pt; font-family: 'Verdana';"> </span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

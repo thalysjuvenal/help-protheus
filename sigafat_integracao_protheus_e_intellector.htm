@@ -1,0 +1,95 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Integração Microsiga Protheus e Intellector</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Integração Microsiga Protheus® e </span><span class="f_Heading1" style="font-style: italic;">Intellector</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta integração é feita por meio de </span><span class="f_CorpodoTexto" style="font-style: italic;">Web Service e</span><span class="f_CorpodoTexto"> tem como objetivo avaliar o risco do cliente no momento da venda e calcular o limite de crédito no seu cadastro e alteração. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os processos envolvidos são <a href="frta271.htm" target="_top" class="weblink">Front-Loja (Atendimento)</a>, <a href="mata410.htm" target="_top" class="weblink">Emissão de Pedido de Venda</a>, <a href="tmka271.htm" target="_top" class="weblink">Televendas</a> e <a href="mata030.htm" target="_top" class="weblink">Cadastro e Alteração do Cliente</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Alguns parâmetros são utilizados para realizar a integração:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TIPACRD</a>: define a maneira como é feita a análise de crédito. Apresenta as opções 1=SIGACRD (default) e 2=</span><span class="f_CorpodoTexto" style="font-style: italic;">INTELLECTOR</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLUSUA</a>: define o usuário de execução do </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLSENH</a>: define a senha de execução do </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLURL</a>: </span><span class="f_CorpodoTexto" style="font-style: italic;">WSDL Intellector</span><span class="f_CorpodoTexto">. Define o caminho de conexão do servidor em que o </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto"> está instalado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLPOVE</a>: define o nome da política de venda criada no </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLPOCL</a>: define o nome da política de cliente que criada no</span><span class="f_CorpodoTexto" style="font-style: italic;"> Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLTIVE</a>: define o nome do tipo de política de venda liberada no </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">. O tipo de política é fornecido junto com a licença do produto. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLTICL</a>: define o nome do tipo de política de cliente liberada no </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">. O tipo de política é fornecido junto com a licença do produto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigafat_t.htm">MV_TOLLAYO</a>: define o nome do layout criado no </span><span class="f_CorpodoTexto" style="font-style: italic;">Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2" style="font-style: italic;">Intellector</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É uma ferramenta na qual o usuário pode configurar a regra de negócio conforme sua necessidade, por meio da construção das políticas de crédito.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As mensagens enviadas ao Intellector são do tipo XML que é gerado respeitando o Layout aceito pelo</span><span class="f_CorpodoTexto" style="font-style: italic;"> Intellector</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" bgcolor="#efeff8" style="width:166px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados enviados no XML</span></p>
+</td>
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados recebidos no XML</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Usuário de execução no </span><span class="f_FontedaTabela" style="font-style: italic;">Intellector;</span></p>
+</td>
+<td valign="top" width="146" style="width:146px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Situação da avaliação de crédito (aprovado ou reprovado);</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Senha de execução do </span><span class="f_FontedaTabela" style="font-style: italic;">Intellector;</span></p>
+</td>
+<td valign="top" width="146" style="width:146px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Motivo do bloqueio de crédito;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do cliente (SA1). São todos os dados cadastrados;</span></p>
+</td>
+<td valign="top" width="146" style="width:146px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor do limite de crédito;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor do limite de crédito;</span></p>
+</td>
+<td rowspan="7" valign="top" width="146" style="width:146px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de vencimento do limite;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data da venda;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data do vencimento do limite;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Títulos em aberto;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tolerância do limite;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor financiado;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor dos títulos em atraso;</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

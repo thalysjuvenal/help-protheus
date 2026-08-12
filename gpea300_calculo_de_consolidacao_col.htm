@@ -1,0 +1,167 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Cálculo de consolidação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Cálculo de consolidação</span></p>
+<p class="p_CorpodoTexto"><img src="col.jpg" width="27" height="18" border="0" alt="col"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cálculo de consolidação são considerados: Cesantía, Juros da Cesantía, Premios por Serviços, Férias e Indenizções.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">Para atender a esta definição, deve-se configurar os mnemônicos, conforme abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="635" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" bgcolor="#efeff8" style="width:139px; background-color:#efeff8; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mnemônico</span></p>
+</td>
+<td valign="top" width="382" bgcolor="#efeff8" style="width:382px; background-color:#efeff8; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="104" bgcolor="#efeff8" style="width:104px; background-color:#efeff8; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BASECESANT</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base de cálculo de Cesantía.</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BASEINTCES</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base de cálculo de Juros de Cesantía</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BASEIRPRIMA</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor base de IR de premios por serviço</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BASEPRIMA</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base de cálculo de premios por serviços</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">cAnoAcuFim</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ano final do Acumulado</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">cAnoAcuIni</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ano inicial do Acumulado</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DIASTRAB</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de dias trabalhados na competência.</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DIASTRABEMP</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de dias trabalhados na empresa desde a admissão.</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DTRABACUM</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de dias trabalhados no semestre (Acumulados - SG7)</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DTRABSRD</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de dias trabalhados no semestre (Acumulados - SRD)</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRPRIMA</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor calculado do IR de serviços</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MEDIASALAR</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Media salarial de premios por serviços</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">NPRIMSEM</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Primas semestral</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ORG7</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objeto de acumuladores</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VAL_PRIMA</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor calculado do premio por serviços.</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VAL_SALMIN</span></p>
+</td>
+<td valign="top" width="382" style="width:382px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário mínimo no mês de cálculo.</span></p>
+</td>
+<td valign="top" width="104" style="width:104px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="sigagpe_col_procedimentos_de_calculo_col.htm" class="weblink">Procedimentos de Cálculo - Colombia</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

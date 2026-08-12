@@ -1,0 +1,110 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Criando Conexões</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Conexões</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O subitem </span><span class="f_CorpodoTexto" style="font-weight: bold;">Conexões</span><span class="f_CorpodoTexto"> dentro do item </span><span class="f_CorpodoTexto" style="font-weight: bold;">Apoio</span><span class="f_CorpodoTexto"> permite a manutenção de Conexões com bancos de dados, Protheus-SX e Protheus-Direta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A criação de conexões tem dois objetivos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Importação da estrutura de tabelas para a definição dos atributos das Dimensões;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Importação dos dados das fontes diversas de dados.</span></td></tr></table></div><div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Pelo fato das conexões poderem ser utilizadas para a importação da estrutura de dimensões e/ou cubos, às vezes, é vantajoso criar conexões previamente à implementação dos </span><span class="f_FontedaTabela" style="font-style: italic;">Data Warehouse</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Cada conexão aponta para um fonte de dados diferente. Através destas conexões, é possível que as fontes de dados sejam de diferentes bancos de dados. Podemos, então, ter uma dimensão “Cliente” vindo de uma base </span><span class="f_CorpodoTexto" style="font-style: italic;">Oracle</span><span class="f_CorpodoTexto"> e uma dimensão “Vendas” vindo de uma base DB2, por exemplo.</span></p>
+<p class="p_ExemploTopico" style="text-align: center;"><img src="sigadw_002.jpg" width="632" height="526" border="0" alt="sigadw_002" style="margin:0 auto;margin:0px;"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Existem três tipos de conexões suportadas pelo SigaDW: </span><span class="f_CorpodoTexto">TOTVS | DbAcess</span><span class="f_CorpodoTexto">, Protheus-SX e Protheus-Direta. Para se criar uma nova conexão, acesse o menu “Apoio” e escolha o tipo a ser criado a partir do submenu “Conexões”. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao carregar a página de conexões, clique em “Novo”.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">TOTVS | DbAcess</span></p>
+<p class="p_Subtitulo2"><span style="font-size: 9pt; font-family: 'Calibri'; color: #515151;">Página: Interface de Usuário</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite acesso às bases de dados que são acessadas por meio do</span><span class="f_CorpodoTexto"> TOTVS | DbAcess</span><span class="f_CorpodoTexto">. Os seguintes dados deverão ser informados:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nome: informe um nome para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Descrição: informe uma descrição para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Servidor/Porta: informe o nome ou endereço IP do servidor em que está localizado o </span><span class="f_CorpodoTexto" style="font-style: italic;">Top Connect</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela" style="font-weight: bold;">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso utilize a porta padrão do </span><span class="f_CorpodoTexto">TOTVS | DbAcess</span><span class="f_FontedaTabela"> (7890), não é necessário informar a porta. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: SRVERP. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso contrário, deverá informar a porta separada por “:”. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: SRVERP:7899</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tipo de Conexão: informe o tipo de conexão a ser utilizado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tipo do Banco: informe o banco de dados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Alias: informe o </span><span class="f_CorpodoTexto" style="font-style: italic;">alias</span><span class="f_CorpodoTexto"> criado no </span><span class="f_CorpodoTexto">TOTVS | DbAcess</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Protheus-SX</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite acesso às informações das tabelas existentes no dicionário de dados do Sistema. Isto facilita, pois tanto os nomes das tabelas como os nomes dos campos estão relacionados com o dicionário, sendo, portanto a </span><span class="f_CorpodoTexto" style="font-style: italic;">interface</span><span class="f_CorpodoTexto"> mais amigável. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta conexão somente é utilizada para a importação de uma estrutura e não para importação dos dados. Os seguintes dados deverão ser informados:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nome: informe um nome para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Descrição: informe uma descrição para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Servidor/Porta: informe o nome do servidor do Sistema (ou endereço IP) e a porta Tcp, caso necessário (separada por ":").</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela" style="font-weight: bold;">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso utilize a porta padrão do Sistema, não é necessário informar a porta. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: SRVERP. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso contrário, então deverá informar a porta separada por </span><span class="f_FontedaTabela" style="font-weight: bold;">:</span><span class="f_FontedaTabela">. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: SRVERP:1504.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ambiente: informe o nome de um ambiente válido do Sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Empresa: informe o código da empresa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Filial: informe o código da filial.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Protheus-Direto</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite que se tenha acesso as tabelas que não sejam acessadas nem via </span><span class="f_CorpodoTexto">TOTVS | DbAcess</span><span class="f_CorpodoTexto">, nem que estejam no dicionário de dados do Sistema. Por exemplo, um arquivo temporário padrão </span><span class="f_CorpodoTexto" style="font-weight: bold;">xbase</span><span class="f_CorpodoTexto"> gerado em um diretório qualquer </span><span class="f_CorpodoTexto">abaixo</span><span class="f_CorpodoTexto"> do </span><span class="f_CorpodoTexto" style="font-style: italic;">RootPath</span><span class="f_CorpodoTexto"> do Sistema. Informe:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Nome:</span><span class="f_CorpodoTexto"> Nome para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Descrição:</span><span class="f_CorpodoTexto"> Descrição para a conexão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Servidor:Porta:</span><span class="f_CorpodoTexto"> Nome ou IP do servidor Protheus e a porta TCP separada por “:”, caso a porta seja padrão ( “7777”) não será necessário informá-la.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Ambiente:</span><span class="f_CorpodoTexto"> Nome do ambiente Protheus utilizado pelo DW.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Empresa:</span><span class="f_CorpodoTexto"> Código da empresa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Filial:</span><span class="f_CorpodoTexto"> Código da Filial.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Caminho:</span><span class="f_CorpodoTexto"> Informe o nome da pasta abaixo do </span><span class="f_CorpodoTexto" style="font-style: italic;">RootPath</span><span class="f_CorpodoTexto"> do sistema, onde estão os arquivos que serão acessados. Nesta linha pode-se informar o caminho completo ou somente a pasta abaixo da </span><span class="f_CorpodoTexto" style="font-style: italic;">RootPath</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Nome:</span><span class="f_CorpodoTexto"> Conexao01</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Descrição:</span><span class="f_CorpodoTexto"> </span><span class="f_CorpodoTexto">Conexão</span><span class="f_CorpodoTexto"> protheus-direto</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Servidor:</span><span class="f_CorpodoTexto"> Porta : 172.16.33.32:1234</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Ambiente:</span><span class="f_CorpodoTexto"> PROTHEUS11</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Empresa:</span><span class="f_CorpodoTexto"> T1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Filial:</span><span class="f_CorpodoTexto"> D SP 01 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Caminho:</span><span class="f_CorpodoTexto"> System_11 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Testando a Conexão</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">O recurso </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #515151;">Testar</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> permite verificar se os dados informados na conexão estão corretos e apresenta a mensagem </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #515151;">Conexão bem sucedida</span><span style="font-size: 11pt; font-family: 'Calibri';"> </span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">ao executá-la com êxito. Caso a mensagem não seja apresentada, retorne, e revise os parâmetros informados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Através destes três tipos de conexões é possível se conectar à qualquer banco de dados homologado pelo Sistema. Porém, a performance sempre será muito melhor no acesso à bancos de dados relacionais.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Configurando o appserver.ini</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Configurando o appserver.ini</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que o Balance Score Card seja executado é necessário configurar corretamente o arquivo AppServer.ini. Deve-se também habilitar o servidor Http do Protheus. O exemplo abaixo é apenas um guia, pois este arquivo é configurado pelo Assistente de Configuração do Servidor.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo das seções que devem ser acrescidas no arquivo de configuração:</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">[BscEnv] &nbsp;//Nome do Environment. Crie um nome exclusivo para o Balance Score Card</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">SourcePath=C:\Protheus11\apo  </span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">RootPath=C:\Protheus_Data</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">StartPath=\system\</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">RpoDb=top</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">RpoLanguage=portuguese</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">RpoVersion=110</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">LocalFiles=ADS</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">PictFormat=DEFAULT</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">DateFormat=DEFAULT</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">DBDataBase=MSSQL7</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">DBALIAS=BSC &nbsp;//Alias Criado para o Database do BSC</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">DBServer=SQLServer</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">HelpServer=ProtheusServer</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">[http] &nbsp;//Seção que habilita o Http no Protheus</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Enable=1</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Port=80</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">SessionTimeOut=3600 &nbsp;//Define o TimeOut de Inatividade do BSC</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">[dominio.com.br/bsc] &nbsp;//Seção com o nome do servidor seguido de "bsc"</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">FILERPOENABLE=FALSE</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Enable=1</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Path=c:\Protheus_data\bsc &nbsp;//o diretório bsc deve estar abaixo do rootpath</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Pragma=no-cache</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Server=Protheus11Server</span><span class="f_CorpoTextoDestaque"> &nbsp;//Informe o nome do Servidor do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">®</span><span class="f_CorpodoTexto"> </span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Port=80</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">ResponseJob=bsc2</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">DEFAULTPAGE=default.htm</span><span style="font-size: 11pt; font-family: 'Calibri'; color: #365f91;"> </span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">[BSC2] &nbsp;//ResponseJob</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">type=WebEx</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">ONSTART=StartWebEx</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">ONCONNECT=ConnectWebEx</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">ONEXIT=FinishWebEx</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">SigaWeb=BSC</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Instances=4,16,1</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">InactiveTimeout=90</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">environment=BscEnv &nbsp;//Informe o Environment correto</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">bscpath=\bsc\</span></p>
+<p style="text-align: justify; margin: 16px 0px 13px 13px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

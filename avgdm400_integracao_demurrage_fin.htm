@@ -1,0 +1,35 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Integração do Demurrage com o Financeiro (Exportação)</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Integração do Demurrage para o Financeiro (Exportação)</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Envio para o Câmbio</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Através dessa rotina, o demurrage pode ser enviado para o Financeiro do módulo de Exportação. Para um processo de demurrage ser enviado, este precisa atender as seguintes condições:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">O Processo de Demurrage precisa ter o campo </span><span class="f_Topicos" style="font-weight: bold;">Rev. Figures</span><span class="f_Topicos"> preenchido.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">O Processo de Demurrage precisa ter </span><span class="f_Topicos" style="font-weight: bold;">Data de Vencimento</span><span class="f_Topicos"> preenchida.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">O Processo de Demurrage não pode ter </span><span class="f_Topicos" style="font-weight: bold;">nenhuma parcela já enviada ao financeiro</span><span class="f_Topicos">.</span></td></tr></table></div><p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O valor rateado pelo sistema, pode ser alterado pelo usuário, mas caso o valor total do rateio seja diferente do valor </span><span class="f_CorpodoTexto">Rev. Figures</span><span class="f_CorpodoTexto">, será perguntado ao usuário se este deseja alterar o valor Rev. Figures.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao confirmar o rateio, o demurrage será enviado para o cambio da exportação e será gerada uma parcela para cada processo de embarque, poderão ser gerados os seguintes eventos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Evento 131 – Demurrage/Despatch a Pagar:</span><span class="f_Topicos"> Caso o tipo negociado seja demurrage e o campo cliente esteja vazio ou Caso o tipo negociado seja despatch e o campo cliente esteja preenchido.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Evento 132 – Demurrage/Despatch a Receber:</span><span class="f_Topicos"> Caso o tipo negociado seja demurrage e o campo cliente esteja preenchido ou Caso o tipo negociado seja despatch e o campo cliente esteja vazio.</span></td></tr></table></div><p>&nbsp;</p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Demurrage no Cambio da Exportação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O demurrage enviado pode ter o valor alterado no cambio da exportação, ao alterar o valor será exibida uma mensagem com o valor para qual o campo Rev. Figures será alterado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao excluir uma parcela de demurrage será exibida uma mensagem para confirmação, pois o valor Rev. Figures se alterado, reduzindo o valor da parcela. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao liquidar uma parcela de demurrage, a data de pagamento do processo de demurrage será preenchida com a data de liquidação da primeira parcela liquidada para este processo de demurrage.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após envio ao cambio, o demurrage não poderá ser alterado na manutenção de demurrage enquanto não forem estornadas todas as parcelas deste demurrage no cambio da exportação.</span></p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

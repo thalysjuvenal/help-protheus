@@ -1,0 +1,60 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Envio de Workflow</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Envio de Workflow</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O envio de workflow é feito quando for incluído um item em um chamado do <a href="tmka503a_teleatendimento.htm" target="_top" class="weblink">Teleatendimento</a> ou <a href="tmka510a_pendencias.htm" target="_top" class="weblink">Service Desk</a> com uma ação que esteja associada à algum modelo de </span><span class="f_CorpodoTexto" style="font-style: italic;">workflow</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para isso, uma conta de email deve ser configurada via configurador na opção </span><span class="f_CorpodoTexto" style="font-weight: bold;">Workflow | Contas de email</span><span class="f_CorpodoTexto">, o appserver.ini deve estar configurado para ativar o </span><span class="f_CorpodoTexto" style="font-style: italic;">workflow</span><span class="f_CorpodoTexto"> e o </span><span class="f_CorpodoTexto" style="font-style: italic;">scheduler</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[Onstart]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Jobs=Scheduler</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[Scheduler]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Main=WFONSTART</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENVIRONMENT= ;nome do ambiente</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[LOCALHOST]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENABLE=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ENVIRONMENT= ;nome do ambiente</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">INSTANCENAME=EMP01</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RESPONSEJOB=workflow</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">DEFAULTPAGE=wsindex.apw</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Path= ;caminho da pasta workflow no servidor, por exemplo C:\Protheus11\Protheus_DB2\workflow\</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Pragma=no-cache</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">RpcEnv= ;nome do ambiente</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ResponseJob=workflow</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">UploadPath=\metadata\upload</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[workflow]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">type=Web</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONSTART=StartWebEx</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONCONNECT=ConnectWebEx</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ONEXIT=FinishWebEx</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SigaWeb=WF</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PrepareIn= ;empresa e filial, por exemplo 99,01</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Instances=1,5,1,1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">InactiveTimeout=100</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Environment= ;nome do ambiente</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Debug=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">manual=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">trace=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Conout=1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Build=202060426</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">showheaders=1</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

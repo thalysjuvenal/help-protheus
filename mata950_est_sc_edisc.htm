@@ -1,0 +1,608 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>EDISC</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">EDISC - EDI - Fiscal - SEFAZ - SC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite a geração do arquivo pré-formatado para a importação do EDI - Fiscal, do estado de Santa Catarina.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A quem se destina</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Às transportadoras que trafegam com cargas por meio do estado de Santa Catarina.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objetivo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Reduzir o tempo de permanência dos veículos transportadores de cargas nos Postos Fiscais de Divisa do estado de Santa Catarina.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prazo de Entrega</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não há.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Competência</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estadual – de Santa Catarina.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Proprietário de Carga.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Versão do aplicativo contemplado pelo Microsiga Protheus®</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> 1.0.0.5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Onde encontrar o aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">http://www.sef.sc.gov.br/</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; height:36px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Legislação contemplada</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; height:36px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> ICMS/Lei nº. 10.297, de 26 de Dezembro de 1996/CAPITULO I DA INCIDÊNCIA (Art. 2º ao 7º)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Tipos de registros gerados</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Dados dos Documentos (NF's dos Clientes)</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">As informações contidas nesse registro são geradas a partir do arquivo de NF's dos Clientes</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom46.gif" width="27" height="22" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1.</span></td><td><span class="f_FontedaTabela">O preenchimento do campos MODELO é </span><span class="f_FontedaTabela" style="font-weight: bold;">obrigatório</span><span class="f_FontedaTabela">. Para que o mesmo seja preenchido corretamente é necessário criá-lo conforme instruções a seguir: Caso o campo não seja criado ou preenchido, automaticamente o sistema o preencherá com o número "1";</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2.</span></td><td><span class="f_FontedaTabela">O campo Código da Mercadoria ou Natureza da Carga é </span><span class="f_FontedaTabela" style="font-weight: bold;">opcional</span><span class="f_FontedaTabela">. Para que esse campo seja preenchido corretamente é necessário a adequação da tabela SX5 - Tabela V0 - de acordo com a Tabela de Códigos de Mercadorias fornecida pela Sefaz de Santa Catarina. O sistema buscará o Código da Mercadoria ou Natureza da Carga na tabela de grupo de produtos (SBM) no campo (BM_TIPGRU);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">3.</span></td><td><span class="f_FontedaTabela">O campo Código da Unidade de Medida campo Código da Unidade de Medida é </span><span class="f_FontedaTabela" style="font-weight: bold;">opcional</span><span class="f_FontedaTabela">. Para que esse campo seja preenchido corretamente é necessário a adequação da tabela SX5 - Tabela MG - de acordo com a Tabela de Códigos de Unidade de Medida fornecida pela SEFAZ de Santa Catarina. O sistema buscará o Código de Unidade de Medida na tabela de Notas Fiscais de Clientes (DTC) no campo (DTC_CODEMB).</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Informações Complementares</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. No cadastro de Tabelas (SX5), verifique registros:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Chave</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Açúcar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Álcool etílico (etanol), anidro ou hidratado, inclusive para outros fins, &nbsp;a granel.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Gasolina e Óleo Diesel</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Refrigerantes e bebidas alcoólicas, inclusive cerveja.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Carne bovina, resfriada ou congelada</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">7</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Farinha de trigo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cigarro</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">9</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Arroz</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Madeira</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">11</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cimento</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">12</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Feijão</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">13</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Óleo Comestível</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">14</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Couro Bovino</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Frango Resfriado ou congelado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Medicamentos</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">17</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sorvete</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">18</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Veículos automotores</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">19</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Motocicletas e cliclomotores</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">20</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pneumáticos, câmaras de ar e protetores de borracha</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">21</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tintas, vernizes e outras mercadorias da indústria química</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="59" style="width:59px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">V0</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">22</span></p>
+</td>
+<td valign="top" width="346" style="width:346px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Telhas, cumeeiras e caixas de água de cimento amianto e fibrocimento</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. No cadastro de Tabelas (SX5), verifique os seguintes registros:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AR &nbsp; &nbsp; ARROBA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CX &nbsp; &nbsp; CAIXA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CJ &nbsp; &nbsp; CONJUNTO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DE &nbsp; &nbsp; DEZENA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DZ &nbsp; &nbsp; DÚZIA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">FD &nbsp; &nbsp; FARDO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">GF &nbsp; &nbsp; GARRAFA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">GO &nbsp; &nbsp; GARRAFÃO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">9</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">JG &nbsp; &nbsp; &nbsp;JOGO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">LA &nbsp; &nbsp; &nbsp;LATA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">LE &nbsp; &nbsp; &nbsp;LOTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">12</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">LI &nbsp; &nbsp; &nbsp; LITRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">13</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M &nbsp; &nbsp; &nbsp; METRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">14</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M3 &nbsp; &nbsp; &nbsp;METRO CÚBICO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M2 &nbsp; &nbsp; &nbsp;METRO QUADRADO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MI &nbsp; &nbsp; &nbsp;MILHEIRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">17</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PT &nbsp; &nbsp; &nbsp;PACOTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">18</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PC &nbsp; &nbsp; PEÇA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">19</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PO &nbsp; &nbsp; POTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">KG &nbsp; &nbsp; KILO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">21</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">KM &nbsp; &nbsp; QUILÔMETRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">22</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RL &nbsp; &nbsp; ROLO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">23</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SO &nbsp; &nbsp; SACO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">24</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TO &nbsp; &nbsp; TONELADA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">UN &nbsp; &nbsp; UNIDADE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">26</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BO &nbsp; &nbsp; BOBINA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">27</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CA &nbsp; &nbsp; CABEÇA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">28</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CR &nbsp; &nbsp; CARRETEL</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">29</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CT &nbsp; &nbsp; CENTO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">30</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CM &nbsp; &nbsp; CENTÍMETRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">31</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CP &nbsp; &nbsp; CHAPA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">32</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">EN &nbsp; &nbsp; ENGRADADO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">33</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">GA &nbsp; &nbsp; GALÃO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">34</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">GR &nbsp; &nbsp; GRAMA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">35</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">GS &nbsp; &nbsp; GROSA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">36</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">LO &nbsp; &nbsp; LATÃO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">37</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PR &nbsp; &nbsp; PAR</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">38</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PA &nbsp; &nbsp; PASSAGEIRO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">39</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SA &nbsp; &nbsp; SACA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">40</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TR &nbsp; &nbsp; TORA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">98</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SI &nbsp; &nbsp; &nbsp;SEM IDENTIFICAÇÃO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="58" style="width:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="70" style="width:70px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">99</span></p>
+</td>
+<td valign="top" width="348" style="width:348px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">OT &nbsp; &nbsp; OUTROS</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span style="width:10px">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

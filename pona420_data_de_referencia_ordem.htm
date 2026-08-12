@@ -1,0 +1,43 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Data de Referência/Ordem</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if (location.search.lastIndexOf("toc=0")<=0) {
+  if (parent.frames.length==0) { parent.location.href="pona420.htm?pona420_data_de_referencia_ordem.htm"; }
+  else { parent.lazysync('pona420_data_de_referencia_ordem.htm'); }
+}
+//-->
+</script>
+<script type="text/javascript" src="highlight.js"></script></head>
+<body style="margin: 0px 0px 0px 0px; background: #FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table width="100%" border="0" cellspacing="0" cellpadding="5"><tr valign="top"><td align="left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Data de Referência/Ordem</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Data de Referência</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Cada dia do período de apontamento é considerado como uma data de referência. Quando é criado o calendário do funcionário, baseado nas informações da Tabela de Horário Padrão para um período, o Sistema gera os limites da </span><span class="f_CorpodoTexto" style="font-weight: bold;">Data de Referência</span><span class="f_CorpodoTexto">. Esses limites são identificados pelas duas colunas de data e hora limite que correspondem à data-hora inicial e final para um dia de apontamento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Desta forma, qualquer marcação que seja compreendida pelos limites de um dia pertence a este dia.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Supondo período de apontamento de 16/08/03 a 15/09/03, onde, para cada dia trabalhado, foi definido o horário de 22h às 02h e 03h às 05h, e os limites de 5 horas antes da entrada e 5 horas depois da saída.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Em 13/09, o funcionário registrou as marcações 04h37min. e 18h. A primeira marcação (04h37min.) pertence de fato ao dia 12 porquê, conforme as datas e horas limites, todas as marcações realizadas entre as 17h do dia 12 e 10h do dia 13 pertencem ao dia 12 e, da mesma forma, todas as marcações realizadas entre as 17h do dia 13 e 10h do dia 14 pertencem ao dia 13.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O exemplo utiliza um horário noturno , mas o mesmo modo de operação pode ser aplicado para o horário diurno.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Ordem</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Através dos limites da data de referência são calculadas as ordens para um período de apontamento, no momento da leitura ou do apontamento das marcações, de tal forma que, de acordo com o exemplo acima, a ordem da marcação 04h37min. poderá ser 28 e 29 para a marcação 18h. Observe que, embora as marcações tenham sido realizadas num mesmo dia, recaem em ordens diferentes.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

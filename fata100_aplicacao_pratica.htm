@@ -1,0 +1,403 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Aplicação Prática</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Aplicação Prática</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">A regra é avaliada na confirmação da inclusão ou alteração de um pedido de venda.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">O pedido é aprovado se não existir regra de negócio cadastrada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Se na pasta </span><span class="f_Topicos" style="font-weight: bold;">Negociação</span><span class="f_Topicos"> existirem apenas os itens do tipo </span><span class="f_Topicos" style="font-weight: bold;">Regra</span><span class="f_Topicos">, o Sistema assume que o pedido está bloqueado até que um item desse tipo o libere.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">O sistema verifica se algum item da pasta </span><span class="f_Topicos" style="font-weight: bold;">Negociação</span><span class="f_Topicos"> atende ao pedido. Se sim, o pedido é liberado, caso contrário permanece bloqueado.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Nas pastas seguintes, são realizadas as mesmas verificações até que algum item volte a bloquear o pedido, pois caso ocorra uma exceção, tanto no limite de desconto como na pasta </span><span class="f_Topicos" style="font-weight: bold;">Comercialização</span><span class="f_Topicos"> que o bloqueie novamente o pedido, ele não é liberado.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Se na pasta </span><span class="f_Topicos" style="font-weight: bold;">Negociação</span><span class="f_Topicos"> existirem apenas os itens do tipo </span><span class="f_Topicos" style="font-weight: bold;">Exceção</span><span class="f_Topicos">, o Sistema assume que o pedido estará liberado até que um item desse tipo o bloqueie.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom44.gif" width="26" height="21" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para itens dos tipos </span><span class="f_CorpodoTexto" style="font-weight: bold;">Regra</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">Exceção</span><span class="f_FontedaTabela">, localizados</span><span class="f_FontedaTabela" style="font-weight: bold;"> </span><span class="f_FontedaTabela">na pasta </span><span class="f_FontedaTabela" style="font-weight: bold;">Negociação</span><span class="f_FontedaTabela">, inicialmente o pedido fica bloqueado, até que algum item o libere ou o bloqueie novamente, conforme ordem cadastrada na regra de negócios.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 1</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #008000;">Pedido liberado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 2</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #008000;">Pedido liberado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 3</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 4</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 5</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 6</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 7</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="top" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #008000;">Pedido liberado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 8</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="10%" bgcolor="#ebf0ff" style="width:10%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="10%" bgcolor="#ebf0ff" style="width:10%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="13%" bgcolor="#ebf0ff" style="width:13%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="11%" bgcolor="#ebf0ff" style="width:11%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Desconto</span></p>
+</td>
+<td valign="middle" width="9%" bgcolor="#ebf0ff" style="width:9%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+<td valign="middle" width="9%" bgcolor="#ebf0ff" style="width:9%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Desconto pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10%</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">15%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">002</span></p>
+</td>
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="20%" bgcolor="#c0c0c0" style="width:20%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="4" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo 9</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 55px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" bgcolor="#ebf0ff" style="width:15%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><br>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Regra</span></p>
+</td>
+<td valign="middle" width="12%" bgcolor="#ebf0ff" style="width:12%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="middle" width="19%" bgcolor="#ebf0ff" style="width:19%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Pedido</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Exceção</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Produto</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Regra</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#c0c0c0" style="width:15%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+<td colspan="3" valign="top" width="43%" bgcolor="#c0c0c0" style="width:43%; background-color:#c0c0c0; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center; background: #c0c0c0;"><span class="f_FontedaTabela" style="font-weight: bold; color: #ff0000;">Pedido bloqueado</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

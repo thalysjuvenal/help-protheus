@@ -1,0 +1,119 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Integração Siscomex X SIGAEIC de DI&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Integração Siscomex X SIGAEIC de DI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este programa lê dados de tabelas do arquivo "IMPORT.MDB" do Siscomex – Importação e retorna-os para o SIGAEIC. Para sua execução, alguns parâmetros são informados no Configurador – opção "Tabelas" - conforme o seguinte exemplo para a máquina “A1”:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="575" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="19%" bgcolor="#efeff8" style="width:19%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">X5_TABELA</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#efeff8" style="width:18%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">X5_CHAVE</span></p>
+</td>
+<td valign="top" width="19%" bgcolor="#efeff8" style="width:19%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">X5_DESCRI</span></p>
+</td>
+<td valign="top" width="45%" bgcolor="#efeff8" style="width:45%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição do uso do campo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">CE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">A1DBF</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela"> \SYSTEM\</span></p>
+</td>
+<td valign="middle" width="45%" style="width:45%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Diretório temporário para geração dos arquivos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">CE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">A1DI</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">\SYSTEM\</span></p>
+</td>
+<td valign="middle" width="45%" style="width:45%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Diretório temporário para gravação do arquivo TXT da DI de estrutura própria.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">CE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">A1MDB</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">\\MAQUINA\SISCOPRD\IMPORT.PRD</span></p>
+</td>
+<td valign="middle" width="45%" style="width:45%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Diretório do Siscomex.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">CE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">A1TF</span></p>
+</td>
+<td valign="middle" width="19%" style="width:19%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">\SYSTEM\</span></p>
+</td>
+<td valign="middle" width="45%" style="width:45%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Diretório temporário para geração do arquivo de LI.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para diagnóstico (status) da DI, é utilizada a tabela:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="570" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="35%" bgcolor="#efeff8" style="width:35%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="33%" bgcolor="#efeff8" style="width:33%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabelas do Siscomex</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tabela DBF &nbsp;temporária SIGAEIC</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" style="width:35%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Atualização de Número de DI</span></p>
+</td>
+<td valign="middle" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">"DI_DIAGNÓSTICO_PROPRIA"</span></p>
+</td>
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela"> Máquina + "TF_DI" ou “A1TF_DI”</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="35%" style="width:35%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Descrição de erros</span></p>
+</td>
+<td valign="middle" width="33%" style="width:33%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">“DIAGNÓSTICO_ERROS”</span></p>
+</td>
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">EICDIAG</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para a executar a leitura do diagnóstico no Siscomex:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Clique no atalho que aciona o SiscCad.exe. Será apresentada uma tela com as opções para integração do diagnóstico da DI.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os campos selecionando "Todos os Processos" ou "Um Processo Especifico".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Clique em "Confirma".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Aguarde a mensagem "Operação Concluída com Sucesso".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Clique em "Sair" para concluir a operação.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 31px;"><span class="f_FontedaTabela">O atalho deve estar configurado conforme o exemplo a seguir:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 31px;"><span class="f_FontedaTabela">X:\REMOTE\SISCCAD.EXE EXEC=DIAG_DI DIAS=30 MAQUINA=A1 MDB=C:\SISCOPRD\IMPORT.PRD\ DBF=X:\Protheus8\SYSTEM\</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,1190 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Características da Integração</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Recebe o número de cada Ordem de Produção e Compra criada no ERP.,Receive,ReturnConfirmationDBR" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Acesso as tabelas no Microsiga Protheus: Exclusivo x Compartilhado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A integração contempla as situações de tabelas compartilhadas e exclusivas existentes no Microsiga Protheus, sendo que existem algumas restrições que devem ser respeitadas:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Estrutura: Não podem existir estruturas diferenciadas para um mesmo item, independente se as tabelas de estrutura e item estejam configuradas como compartilhadas ou exclusivas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Caso exista estrutura para mais de uma filial, somente a da primeira filial será considerada;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Um mesmo código de item não poderá existir em mais de um estabelecimento, pois o controle de Item do APS não é por estabelecimento. Ex: Item 00A41 vinculado ao Estab 1 e 2, sendo que no Estab 1, ele possui a descrição “Madeira” e no Estab 2 possui a descrição </span><span class="f_CorpodoTexto" style="font-weight: bold;">Chapa de Aço.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Para alguns cadastros do Microsiga Protheus, há uma limitação quando usados de forma exclusiva. Para estas entidades, quando houver registros de filiais distintas, porém de mesmo código, sempre será considerado o primeiro registro encontrado, desconsiderando-se os demais. São estas entidades:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Recursos;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Tipo de Produtos;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Ferramentas;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Centro de Trabalho;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Grupo de Produtos;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">o Unidade de Medida.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Empresa: a integração APS x Microsiga Protheus é monoempresa, ou seja, o APS só lê dados de uma só empresa do Microsiga Protheus. Assim, para cada empresa existente no Microsiga Protheus, seria necessário uma base do APS (bancos mgdbr e movdbr).</span></p>
+<p class="p_Heading1" style="text-indent: -3px; border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1"> Entidades / Transações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na Atualização de Dados do Planejamento, o APS acessa o banco de dados Microsiga Protheus para busca de dados das seguintes entidades:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="100" bgcolor="#ebf0ff" style="width:100px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Entidade</span></p>
+</td>
+<td valign="middle" width="196" bgcolor="#ebf0ff" style="width:196px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="middle" width="91" bgcolor="#ebf0ff" style="width:91px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Alias APS</span></p>
+</td>
+<td valign="middle" width="84" bgcolor="#ebf0ff" style="width:84px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Alias Protheus</span></p>
+</td>
+<td valign="middle" width="142" bgcolor="#ebf0ff" style="width:142px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Rotina (s) Protheus</span></p>
+</td>
+<td valign="middle" width="176" bgcolor="#ebf0ff" style="width:176px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Filtro aplicado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Grupo de Estoque* </span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Classificação dos itens conforme Grupo de Estoque.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">grp-estoq-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SX5</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Dicionário de Dados (CFGX031)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nenhum.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Centro de trabalho*</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Indica quais são as máquinas pertencentes a um grupo de máquinas.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ctrab-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SH1</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Recursos (MATA610)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Ferramenta*</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ferramentas de produção, restritivas e não-restritivas.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ferram-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SH4</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ferramentas (MATA620)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Grupo de Máquina*</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Agrupamento de máquinas similares.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">gm-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SHB</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro de Trabalho (MATA770)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Família de Material</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Classificação dos itens conforme família de materiais.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">familia-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SBM</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo de Produtos (MATA035)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Unidade de Medida</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Unidades de medida utilizadas pelos itens.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">unid-medid-dbr</span></p>
+</td>
+<td valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SAH</span></p>
+</td>
+<td valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Unidades de Medida (QIEA030)</span></p>
+</td>
+<td valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Roteiros de Fabricação</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lista de operações que usadas na fabricação de um ou mais itens.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">rot-fab-dbr</span></p>
+</td>
+<td rowspan="6" valign="top" width="84" style="width:84px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SG2 &nbsp; &nbsp; &nbsp; &nbsp;  </span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SH2 </span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SH3</span></p>
+</td>
+<td rowspan="6" valign="top" width="142" style="width:142px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações (MATA630)</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Recursos (MATA610)</span></p>
+</td>
+<td rowspan="6" valign="top" width="176" style="width:176px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Quando houver roteiros de fabricação diferentes por filial:</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">- Além de incluir operações para as filiais diferentes, é necessário que no cadastro de Produto do Microsiga Protheus os itens existam nas duas filiais (tanto o produto acabado quando seus semiacabados e comprados);</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">- No APS, quando utilizado um cenário monoestabelecimento, o roteiro utilizado será sempre o da filial padrão do item (que será a primeira filial encontrada. Exemplo: 01);</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">- Quando utilizado um cenário multiestabelecimento, o roteiro utilizado será o da malha informada no cenário (exemplo: malha do cenário com estabelecimento 02, usa roteiro da filial 02).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Ferramentas da operação</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ferramentas utilizadas pela operação.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">op-ferr-dbr</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Centros de trabalhos válidos da operação (opcional)</span></p>
+</td>
+<td valign="middle" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Máquinas válidas para cada operação.</span></p>
+</td>
+<td valign="middle" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ctrab-op-dbr</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Roteiros do item</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Vincula um roteiro de fabricação a um item.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">rot-item-dbr</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Processo de fabricação do item</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Indica o roteiro e lista de componentes a ser utilizado na produção conforme parâmetros determinados.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">proces-item-dbr</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Operações do item \ do roteiro</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações realizadas na fabricação do item.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">operac-engr</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Item</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Parâmetros dos itens (normais, DD, configurados).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">item-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB1</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Produtos (MATA010)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Entra MRP</span><span class="f_CorpodoTexto"> (B1_MRP)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">como </span><span class="f_CorpodoTexto" style="font-weight: bold;">Sim.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Itens diferente de mão-de-obra</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">(MOD).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Item / Estabelecimento</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Parâmetros dos itens x estabelecimento.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">item-estab-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SBZ</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Indicadores de Produtos (MATA018)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nenhum.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Estrutura*</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lista de materiais para fabricação do item.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">estrut-item-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SG1</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Estruturas (MATA200)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Componentes de quantidade variável (G1_FIXVAT = ‘V’) são trazidos para o APS. Não traz componentes com quantidade fixa.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Ordem de Produção /Ordem de Compra</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de compra e produção existentes no ERP.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ord-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC1 &nbsp; &nbsp; </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC7 &nbsp;  </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC2</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Solicitações de Compra (MATA110)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos de Compra (MATA120)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos sem eliminação de resíduo (C?_RESIDUO &lt;&gt; ‘S’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos com saldo (C?_QUANT &gt; C?_QUJE).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não suspensos</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">(C2_STATUS &lt;&gt; ‘U’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não encerrados</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">(C2_DATRF = ‘’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Operação da OP</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações da ordem de produção.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">op-ord-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SHY</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações com saldo (HY_QUANT &gt; 0).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações não encerradas (H6_PT = ‘T’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações vinculadas a itens que não sejam fantasma</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Reserva da OP</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Reservas da Ordem de produção, indica os itens previstos na fabricação (não indica que o item está reservado no estoque).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">res-ord-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SD4</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Reservas com saldo (D4_QUANT &lt;&gt; 0).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Saldos em Estoque</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos em estoque oriundos do ERP.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">sdo-estoq-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB2</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB8</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos em Estoque (MATA225)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lotes (MATC060)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos disponíveis (B2_STATUS &lt;&gt; ‘2’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Pedidos de venda</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos de vendas oriundos do ERP.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">pdven-dbr</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC5</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC6  </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC9</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos de Venda (MATA410)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos tipo Normal (C5_TIPO = ‘N’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Saldo em poder de terceiros</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos de estoque em poder de terceiros.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">sdo-terc-db</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SD1</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SD2</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SF4</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documento de Entrada (MATA103)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documento de Saída (MATA460A)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tipos Entrada/Saida (MATA080)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos com TES de transferência entre filiais (F4_TRANFIL = ‘1’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Fornecedores*</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Fornecedores para apontamento de causa de murphies.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">bmg-fornec</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 3px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SA2</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Fornecedores (MATA020)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se alias exclusivo no Microsiga Protheus e existirem códigos iguais em filiais diferentes, irá considerar o primeiro registro cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -4px; margin: 0px 0px 11px 4px;"><span class="f_CorpodoTexto">Depósitos</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Depósitos disponíveis para serem</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">vinculados a malha.</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">bmg-depos</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 3px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB2</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos em Estoque (MATA225)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nenhum</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">(*) Para essas tabelas é necessário que o modo de acesso seja compartilhado. Caso o modo de acesso seja exclusivo e haja duplicidade de código do registro, será trazido para o APS somente o primeiro registro encontrado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na Atualização de Dados do Pontos de Controle, o APS acessa o banco de dados Microsiga Protheus para busca de dados das seguintes entidades.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Entidade</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -7px; margin: 0px 0px 11px 7px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Alias APS</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Alias Protheus</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Rotina (s) Protheus</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Filtro Aplicado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Status das Programações</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Programação de produção gerada pelo DBR, e atualizada na Atualização Pontos de Controle (BM0200).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">bmg-programacao</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC2</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SG2</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SH6</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC5</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações (MATA630)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Apontamentos (MATA681)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos de Venda (MATA410)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos sem eliminação de resíduo (C?_RESIDUO &lt;&gt; ‘S’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos com saldo (C?_QUANT &gt; C?_QUJE).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não suspensos (C2_STATUS &lt;&gt; ‘U’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não encerrados (C2_DATRF = ‘’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Necessidades de material</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Necessidades de Material geradas pelo DBR, e atualizadas na Atualização Pontos de Controle (BM0200).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">bmg-necessidades</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SD4</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SGF</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operações X Componentes (MATA635)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Reservas com saldo (D4_QUANT &lt;&gt; 0).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Inventário das reservas (saldos)</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldo de Estoque dos Itens MTS, importados na atualização Pontos de Controle (BM0200).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">sdo-estoq-mts</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB2</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SB8</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos em Estoque (MATA225) </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lotes (MATC060)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Saldos disponíveis (B2_STATUS &lt;&gt; ‘2’).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100" style="width:100px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">OC e OP</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Item MTS</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção e Compra Itens MTS importadas na atualização Pontos de Controle</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">(BM0200).</span></p>
+</td>
+<td valign="top" width="91" style="width:91px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">bmg-ord-mts</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC1</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC7</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">SC2</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Solicitações de Compra (MATA110)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Pedidos de Compra (MATA120)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ordens de Produção (MATA650)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos sem eliminação de resíduo (C?_RESIDUO &lt;&gt; ‘S’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos com saldo (C?_QUANT &gt; C?_QUJE).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não suspensos (C2_STATUS &lt;&gt; ‘U’).</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Documentos não encerrados (C2_DATRF = ‘’).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na Confirmação da Programação, o APS utilizam as seguintes transações para integração:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Entidade</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="top" width="570" style="width:570px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Objetivo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ConfirmationDBR</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Sender</span></p>
+</td>
+<td valign="top" width="570" style="width:570px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">Envia a Ordens de Produção, Operações da Ordem de Produção e Ordens de Compra.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">ReturnConfirmationDBR</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Receive</span></p>
+</td>
+<td valign="top" width="570" style="width:570px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">Recebe o número de cada Ordem de Produção e Compra criada no ERP.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 22px;"><span class="f_Heading1">Entidades do APS sem correspondente no Microsiga Protheus</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As tabelas listadas abaixo foram entidades identificadas no APS que não possuem correspondência nas tabelas do Microsiga Protheus. Para cada caso foi adotada uma solução conforme segue.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O APS não trata o conceito de grade existente no Microsiga Protheus. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tabelas em que serão utilizadas informações cadastradas no APS:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Tabela</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -6px; margin: 0px 0px 11px 6px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Solução</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Calendário</span></p>
+</td>
+<td rowspan="2" valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -6px; margin: 0px 0px 11px 6px;"><span class="f_CorpodoTexto">Utilizar a rotina Manutenção de calendário (DB0137).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Datas Calendário</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Turno</span></p>
+</td>
+<td rowspan="2" valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -6px; margin: 0px 0px 11px 6px;"><span class="f_CorpodoTexto">Utilizar a rotina Modelos de turnos (DB0138).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Turno Dia</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Estabelecimento*</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Utilizar a rotina Estabelecimento / Filial (DB0136), acessada através da rotina Manutenção Cenário (DB0101)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo de Maquina x Modelos</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Turno (Turno GM)</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Relaciona os modelos de turno utilizados pelo grupo de máquina. Como a informação não existe no Microsiga Protheus será</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">considerado para todos os grupos de máquina o turno informado nos Parâmetros do Cenário (DB0101). Utilizar a</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">rotina de Relacionamento GM x Turno (DB0139)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Turnos de exceção</span></p>
+</td>
+<td rowspan="8" valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">São informações que devem ser cadastradas diretamente no TOTVS APS, pois não há entidades correspondentes no Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Detalhes Turno Exceção</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código Redutor Preparação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Matriz Redutor Preparação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Recurso Secundário</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Recurso Secundário x Centro de</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Trabalho</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Recurso Secundário x Operação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo de Máquina x Grupo de</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Máquina Alternativo</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tabelas em que serão criadas com somente um registro (valor fixo):</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Linha de Produção</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 4px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Indica a linha de produção da ordem de produção.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Planejador</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 4px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Planejador das ordens de produção.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Área de Produção</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 4px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Agrupa os grupos de máquina em áreas.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tabelas que não serão consideradas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Referência*</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Códigos de referência válidos (variações do item).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Referências do item*</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Referência do item (variações de um item, como cor ou tamanho).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Referências da estrutura*</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Relaciona referências dos itens pais e itens filhos da estrutura.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="193" style="width:193px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operação Padrão</span></p>
+</td>
+<td valign="top" width="606" style="width:606px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Operação Padrão da engenharia.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">* Entidades que não serão utilizadas na integração, pois no Microsiga Protheus constará sempre o código do item/produto, já contemplando o que é referência/grade no APS.</span></p>
+<p class="p_Heading1" style="text-indent: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Campos do APS e seus correspondentes no Microsiga Protheus</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">São os campos que são atualizados no APS através dos dados do Microsiga Protheus. Os campos que não existem no Microsiga Protheus podem ser atualizados diretamente no APS. Ao executar novamente o passo da atualização, essas alterações não serão sobrescritas. Porém se o campo existir no Microsiga Protheus, ou tiver algum correspondente, ele será sobrescrito com o valor vindo do Microsiga Protheus toda vez que for rodado a atualização e solicitado para atualizar tal tabela.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nas tabelas abaixo estão os campos das principais entidades que serão atualizados do Microsiga Protheus.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os demais campos são informados diretamente no APS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Família Materiais </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Cód. Grupo</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Família</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Desc. Grupo</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Item Manufatura</span></p>
+<p>&nbsp;</p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Política</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Na primeira atualização, respeitará a regra abaixo:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Fabricados: Se houver lote econômico informado no Microsiga Protheus, esse item será Lote Econômico, senão será Nível Superior.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Comprados: Todos os comprados serão Período Fixo.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nas demais atualizações será mantido o valor parametrizado no APS.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote Mínimo para fabricado e Qtd Embalag para comprado.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote Múltiplo</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">No Microsiga Protheus, o Lote Mínimo indica a quantidade mínima a ser produzida após o Lote Econômico,ou seja, é similar ao Lote Múltiplo no APS. Para comprados, usamos o campo Qtd. Embalag. do Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote Econômico</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Família</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tipo Dec. OP</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Quantidade Fracionada</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Se Tipo for igual a Normal, virá para o APS marcado como Quantidade Fracionada, caso contrário, virá desmarcado, pois arredonda a fração.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Segurança</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Quantidade Segurança</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Entrega</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ressupr Fornec</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Para Itens Comprados -No APS é convertido para dias, conforme parametrizado no Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Entrega</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ressupr Fabric</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Para Itens Fabricados - No APS é convertido para dias, conforme parametrizado no Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Filial</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Estabelecimento</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Custo Stand.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Valor Item</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">O campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Valor item </span><span class="f_CorpodoTexto">é exibido em consultas e relatórios, por exemplo a Consulta de Ganho, Consumo e Desembolso (db0416)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Campos sem correspondente no Microsiga Protheus</span><span class="f_CorpodoTexto">: Fator Refugo, Horizonte Fixo, Período Fixo, Quantidade Perda, Ressupr Compras, Ressupr CQ Compras, Prioridade, Planejador, Antecipação, Lote Mínimo, Lote Máximo, Arredonda Sobra, Divide Ordem</span><span style="font-size: 11pt; font-family: 'Times-Roman';">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Ferramenta Produção</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código </span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Ferramenta</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Grupo de Máquinas (Centro de Trabalho)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código C. T.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo Máquina</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">A entidade grupo de maquina no APS corresponde à entidade centro de trabalho do Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nome</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Centro de Trabalho (Recurso)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro Trabalho</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">A entidade centro de trabalho no APS corresponde à entidade recurso do Microsiga Protheus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nome Recurso</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro Trab</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo Máquina</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Campos sem correspondente no Microsiga Protheus</span><span class="f_CorpodoTexto">: O campo Eficiencia Ctrab no APS poderia ser atualizado com o valor do campo M.O (efic) do Microsiga Protheus, porém, como no Microsiga Protheus não é possível valores decimais(Ex.: 1,2), optamos por deixar o usuário informar esse valor no APS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Centro de Trabalho (Válido)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código (Recurso)</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro Trabalho</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Para cadastrar um centro de trabalho válido no Microsiga Protheus existem 3 opções:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">1) Informar o recurso na própria operação.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">2) Diretamente no recurso principal (SH2 – Recursos alternativos/secundários): estes serão válidos para todas as operações que utilizam o recurso principal.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">3) Específico para a operação (SH3 – Recursos alternativos por operação): estes serão validos somente para a operação cadastrada.  </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lembrando que no APS, o Centro de Trabalho Válido precisa pertencer ao mesmo Grupo de Máquina da Operação.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Nome Recurso</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro Trab</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo Máquina</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Roteiro Fabricação – Operações</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operação</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operação</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descr. Oper</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Centro. Trab.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Grupo Máquina</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Setup (Hs)</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Preparação</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Padrão</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Máquina</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote Padrão</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Unid.</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Início Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Padrão 01/01/0001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Fim Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Padrão 31/12/9999</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Campos sem Correspondente no Microsiga Protheus</span><span class="f_CorpodoTexto">: Tempo Homem, Tempo Significativo, Lote Padrão, Lote Múltiplo, Lote Mínimo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Roteiro Fabricação – Relação Item x Roteiro</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -38px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Produto</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Item</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -35px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -35px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Inic Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -35px;"><span class="f_CorpodoTexto">Padrão 01/01/0001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Fim Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -35px;"><span class="f_CorpodoTexto">Padrão 31/12/9999</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Roteiro Fabricação - Rede PERT</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Oper Predec</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Código da Operação Predecessora do Item cadastrado no Microsiga Protheus</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição da Operação Predecessora do Item cadastrado No Microsiga Protheus</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Operação</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Op Suces</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descr. Oper</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Sobre.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Lote Transferência</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Quando o Tipo Sobrep. = Tempo ou Quantidade</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Sobre.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">% Overlap</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Quando o Tipo Sobrep. = Percentual</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">tempo Fim.</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Tempo Transp</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Vale salientar que para as ordens de produção firmes o overlap, lote de transferência e tempo de transporte considerados será sempre o da engenharia do produto no Microsiga Protheus (Exemplo: Se alterar o tempo fim na engenharia do Microsiga Protheus, afetará as ordens firmes).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Processo Fabricação – Roteiros</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Roteiro</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto">Menor valor do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Recno WT </span><span class="f_CorpodoTexto">do Produto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Descrição</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto">Formado pelo Código do Produto / Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Inic Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto">Padrão 01/01/0001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Fim Validade</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:34px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto">Padrão 31/12/9999</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Processo Fabricação – Processos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no Microsiga Protheus</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Campo no APS</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto" style="font-weight: bold;">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Roteiro</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -38px;"><span class="f_CorpodoTexto">Menor valor do campo</span><span class="f_CorpodoTexto" style="font-weight: bold;"> Recno WT</span><span class="f_CorpodoTexto"> do Produto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="139" style="width:139px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: 1px; margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Filial</span></p>
+</td>
+<td valign="top" width="99" style="width:99px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="margin: 0px 0px 11px 0px;"><span class="f_CorpodoTexto">Estabelecimento</span></p>
+</td>
+<td valign="top" width="554" style="width:554px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-indent: -1px; margin: 0px 0px 11px 1px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tais informações poderão ser visualizadas nas próprias telas do sistema, ao clicar no botão que aparecer ao lado direito de cada campo atualizado com informações do Microsiga Protheus.</span></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 22px;"><span class="f_Heading1">Numeração de ordens de produção e compras</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Serão importadas todas as ordens de produção, operações da ordem de produção e ordens de compras (solicitação e pedido de compra do Microsiga Protheus) para o APS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Ordem de Produção: Número da OP + Item + Sequencia + Filial (SC2.C2_NUM + SC2.C2_ITEM + SC2.C2_SEQUEN + SC2.C2_FILIAL). A formatação ficará de </span><span class="f_CorpodoTexto" style="font-weight: bold;">XXXXXX.99.999.99</span><span class="f_CorpodoTexto">:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#9642;</span></td><td><span class="f_Topicos2">o Quando integrado ao APS, o Protheus não gera as ordens dos intermediários (PIs).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#9642;</span></td><td><span class="f_Topicos2">o O campo Grade (SC2.C2_ITEMGRD) não é considerado. Assim, ordens de produção com o mesmo número (SC2.C2_NUM + SC2.C2_ITEM + SC2.C2_SEQUEN + SC2.C2_FILIAL) e grades diferente, será importado apenas a primeira ordem encontrada;</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Ordem de Compra: Pode ser importado a partir de uma solicitação de compra, com os campos Número da Solicitação + Item + Filial (SC1.C1_NUM + SC1.C1_ITEM + SC1.C1_FILIAL) ou de um pedido de venda, com os campos Número do Pedido + Item + Filial (SC7.C7_NUM + SC7.C7_ITEM + SC7.C7_FILIAL). Para diferenciar as solicitações e pedidos no APS, será usada a abreviação SC para solicitação de compra e PC para pedido de compra. Essa abreviação estará composta no código da ordem. A formatação ficará de </span><span class="f_CorpodoTexto" style="font-weight: bold;">999999.9999.SC.99</span><span class="f_CorpodoTexto"> para solicitação de compra e </span><span class="f_CorpodoTexto" style="font-weight: bold;">999999.9999.PC.99</span><span class="f_CorpodoTexto"> para pedido de compra.</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Horizonte Fixo e Eliminação de Ordens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando integrado ao Datasul EMS, o APS possui uma tratativa para trazer do ERP somente as ordens de compra e produção dentro do horizonte fixo. Na integração com o Microsiga Protheus serão trazidas todas as ordens de compra e produção, não considerando o horizonte fixo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Da mesma forma, ao confirmar a programação, o APS não irá eliminar as ordens de produção e compra fora do horizonte fixo.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

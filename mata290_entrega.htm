@@ -1,0 +1,33 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Entrega</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tempo de Reposição ou Prazo de Entrega</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">(informado no cadastro de produtos)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É o número de horas, dias, semanas, meses, etc, que indica para o sistema, qual o tempo de entrega ou fabricação de um produto, a partir do recebimento de seu pedido, ou da abertura de sua OP.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para produtos cujo prazo de entrega dependem de outras grandezas ou características, não sendo um período fixo, pode ser utilizada fórmula que deve ser cadastrada no &nbsp;Módulo Configurador.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste caso, informa-se o campo “Fórmula Prazo”, pois o campo “Prazo de Entrega” deve ser utilizado para prazos fixos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema utiliza preferencialmente o campo “Fórmula Prazo” e na sua falta o “Prazo de Entrega” tradicional.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A variável “QUANTIDADE” pode ser utilizada na fórmula do prazo de entrega para se obter a quantidade real que se pretende avaliar o prazo de entrega. Por exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Supondo um produto cujo prazo de entrega seja de 10 lotes econômicos por dia.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A fórmula para expressar o prazo de entrega deste produto &nbsp;no campo “Fórmula Prazo” será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Round((QUANTIDADE/(10*B1_LOTE)),0)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta fórmula retornará o prazo em DIAS, necessários para a produção de uma determinada quantidade planejada através do MRP ou o tempo total a ser gasto para a produção de uma determinada Ordem de Produção e demais rotinas que tratam o prazo de entrega.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

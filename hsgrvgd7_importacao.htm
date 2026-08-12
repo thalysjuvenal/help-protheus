@@ -1,0 +1,116 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Importação de despesas&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Importação de despesas de procedimentos laboratoriais</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem por objetivo a geração de despesas de procedimentos através da importação de arquivo texto, simulando a digitação do procedimento no lançamento de despesas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este programa surgiu da necessidade de importar os procedimentos realizados no laboratório para serem faturados pelo sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Inicialmente o programa exibe as perguntas, solicitando o médico e os tipos de guia para cada tipo de atendimento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Isto porque, caso seja necessária a criação de uma guia para o lançamento da despesa importada, ela vai ser gerada para o médico e o tipo de guia informado será conforme o tipo do atendimento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O código do médico também será utilizado na geração do registro da despesa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir deverá ser indicado o arquivo texto a ser importado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Será considerado o registro do arquivo texto com comprimento de 254 caracteres e os campos necessários (posição e tamanho) como mostra o exemplo abaixo:</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table align="center" width="83%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Atributo</span></p>
+</td>
+<td valign="middle" width="18%" bgcolor="#efeff8" style="width:18%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Posição Inicial</span></p>
+</td>
+<td valign="middle" width="18%" bgcolor="#efeff8" style="width:18%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Observação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">REGATE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DATA DESPESA</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">FORMATO dd/mm/aaaa</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">HORA DESPESA</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MINUTO DESPESA</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">22</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CÓDIGO PROCEDIMENTO</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="30%" bgcolor="#efeff8" style="width:30%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">QUANTIDADE</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">33</span></p>
+</td>
+<td valign="middle" width="18%" style="width:18%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="34%" style="width:34%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O programa fará leitura sequencial de todos os registros do arquivo texto, executando a cada um:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Verificação da existência do atendimento;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Obtenção do plano padrão do paciente;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Pesquisa da guia do atendimento, através do código do atendimento e o tipo da guia (conforme tipo do atendimento e tipo da guia dos parâmetros);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Caso não seja encontrada a guia, será gerada uma nova, para viabilizar a geração da despesa;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Se a guia for encontrada, ele deve estar no Posto de Enfermagem (Status = </span><span class="f_Topicos" style="font-weight: bold;">0</span><span class="f_Topicos">) ou ainda no Controle do Faturamento (Status = </span><span class="f_Topicos" style="font-weight: bold;">1</span><span class="f_Topicos">);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Em seguida, é pesquisado o registro do procedimento (na tabela GD7), pelo número da guia, código do procedimento, data e hora da despesa (do arquivo texto);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">A despesa não pode já existir na tabela de despesa. Se já estiver significa que a mesma já foi importada;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">O último passo é a própria geração da despesa.</span></td></tr></table></div><p style="text-align: justify; margin: 0px 0px 0px -5px;"><span style="font-size: 8pt; font-family: 'Verdana';"> &nbsp; &nbsp; </span></p>
+<p class="p_Subtitulo2"><span style="font-size: 8pt; font-family: 'Verdana';">  </span><span class="f_Subtitulo2"> &nbsp;No processamento das despesas podem ocorrer algumas inconsistências:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Atendimento/Paciente não Encontrado</span><span class="f_Topicos">: o atendimento indicado no registro não foi encontrado na tabela de atendimentos;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Reg. Pac. Bloqueado ou Faturado</span><span class="f_Topicos">: quando o status da guia for diferente de </span><span class="f_Topicos" style="font-weight: bold;">0</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">1</span><span class="f_Topicos">;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Paciente já foi Importado</span><span class="f_Topicos">: quando a despesa já se encontra cadastrada na tabela de despesas de procedimento, acessada pelo número da guia, código do procedimento, data e hora da despesa;</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Quando utilizar esta rotina:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A importação das despesas laboratoriais acontecerá após a realização do atendimento: </span><span class="f_CorpodoTexto" style="font-weight: bold;">Ambulatorial/ Pronto Atendimento/ Internação.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas Prévias</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspm24aa.htm" target="_top" class="weblink">Atendimento Ambulatorial</a>/ <a href="hspm24pa.htm" target="_top" class="weblink">Pronto Atendimento</a>/ <a href="hspm24ai.htm" target="_top" class="weblink">Atendimento de Internação</a>/ <a href="hspahm30.htm" target="_top" class="weblink">Posto de Enfermagem</a>/<a href="hspahm35.htm" target="_top" class="weblink"> Centro Cirúrgico.</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2"> Rotinas Subsequentes</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha80.htm" target="_top" class="weblink">Localização de Contas</a>/ <a href="hspahp12.htm" target="_top" class="weblink">Auditoria de Contas</a>/ <a href="hspahp18.htm" target="_top" class="weblink">Geração de Fatura.</a></span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para importar despesas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No menu de Miscelâneas, selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Importação/Proced.</span><span class="f_Topicos"> Laboratorio;</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta uma janela de parâmetros, onde deverão ser informados os dados do profissional e o tipo de guia a ser importado no registro do paciente.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Será apresentada a tela para importar o documento com a descrição do procedimento laboratorial. Lembre-se da configuração do arquivo para a apresentação destes dados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Após importar o documento, será apresentado em relatório todos os atendimentos realizados pelo profissional que terão os procedimentos laboratoriais inclusos em suas contas.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Consultas dos Indicadores DW</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Consultas dos Indicadores DW</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O DW - </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Ware House,</span><span class="f_CorpodoTexto"> do Ponto Eletrônico permite analisar comparativamente os dados por meio das consultas </span><span class="f_CorpodoTexto" style="font-weight: bold;">Horas não realizadas </span><span class="f_CorpodoTexto">e</span><span class="f_CorpodoTexto" style="font-weight: bold;"> Horas previstas x realizadas</span><span class="f_CorpodoTexto">. Ele é composto por 3 dimensões básicas (</span><span class="f_CorpodoTexto" style="font-weight: bold;">Dados do período de apontamento, Empresa/Filial e Centro de custo</span><span class="f_CorpodoTexto">) e um cubo (CBU_SIGAPON). Este é obtido por uma tabela de transferência cujos dados provêm da execução de um programa em sintaxe AdvPl, denominado </span><span class="f_CorpodoTexto" style="font-weight: bold;">PONDW</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Todas as quantidades de horas apresentadas nas dimensões, cubos, consultas e gráficos associados foram convertidas em decimais.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Programa PONDW</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite a customização das fontes de dados mensais e históricas que fornecem informações ao cubo de dados </span><span class="f_CorpodoTexto" style="font-weight: bold;">CBU_SIGAPON</span><span class="f_CorpodoTexto">. É possível, por exemplo, incluir novos eventos ou alterar os critérios utilizados para a obtenção das informações para análise. </span></p>
+<p class="p_CorpodoTexto"><span class="f_Topicos">Mais detalhes, como, por exemplo, sua execução, estão descritos no corpo do programa </span><span class="f_Topicos" style="font-weight: bold;">PONDW</span><span class="f_Topicos">. </span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 19px 0px 19px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-weight: bold; font-size: 9pt; font-family: 'Tahoma'; color: #4b4e79;">1.</span></td><td><span class="f_Subtitulo2">Período de apontamento para lançamentos históricos</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O parâmetro <a href="sigapon_a.htm">MV_ABSINI</a> permite informar uma data no formato </span><span class="f_CorpodoTexto" style="font-weight: bold;">aaaammdd</span><span class="f_CorpodoTexto"> onde:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">aaaa</span><span class="f_Topicos2"> representa o ano, por exemplo, </span><span class="f_Topicos2" style="font-weight: bold;">2007</span><span class="f_Topicos2">;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">mm</span><span class="f_Topicos2"> representa o mês, por exemplo, </span><span class="f_Topicos2" style="font-weight: bold;">01</span><span class="f_Topicos2">; e</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">dd</span><span class="f_Topicos2"> representa o dia, por exemplo, </span><span class="f_Topicos2" style="font-weight: bold;">01</span><span class="f_Topicos2">. </span></td></tr></table></div><p class="p_Topicos2"><span class="f_Topicos2">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o conteúdo do parâmetro for 20070101, todos os lançamentos históricos contidos na tabela de Apontamentos Acumulados, cujas datas sejam iguais ou superiores a 01/01/2007 serão considerados na importação. Do mesmo modo, somente os períodos de apontamento cujas datas iniciais sejam iguais ou superiores à data do parâmetro estarão presentes na dimensão Dados do período de apontamento.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o conteúdo desse parâmetro não for informado, todos os períodos contidos na tabela de </span><span class="f_FontedaTabela" style="font-weight: bold;">SPO – Períodos de apontamento</span><span class="f_FontedaTabela"> serão considerados, além do período aberto, conforme o parâmetro <a href="sigapon_p.htm">MV_PONMES</a>.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 19px 0px 19px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-weight: bold; font-size: 9pt; font-family: 'Tahoma'; color: #4b4e79;">2.</span></td><td><span class="f_Subtitulo2">Período de apontamento para lançamentos mensais</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O período de apontamento aberto, conforme o parâmetro <a href="sigapon_p.htm">MV_PONMES</a>, é o utilizado para a obtenção dos lançamentos mensais. Do mesmo modo, estará presente na dimensão </span><span class="f_CorpodoTexto" style="font-weight: bold;">Dados do período de apontamento</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Dimensão Dados do período de apontamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os dados desta dimensão provêm, automaticamente, da importação de dados para o cubo </span><span class="f_CorpodoTexto" style="font-weight: bold;">CBU_SIGAPON</span><span class="f_CorpodoTexto">, apresentando todos os períodos de apontamento conforme critérios descritos anteriormente. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as datas de apontamento compreendidas pelos períodos de apontamento estarão presentes nessa dimensão. Isso possibilita uma análise por empresa, filial, período de apontamento, centro de custo e data. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Cubo CBU_SIGAPON</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este cubo apresenta dados dos eventos apurados de períodos históricos, além aqueles referentes ao período aberto.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Consultas</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-weight: bold; font-size: 9pt; font-family: 'Tahoma'; color: #4b4e79;">1.</span></td><td><span class="f_Subtitulo2">Consulta/Gráfico Horas não realizadas</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Esta consulta e gráfico referem-se aos seguintes indicadores:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" bgcolor="#ebf0ff" style="width:357px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Evento </span></p>
+</td>
+<td valign="middle" width="264" bgcolor="#ebf0ff" style="width:264px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Identificador do Ponto Associado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas não realizadas (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É a diferença entre as horas previstas e as horas realizadas. O total de horas corresponde a todas as ocorrências dos eventos associados aos identificadores respectivos.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">005A – Horas normais não realizadas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">006A – Horas noturnas não realizadas</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Horas não realizadas (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual obtido pela divisão entre as horas não realizadas e a soma das horas diurnas, noturnas e não realizadas. </span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">–</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Atrasos (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde à quantidade de horas de atraso conforme os eventos associados aos seus respectivos identificadores.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">011N – Atraso não autorizado</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">012A – Atraso autorizado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Faltas (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde à quantidade de horas de faltas conforme os eventos associados aos seus respectivos identificadores.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">007N – Falta (1/2 período) não autorizada</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">008A – Falta (1/2 período) autorizada</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">009N – Falta integral não autorizada</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">010A – Falta integral autorizada</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">032A – Falta horas de intervalo</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">033N – Falta horas de intervalo não autorizado</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">034A – Falta horas de intervalo noturno</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">035N – Falta horas de intervalo noturno não autorizado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saída antecipada (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde à quantidade de horas de saída antecipadas nos eventos associados aos seus respectivos identificadores.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">013N &nbsp; &nbsp; &nbsp; &nbsp;– Saída antecipada não autorizada</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">014A &nbsp; &nbsp; &nbsp; &nbsp;– Saída antecipada autorizada</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saída no expediente (1)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde à quantidade de horas de saída no expediente nos eventos associados aos seus respectivos identificadores.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">019N &nbsp; &nbsp; &nbsp; &nbsp;– Saída no expediente não autorizado</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">020A &nbsp; &nbsp; &nbsp; &nbsp;– Saída no expediente autorizado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Faltas abonadas </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É o total de horas de faltas, atrasos e saídas abonadas.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">-</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas de afastamento </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Correspondem ao total de horas previstas, mas que deixaram de ser realizadas em virtude do afastamento.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">-</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas de férias </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Correspondem ao total de horas previstas, mas que deixaram de ser realizadas em virtude das férias.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">-</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="357" style="width:357px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Não produtivas x Previstas </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual obtido pela divisão entre as horas de faltas, atrasos, saídas, de férias e de afastamentos e a soma das horas diurnas, noturnas e não realizadas.</span></p>
+</td>
+<td valign="middle" width="264" style="width:264px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">-</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 59px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(1) Caso a regra de apontamento não determine a apuração dos eventos relacionados, os valores calculados poderão apresentar diferenças.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não estão computadas as horas informadas ou deduzidas das horas abonadas dos eventos apurados.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-weight: bold; font-size: 9pt; font-family: 'Tahoma'; color: #4b4e79;">2.</span></td><td><span class="f_Subtitulo2">Consulta/Gráfico Horas realizadas x Horas previstas</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Esta consulta e gráfico referem-se aos seguintes indicadores:</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" bgcolor="#ebf0ff" style="width:356px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Evento </span></p>
+</td>
+<td valign="middle" width="265" bgcolor="#ebf0ff" style="width:265px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Identificador do Ponto Associado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas extras</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É a soma de todos os eventos (autorizados ou não) especificados na tabela de horas extras (SP4).</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">-</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas extras abonadas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É a soma de todos os eventos (autorizados ou não) especificados na tabela de horas extras (SP4) e que foram abonados.</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">–</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas diurnas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde a todas as ocorrências dos eventos associados aos identificadores respectivos.</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001A – Horas normais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas noturnas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Corresponde a todas as ocorrências dos eventos associados aos identificadores respectivos.</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">026A – Horas normais noturnas</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Horas não realizadas (2)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É a diferença entre as horas previstas e as horas realizadas. O total de horas corresponde a todas as ocorrências dos eventos associados aos identificadores respectivos.</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">005A – Horas normais não realizadas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">006A – Horas noturnas não realizadas</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Extras x Normais (2)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual obtido pela divisão entre as horas extras e a soma das horas diurnas, noturnas e não realizadas. </span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">–</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="356" style="width:356px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Realizadas x Normais </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual obtido pela divisão entre as horas diurnas e noturnas realizadas e a soma das horas diurnas, noturnas e não realizadas.</span></p>
+</td>
+<td valign="middle" width="265" style="width:265px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">–</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 59px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(2) Caso a regra de apontamento não determine a apuração dos eventos relacionados, os valores calculados poderão apresentar diferença.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não estão computadas as horas informadas ou deduzidas das horas abonadas dos eventos apurados.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Observação Geral das Consultas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Pode-se realizar análise por empresa, filial e centro de custo, sendo que o centro de custo é o menor nível de detalhamento nas consultas padrões.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="sigadw.htm" target="_top" class="weblink">SIGADW</a> - Data Warehouse</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="gpea240.htm" target="_top" class="weblink">Afastamentos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pona080.htm" target="_top" class="weblink">Tabela de Horário Padrão</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pona130.htm" target="_top" class="weblink">Apontamentos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pona280.htm" target="_top" class="weblink">Integrados</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

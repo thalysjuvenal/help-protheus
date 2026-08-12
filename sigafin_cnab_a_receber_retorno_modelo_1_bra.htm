@@ -1,0 +1,52 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Cnab a receber - Retorno</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Cnab a receber - modelo 1 - Retorno</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir estão descritos os passos necessários para efetivar a </span><span class="f_CorpodoTexto" style="font-weight: bold;">Comunicação Bancária de Retorno do Cnab a Receber, Modelo 1.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_Topicos"><span class="f_Topicos">Para configurar o </span><span class="f_Topicos" style="font-weight: bold;">arquivo de retorno Cnab a Receber Modelo 1:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Configurador</span><span class="f_Topicos">, opção <a href="cfgx014.htm" target="_top" class="weblink">Cnab a Receber</a>, configure o arquivo de retorno do Contas a Receber, conforme posições e regras descritas no manual do banco.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema gera um layout padrão do arquivo de retorno no momento da inclusão desta rotina. As linhas do arquivo não devem ser alteradas, sendo necessário apenas informar as colunas da </span><span class="f_Conttopicos" style="font-weight: bold;">Posição Inicial</span><span class="f_Conttopicos"> e </span><span class="f_Conttopicos" style="font-weight: bold;">Posição Final</span><span class="f_Conttopicos">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Financeiro</span><span class="f_Topicos">, opção <a href="fina130.htm" target="_top" class="weblink">Parâmetros de Bancos</a>, cadastre os parâmetros do banco em questão.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Observação: No campo </span><span class="f_Conttopicos" style="font-weight: bold;">EE_Tabela</span><span class="f_Conttopicos"> é informado qual o código da tabela de relacionamento entre o tipo do título no </span><span class="f_Conttopicos" style="font-weight: bold;">Financeiro</span><span class="f_Conttopicos"> e a espécie do título no bano. O </span><span class="f_Conttopicos" style="font-weight: bold;">padrão do Sistema é a Tabela 17</span><span class="f_Conttopicos">, do módulo </span><span class="f_Conttopicos" style="font-weight: bold;">Configurador</span><span class="f_Conttopicos">, &nbsp;mas podem-se criar novas tabelas para fazer o mesmo tratamento.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Se o </span><span class="f_Conttopicos" style="font-weight: bold;">Cadastro de Parâmetros de Banco</span><span class="f_Conttopicos"> está configurado, não é preciso incluir um registro novamente, salvo se houver a necessidade de trabalhar com duas tabelas de identificação da espécie no Sistema, envio/recebimento.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Configurador</span><span class="f_Topicos">, opção <a href="cfgx016.htm" target="_top" class="weblink">Tabelas</a>, verifique qual a tabela que está sendo utilizada para este banco, por meio do Cadastro de Parâmetros de Bancos.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Caso seja a Tabela 17, verifique qual é o padrão de retorno do banco quanto a espécie (tipo do título) e atualize a Tabela 17 do módulo </span><span class="f_Conttopicos" style="font-weight: bold;">Configurador.</span></p>
+<p style="text-align: justify; margin: 0px 0px 0px 70px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Exemplo" style="margin: 0px 0px 11px 62px;"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Considerando que, para títulos tipo NF o banco identifica como 01, a Tabela 17 fica da seguinte forma:</span></p>
+<p style="text-align: justify; margin: 0px 0px 13px 70px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table align="center" width="50%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="45%" bgcolor="#ebf0ff" style="width:45%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Chave</span></p>
+</td>
+<td valign="top" width="55%" bgcolor="#ebf0ff" style="width:55%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="45%" style="width:45%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">NF</span></p>
+</td>
+<td valign="middle" width="55%" style="width:55%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-size: 8pt; font-family: 'Verdana';">  </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Desta forma, o Sistema identifica que os títulos do Sistema tipo NF são equivalentes aos títulos que o banco identifica como 01.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 19px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Financeiro</span><span class="f_Topicos">, opção </span><span class="f_Topicos"><a href="fina140.htm" target="_top" class="weblink">Cadastro Ocorrências Cnab</a></span><span class="f_Topicos"> cadastre as ocorrências do banco para retorno do Contas a Receber.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">A contabilização da baixa do contas a receber utiliza o</span><span class="f_Conttopicos" style="font-weight: bold;"> lançamento padrão do 521 ao 526 para Baixa e 527 para Cancelamento; 562 para Contabilização de despesas bancárias</span><span class="f_Conttopicos">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 19px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Financeiro</span><span class="f_Topicos">, opção </span><span class="f_Topicos" style="font-weight: bold;">Relatório Retorno Cnab</span><span class="f_Topicos"> verifique a correta recepção dos títulos, pois nele é apresentado uma lista de divergências entre o arquivo texto de retorno do banco com o arquivo de títulos do Sistema.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 19px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos" style="font-weight: bold;">Financeiro</span><span class="f_Topicos">, opção </span><span class="f_Topicos" style="font-weight: bold;">Retorno Cnab a Receber</span><span class="f_Topicos">, receba o arquivo texto de retorno bancário, conforme parâmetros definidos pelo usuário.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

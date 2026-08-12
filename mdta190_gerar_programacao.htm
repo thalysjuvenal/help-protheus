@@ -1,0 +1,40 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Gerar programação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Gerar Programação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite gerar a programação dos exames periódicos para os funcionários conforme os parâmetros definidos. O programa considera em primeiro lugar, os exames definidos em função dos programas de saúde, em segundo os exames definidos com base nos riscos ambientais e finalmente os exames definidos por filial, ou seja, aqueles exames genéricos que todos devem realizar periodicamente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É indispensável que no grupo de exames por filial, seja implantado o exame de avaliação clínica conforme descrito na função exames por filial. Com base nesta estrutura de necessidade de exames, o programa calcula a idade do funcionário e verifica em que faixa etária ele se enquadra, obedecendo a periodicidade definida para cada exame.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No caso dos exames por risco, o programa verifica ainda, qual o ambiente de risco que o funcionário se encaixa e quais os exames definidos para cada risco. Cria então, na tabela de Exames do Funcionário, registros que identificam quais exames devem ser realizados e quando. É importante observar que para os exames definidos com base no ambiente de risco, é considerada a estrutura de definição dos riscos, que é formada por centro de custo, função e tarefa. O Sistema verifica o centro de custo e a função no próprio Cadastro do Funcionário e a tarefa, é verificada nas tabelas de Tarefas e de Funcionários que as executam.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cada processo de geração da programação, é gravado um registro com os parâmetros informados que deram origem à programação dos exames. Na exclusão deste registro de parâmetros, o programa exclui também todos os registros de exames relacionados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina possibilita a alteração do fornecedor (quando existir mais de um disponível) na geração dos exames.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se a data de referência do exame não for informada, o conteúdo do campo Vencimento Exame Médico é verificado. Se o conteúdo estiver preenchido, a data de referência é gerada a partir desta data, se não estiver preenchido, a data de referência é gerada à partir da Data de Admissão. Isto ocorre quando o funcionário não possuir exames anteriores para referência.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p style="text-align: justify; line-height: 1.15; margin: 7px 0px 7px 0px;"><span style="font-size: 9pt; font-family: 'Times New Roman'; color: #ff0000;">  </span><span class="f_FontedaTabela">O parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_NG2D190</span><span class="f_FontedaTabela"> permite evitar que o programa gere um exame que o funcionário já fez dentro do período de tempo estipulado no parâmetro, baseado na data do último exame agendado, para os casos onde os exames são efetuados em uma data periódica fixa para todos os funcionários.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para gerar Programação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de Gerar Programação, selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta a tela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os campos conforme orientação do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme a inclusão.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

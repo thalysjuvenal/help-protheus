@@ -1,0 +1,115 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Doação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Doação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina realiza o Atendimento de Doação aos doadores com horário agendado ou por encaixe.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao chegar no hospital, o doador faz o seu cadastro, caso ainda não possua. Para o cadastro dos doadores de sangue é necessário a apresentação do R.G. Após o cadastro, o doador será atendido por encaixe e futuramente será implementado o atendimento por agendamento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É possível que menores de idade também realizem a doação de sangue, desde que possuam autorização judicial. No sistema, ao informar um registro em que o doador é menor, é apresentada uma janela em que o usuário informará uma senha. O usuário autorizador deve ser informado no parâmetro <a href="sigahsp_parametros_r.htm" class="weblink">MV_RESAUTO</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Realizado o atendimento de doação, o paciente é encaminhado para a coleta, onde será colhido o sangue e também será retirada uma quantidade menor para a realização de exames no sangue. Na coleta, o doador poderá descartar o sangue com o voto de exclusão, caso o sangue não possa ser utilizado por outra pessoa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não havendo voto de exclusão, o processo de doação é confirmado e a quantidade menor do sangue é encaminhada para o laboratório onde será feita a análise das condições do sangue e este resultado é fornecido posteriormente ao doador.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sangue é enviado ao estoque e está pronto para atender as necessidades de um paciente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O status do atendimento é de grande importância, pois é a partir dele que uma ação deverá ser tomada sobre a ficha de atendimento.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias para atendimento com agendamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O atendimento com agendamento prévio será implementado futuramente.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias para atendimento sem agendamento</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha58.htm" target="_top" class="weblink">Cadastro de Paciente</a> / <a href="hspaha18.htm" target="_top" class="weblink">Cadastro de Convênio</a> / <a href="hspahaa4.htm" target="_top" class="weblink">Cadastro de Clínica</a> / <a href="hspahaa5.htm" target="_top" class="weblink">Origem do Paciente</a> / <a href="hspaha99.htm" target="_top" class="weblink">Tipo de Guia</a>/ <a href="hspaha12.htm" target="_top" class="weblink">Cadastro do Setor</a>/ <a href="hspaha53.htm" target="_top" class="weblink">Cadastro de Produtos</a>/ <a href="hspaha21.htm" target="_top" class="weblink">Cadastro de Taxas e Diárias</a>/ <a href="hspaha29.htm" target="_top" class="weblink">Cadastro de Tipo de Doação</a>/ </span><span class="f_Topicos" style="font-weight: bold;">Cadastro de Motivo de Doação</span><span class="f_Topicos">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas Subsequentes</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspahm01.htm" target="_top" class="weblink">Coleta</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamentos influenciados por parâmetros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta rotina, são utilizados vários parâmetros que afetam o processamento de diferentes informações. Veja a seguir uma breve explicação sobre os parâmetros.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="hspm24ad_parametros.htm"> Parâmetros</a></span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar os atendimentos de doação, estão disponíveis as seguintes opções:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="82%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Opção</span></p>
+</td>
+<td valign="top" width="66%" bgcolor="#efeff8" style="width:66%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:13px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24ad_opcao_encaixe.htm">Encaixe</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:13px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite realizar a recepção do doador de sangue.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24ad_opcao_alterar.htm">Alterar</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite a alteração nos dados gerais da ficha de atendimento</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24aa_opcao_retornar.htm" class="weblink">Retornar</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite retornar o atendimento cancelado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24aa_opcao_cancelar.htm" class="weblink">Cancelar</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Efetua o cancelamento do atendimento de um paciente e automaticamente cancela sua conta no hospital.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspahm29.htm" target="_top" class="weblink">Agenda Ambulatorial</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite controlar a marcação das consultas de forma segura e com a garantia da integridade das informações.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24pa_opcao_docs_rel.htm" class="weblink">Docs./Relat.</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite a impressão das fichas do hospital referentes ao setor de atendimento.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24ad_opcao_evasao.htm">Evasão</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Registra a transferência de leito de um paciente para setores com o tipo "centro cirúrgico" ou "enfermagem"</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24aa_opcao_extrato.htm" class="weblink">Extrato</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Apresenta todos os atendimentos que o paciente, selecionado na tela realizou, e seus respectivos dados separados por tipo, data e hora dos atendimentos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"><a href="hspm24ad_opcao_doadores.htm">Doadores</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Apresenta a ficha de Cadastro do Paciente e é possível fazer alterações, se necessário.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';"><a href="hspm24ad_opcao_libera_coleta.htm">Libera Coleta</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tem por objetivo realizar a liberação da coleta de sangue</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="34%" style="width:34%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';"><a href="hspm24ad_opcao_pre_triagem.htm">Pré-triagem</a></span></p>
+</td>
+<td valign="middle" width="66%" style="width:66%; height:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_CorpodoTexto">Permite colher os dados necessários, antes de encaminhar o paciente para o setor de coleta.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

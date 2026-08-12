@@ -1,0 +1,28 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Alerta Tendência de Falhas de Bens</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Alerta Tendência de Falhas de Bens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina tem por finalidade verificar todas as OS Corretivas e Encerradas, analisando as ocorências na tabela TP8, com data dentro da quantidade de dias passado no parâmetro <a href="param_manutencao_ativo.htm" target="_blank" class="weblink">MV_NGALERT</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Totaliza a ocorrência do mesmo erro de intervalo de tempo do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">TP7_QTDALE</span><span class="f_CorpodoTexto">. Se a totalização do erro for maior que o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">TP7_QTDALE</span><span class="f_CorpodoTexto"> deverá ser disparado alerta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para carregar a lista de e-mail de quem deverá receber o aviso de alerta, deve-se ler as tabelas de Grupos de Contas de E-mail (TP0) e Grupos de Contas de E-mail /Funcionários (TPT) e a partir da matrícula do funcionário, identificar a conta de e-mail. Se o ambiente de Manutenção de Ativos tiver integração com o RH (<a href="param_manutencao_ativo.htm" target="_blank" class="weblink">MV_NGMNTRH</a>), deverá ser localizado o e-mail do funcionário do </span><span class="f_CorpodoTexto" style="font-weight: bold;">SRA_EMAIL</span><span class="f_CorpodoTexto">, senão, buscar do </span><span class="f_CorpodoTexto" style="font-weight: bold;">ST1-&gt;T1_EMAIL</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span><span style="font-size: 8pt; font-family: 'Verdana';"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para disparar o alerta de solicitação de serviço em atraso:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No menu Workflow, selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Alerta Tend. Falha</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Nesse momento será enviado mensagem eletrônica (e-mail) ao(s) responsável(is).</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

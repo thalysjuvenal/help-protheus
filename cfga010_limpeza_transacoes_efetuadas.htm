@@ -1,0 +1,43 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Limpeza de transações efetuadas pelo EAI&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Limpeza de transações efetuadas pelo EAI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"> O </span><span class="f_CorpodoTexto" style="font-weight: bold;">EAI (Enterprise Application Integration)</span><span class="f_CorpodoTexto"> proporciona a integração do Microsiga Protheus com outros ERPs, através de Web Services, TOTVS-ESB e, respeitando um </span><span class="f_CorpodoTexto" style="font-style: italic;">layout</span><span class="f_CorpodoTexto"> XML, previamente, estabelecido.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Cada requisição efetuada pelo EAI é armazenada na tabela </span><span class="f_CorpodoTexto" style="font-weight: bold;">XX3 – Mensagem do EAI</span><span class="f_CorpodoTexto">, com as informações referentes à transação e, com o passar do tempo, devido à grande quantidade de registros gerados, é recomendado efetuar a limpeza da tabela referente ao EAI.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 39px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para aprimorar este processo, a rotina </span><span class="f_FontedaTabela" style="font-weight: bold;">FWEAIClear</span><span class="f_FontedaTabela"> deve ser cadastrada no </span><span class="f_FontedaTabela" style="font-weight: bold;">Schedule</span><span class="f_FontedaTabela">, para realizar a limpeza automática das transações que já foram finalizadas.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Acesse a visão </span><span class="f_Topicos" style="font-weight: bold;">EAI</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Acesse a visão </span><span class="f_Topicos" style="font-weight: bold;">Agendamentos/Cadastros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Inclua o agendamento para a rotina </span><span class="f_Topicos" style="font-weight: bold;">FWEAIClear</span><span class="f_Topicos">, informando os dados para execução (Data, Hora, Empresa/Filial, Módulo e Recorrência). </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Acesse a visão </span><span class="f_Topicos" style="font-weight: bold;">Agendamentos/Monitor</span><span class="f_Topicos"> e acompanhe o </span><span class="f_Topicos" style="font-style: italic;">status</span><span class="f_Topicos"> de execução da rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Aguarde a tarefa de agendamento ser finalizada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Acesse a visão </span><span class="f_Topicos" style="font-weight: bold;">EAI</span><span class="f_Topicos"> e clique em </span><span class="f_Topicos" style="font-weight: bold;">Atualizar</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">As transações finalizadas não devem ser apresentadas.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 39px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Recomendamos que o padrão de recorrência utilizado seja configurado conforme a quantidade de informações geradas pelo EAI e que o agendamento seja configurado em um horário onde a utilização do sistema seja baixa.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="sigatms.htm?tmsa220_introd.htm"; }
+else { parent.lazysync('tmsa220_introd.htm'); }
+//-->
+</script>
+   <title>Tabela de Frete para Carreteiro por Rota</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tabela de Frete para Carreteiro por Rota</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O objetivo desta rotina &eacute; associar uma tabela de carreteiro a uma rota, determinando o tipo de ve&iacute;culo que ser&aacute; utilizado no transporte, o valor a ser pago ao motorista (carreteiro) pelo servi&ccedil;o prestado e controle de premia&ccedil;&atilde;o.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de Tabela de Carreteiro para coleta S&atilde;o Paulo - Zona Norte:</span></p>
+<p class="p_Exemplo" style="text-align: left; margin: 0px 0px 0px 13px;"><span class="f_Exemplo" style="font-weight: normal; color: #00468c;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela de Carreteiro</span></p>
+</td>
+<td colspan="3" valign="top" width="47%" bgcolor="#efeff8" style="width:47%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descri&ccedil;&atilde;o da Tabela</span></p>
+</td>
+<td colspan="2" valign="top" width="25%" bgcolor="#efeff8" style="width:25%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Rota</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CR001</span></p>
+</td>
+<td colspan="3" valign="top" width="47%" bgcolor="#ffffff" style="width:47%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela Padr&atilde;o</span></p>
+</td>
+<td colspan="2" valign="top" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CLSP001 -</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Coleta SPO - Zona Norte</span></p>
+</td>
+</tr>
+<tr style="text-align:left;">
+<td colspan="7" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Frete</span></p>
+</td>
+</tr>
+<tr style="text-align:left;">
+<td width="10%" bgcolor="#efeff8" style="width:10%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td width="18%" bgcolor="#efeff8" style="width:18%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de Ve&iacute;culo</span></p>
+</td>
+<td width="14%" bgcolor="#efeff8" style="width:14%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Rastreado</span></p>
+</td>
+<td width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1&ordm;. Reboque</span></p>
+</td>
+<td width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2&ordm;. Reboque</span></p>
+</td>
+<td width="10%" bgcolor="#efeff8" style="width:10%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de C&aacute;lculo</span></p>
+</td>
+<td width="16%" bgcolor="#efeff8" style="width:16%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Truck</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N&atilde;o</span></p>
+</td>
+<td valign="top" width="17%" style="width:17%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> N&atilde;o Tem</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> N&atilde;o Tem</span></p>
+</td>
+<td valign="top" width="10%" style="width:10%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">575,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cavalo</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N&atilde;o</span></p>
+</td>
+<td valign="top" width="17%" style="width:17%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Frota Pr&oacute;pria</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Frota Pr&oacute;pria</span></p>
+</td>
+<td valign="top" width="10%" style="width:10%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">650,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">03</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cavalo</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N&atilde;o</span></p>
+</td>
+<td valign="top" width="17%" style="width:17%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Frota Terceiro</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Frota Terceiro</span></p>
+</td>
+<td valign="top" width="10%" style="width:10%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">920,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">04</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Toco</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N&atilde;o</span></p>
+</td>
+<td valign="top" width="17%" style="width:17%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> N&atilde;o Tem</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> N&atilde;o Tem</span></p>
+</td>
+<td valign="top" width="10%" style="width:10%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">230,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;">
+<td colspan="7" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pr&ecirc;mio</span></p>
+</td>
+</tr>
+<tr style="text-align:left;">
+<td width="10%" bgcolor="#efeff8" style="width:10%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td width="18%" bgcolor="#efeff8" style="width:18%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pontualidade</span></p>
+</td>
+<td width="14%" bgcolor="#efeff8" style="width:14%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pr&ecirc;mio</span></p>
+</td>
+<td colspan="4" width="58%" bgcolor="#efeff8" style="width:58%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de Pr&ecirc;mio</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">- 00:30</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2,00</span></p>
+</td>
+<td colspan="4" valign="top" width="58%" style="width:58%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Percentual</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="10%" bgcolor="#ffffff" style="width:10%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02</span></p>
+</td>
+<td valign="top" width="18%" bgcolor="#ffffff" style="width:18%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000: 000</span></p>
+</td>
+<td valign="top" width="14%" bgcolor="#ffffff" style="width:14%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+<td colspan="4" valign="top" width="58%" style="width:58%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> Valor</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cadastrar tabelas de carreteiro por rota:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de manuten&ccedil;&atilde;o Tabela de Frete para Carreteiro por Rota, clique em </span><span class="f_Topicos" style="font-weight: bold;">&quot;Incluir&quot;</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Ser&aacute; apresentada a janela &quot;Tabela de Frete para Carreteiros por Rota - Incluir&quot;, dividida em &aacute;reas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Cabe&ccedil;alho - onde s&atilde;o informados os dados relacionados ao c&oacute;digo da tabela de carreteiro (conforme cadastramento na rotina Tabela Carreteiro) e o c&oacute;digo da rota que esta tabela est&aacute; relacionada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Itens - que est&aacute; subdividida em pastas:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2"><a href="tmsa220_pasta_frete.htm">Pasta &quot;Frete&quot;</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2"><a href="tmsa220_pasta_premio.htm">Pasta &quot;Pr&ecirc;mio&quot;</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados do &quot;Cabe&ccedil;alho&quot; conforme orienta&ccedil;&atilde;o do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Na &aacute;rea &quot;Itens&quot;, configure as pastas exibidas (Pasta &quot;Frete&quot; e Pasta &quot;Pr&ecirc;mio&quot;).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Para isto, posicione sobre o pasta desejada e preencha os dados conforme orienta&ccedil;&atilde;o do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Se necess&aacute;rio configurar outra pasta, repita os passos 3 e 4.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">O sistema disponibiliza, tamb&eacute;m, a op&ccedil;&atilde;o </span><span class="f_Topicos"><a href="tmsa220_copiar.htm">Copiar</a></span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo"> Veja tamb&eacute;m</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa520.htm" target="_top" class="weblink">Tabela de Carreteiro</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="omsa100.htm" target="_top" class="weblink">Rotas</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa530.htm" target="_top" class="weblink">Tipos de Ve&iacute;culos</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

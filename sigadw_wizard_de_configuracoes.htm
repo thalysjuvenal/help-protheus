@@ -1,0 +1,51 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Wizard de Configuração</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Wizard de Configuração</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No ambiente Configurador, o administrador do Sistema deve realizar as configurações necessárias para disponibilizar a todos os usuários as consultas existentes no Sistema. Desta forma, é preciso acessar o ambiente Configurador e executar o assistente de configuração, informando dados de conexão, dimensões e cubos para importação, bem como as fontes de dados para cada empresa/filial selecionada e as consultas a serem disponibilizadas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essas configurações são importantes para que os usuários possam consultar os Indicadores DW Nativos e para que seja habilitado o Painel de Gestão no ambiente desejado.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Acessando o Configurador</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Ao acessar o SigaCFG (Configurador) – Ambiente – Indic.Nativos - Wizard de Config.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Clique em"Avançar". </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na tela seguinte será apresentado ao administrador do sistema o servidor e a porta que o wizard estará acessando; esses campos são apenas informativos. Na mesma tela o administrador deverá informar o ambiente que será utilizado para a importação dos dados no DW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Clique em "Avançar".</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na próxima tela será apresentada uma lista para seleção, com todas as empresas e filiais existentes. No sigamat.emp, essas empresas e filiais selecionadas, serão utilizadas para a criação de novas fontes de dados em cada dimensão e cubo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Clique em "Avançar". </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na tela seguinte o administrador deverá selecionar as consultas que foram disponibilizadas, e que deverão ser importadas para o DW.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Clique em "Avançar".</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nas duas próximas telas será apresentado o resumo de todos os dados informados nas telas anteriores, tais como: origem de dados, empresas e filiais selecionadas, consultas selecionadas, e também as dimensões e cubos e suas respectivas fontes de dados que serão importados. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6. Clique em "Avançar".</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao clicar em "Salvar resumo", deve-se informar o nome do arquivo e o diretório onde deseja salvá-lo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta tela será iniciada a criação de um arquivo do tipo XML, contendo todos os dados informados anteriormente; esse arquivo será importado para o DW; o arquivo conterá as seguintes informações: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Conexão: contém as informações servidor, porta e ambiente informados pelo administrador. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Dimensões e Cubos: todas as dimensões e cubos disponíveis para importação, bem como as fontes de dados para cada empresa e filial selecionada. As fontes de dados são tanto das dimensões como dos cubos e serão criadas com nome + empresa + filial. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Consultas: todas as consultas selecionadas pelo administrador. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">7. Após o término da criação do arquivo o recurso “Avançar” será habilitado. Clique em “Avançar” para ir para próxima</span><span class="f_CorpodoTexto"> tela.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na próxima tela, o administrador deverá informar a URL do SigaDW e o nome do DW. Essas informações serão gravadas nos parâmetros “MV_DWURL” e “MV_DWNAME” para cada empresa/filial selecionada. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">8. Clique em “Avançar“. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">9. Nessa tela o administrador terá a opção de realizar o </span><span class="f_CorpodoTexto" style="font-style: italic;">download</span><span class="f_CorpodoTexto"> do arquivo gerado para futura importação no SigaDW ou importar direto sem ter a necessidade de ter que se logar no SigaDW. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">10. Para realizar o </span><span class="f_CorpodoTexto" style="font-style: italic;">download</span><span class="f_CorpodoTexto">, o administrador deverá selecionar a opção “</span><span class="f_CorpodoTexto" style="font-style: italic;">Download</span><span class="f_CorpodoTexto"> do arquivo” e clicar em “Avançar“. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Será apresentada a tela para que se informe o nome do arquivo e o diretório onde deseja salvá-lo: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso prefira importar o arquivo, o administrador deverá informar o usuário e a senha para acesso ao DW. Para a importação o Wizard usará a URL e o DW informados anteriormente. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">11. Clique em “Avançar” para iniciar a importação. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao término do </span><span class="f_CorpodoTexto" style="font-style: italic;">download</span><span class="f_CorpodoTexto"> ou da importação, será apresentada a tela com a opção de iniciar o SigaDW. O administrador deverá escolher a opção desejada e clicar em “Finalizar”. Caso a opção seja iniciar, o SigaDW abrirá o </span><span class="f_CorpodoTexto" style="font-style: italic;">browser</span><span class="f_CorpodoTexto"> com a página de login do SigaDW e irá finalizar o </span><span class="f_CorpodoTexto" style="font-style: italic;">wizard</span><span class="f_CorpodoTexto">. O </span><span class="f_CorpodoTexto" style="font-style: italic;">browser</span><span class="f_CorpodoTexto"> a ser aberto será o informado no parâmetro “MV_WFTIBRW” e o diretório deverá estar no ‘ path’ do windows. Caso a opção não seja iniciar o SigaDW, o </span><span class="f_CorpodoTexto" style="font-style: italic;">Wizard</span><span class="f_CorpodoTexto"> será finalizado. </span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

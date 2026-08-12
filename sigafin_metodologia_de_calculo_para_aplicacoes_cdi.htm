@@ -1,0 +1,186 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Metodologia de cálculo para aplicações CDI</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Metodologia de cálculo para aplicações CDI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo da variação do CDI acumulado entre datas é efetuado por meio da seguinte fórmula:</span></p>
+<p class="p_CorpodoTexto"><img src="sigafin_aplicacao_cdi_1.jpg" width="157" height="46" border="0" alt="sigafin_aplicacao_CDI_1"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">onde:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">C</span><span class="f_CorpodoTexto"> = produto das taxas DI-CETIP Over com uso do percentual destacado, da data inicial (inclusive) até a data final (exclusive), calculado com arredondamento de 8 (oito) casas decimais.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">n</span><span class="f_CorpodoTexto"> = Número total de taxas DI-CETIP Over, sendo </span><span class="f_CorpodoTexto" style="font-weight: bold;">n</span><span class="f_CorpodoTexto"> um número inteiro.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">p</span><span class="f_CorpodoTexto"> = Percentual destacado para a remuneração, informado com 4 (quatro) casas decimais.</span></p>
+<p class="p_CorpodoTexto"><img src="sigafin_aplicacao_cdi_2.jpg" width="43" height="28" border="0" alt="sigafin_aplicacao_CDI_2"><span class="f_CorpodoTexto"> = </span><span class="f_CorpodoTexto" style="font-weight: bold;">Taxa DI-CETIP Over</span><span class="f_CorpodoTexto">, expressa ao dia, calculada com arredondamento de 8 (oito) casas decimais.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para as taxas de CDI publicadas até 31/12/1997, a fórmula da Taxa DI-CETIP Over utilizada deve ser:</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Fórmula 1</span></p>
+<p class="p_Exemplo"><img src="sigafin_aplicacao_cdi_3.jpg" width="90" height="44" border="0" alt="sigafin_aplicacao_CDI_3"><span class="f_Exemplo"> </span><span class="f_CorpodoTexto">, onde: k = 1, 2, ..., n</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="5" valign="top" width="99%" bgcolor="#ebf0ff" style="width:99%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual destacado para remuneração: 97,5000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="8%" bgcolor="#ebf0ff" style="width:8%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">K</span></p>
+</td>
+<td valign="top" width="9%" bgcolor="#ebf0ff" style="width:9%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DI</span></p>
+</td>
+<td valign="top" width="21%" bgcolor="#ebf0ff" style="width:21%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TDI (DI/3000)</span></p>
+</td>
+<td valign="top" width="21%" bgcolor="#ebf0ff" style="width:21%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TDI * (P/100)</span></p>
+</td>
+<td valign="top" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(1+TDI * (P/100)) * k-1 = Fator k</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,62</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00554000</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00540150</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,00540150</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,63</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00554333</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00540475</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,01083544</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,74</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00558000</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00544050</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,01633489</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,70</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00556667</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00542750</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,02185105</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">k-1 = (1+TDI * (p/100) de k -1, exceto quando k=1, pois, neste caso, o multiplicador é 1.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para as taxas de CDI publicadas após 01/01/1998, a fórmula utilizada deve ser:</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Fórmula 2</span></p>
+<p class="p_CorpodoTexto"><img src="sigafin_aplicacao_cdi_4.jpg" width="160" height="58" border="0" alt="sigafin_aplicacao_CDI_4"><span class="f_CorpodoTexto"> , onde: k = 1, 2, ..., n</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="5" valign="top" width="99%" bgcolor="#ebf0ff" style="width:99%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual destacado para remuneração: 97,5000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="8%" bgcolor="#ebf0ff" style="width:8%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">K</span></p>
+</td>
+<td valign="top" width="9%" bgcolor="#ebf0ff" style="width:9%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DI</span></p>
+</td>
+<td valign="top" width="21%" bgcolor="#ebf0ff" style="width:21%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TDI (DI/3000)</span></p>
+</td>
+<td valign="top" width="21%" bgcolor="#ebf0ff" style="width:21%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">TDI * (P/100)</span></p>
+</td>
+<td valign="top" width="40%" bgcolor="#ebf0ff" style="width:40%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(1+TDI * (P/100)) * k-1 = Fator k</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,62</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00061031</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00059505</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,000580174</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,63</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00061065</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00059538</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,001161008</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,74</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00061439</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00059903</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,001745742</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="8%" style="width:8%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,70</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00061303</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0,00059770</span></p>
+</td>
+<td valign="middle" width="40%" style="width:40%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,002329521</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Multiplicando o fator </span><span class="f_CorpodoTexto" style="font-weight: bold;">k</span><span class="f_CorpodoTexto"> pelo saldo da aplicação, obtém-se o valor atualizado (com juros). Subtraindo o saldo do valor atualizado, obtêm-se os juros.</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Como a taxa </span><span class="f_FontedaTabela" style="font-weight: bold;">DI-CETIP Over</span><span class="f_FontedaTabela">, era publicada até 31/12/1997 em uma base mensal, utilizava-se a fórmula 1 para cálculo da variação, entretanto, se mesmo após 31/12/1997 a taxa continuar por cadastrar no SM2 em uma base mensal, deve-se utilizar o parâmetro </span><span class="f_FontedaTabela"><a href="sigafin_b.htm">MV_BASECDI</a></span><span class="f_FontedaTabela"> para que o Sistema calcule o rendimento corretamente.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

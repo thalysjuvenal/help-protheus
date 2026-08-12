@@ -1,0 +1,150 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>WSSINAL</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">WSSINAL - Sistema de internamento de mercadorias na Zona Franca de Manaus</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite a geração do arquivo </span><span class="f_CorpodoTexto" style="font-style: italic;">Web Service</span><span class="f_CorpodoTexto"> SINAL. Este arquivo possibilita às empresas remetentes de mercadorias destinadas à Zona Franca de Manaus antecipar a declaração de notas fiscais, facilitando o processo de internação das mercadorias nas áreas incentivadas.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O WSSINAL deve ser usado apenas em operações com contribuintes localizados na Zona Franca (nos estados AM, AC, AP, RO ou RR) e devidamente cadastrados na Suframa. A cada lote de mercadoria que for remetido nessas condições, deve ser gerado o arquivo, amarrando as notas que fazem parte do lote. O arquivo deve ser importado no WSSINAL. Se não houver críticas, estará disponível a geração do PIN, que deve ser passado à transportadora junto com as notas e mercadorias que fazem parte do processo.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A quem se destina</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A empresas remetentes de mercadorias destinadas à Zona Franca de Manaus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objetivo</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Proporcionar um sistema que facilite a informação das notas e mercadorias que serão remetidas à Zona Franca de Manaus.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prazo de entrega</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não há.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Competência</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Zona Franca de Manaus</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A importação é feita diretamente pelo site da Suframa, pela opção de acesso ao sistema SINAL, módulo Remetente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Versão do aplicativo contemplado pelo Microsiga Protheus®</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6.0</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Onde encontrar o aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">http://www.suframa.gov.br/servicos.cfm</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Tipos de registros gerados</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O arquivo é gerado no formato XML (</span><span class="f_CorpodoTexto" style="font-style: italic;">Extensible Markup Language</span><span class="f_CorpodoTexto">), de acordo com as especificações do </span><span class="f_CorpodoTexto" style="font-style: italic;">layout</span><span class="f_CorpodoTexto"> disponibilizado pela Suframa, com informações das notas pertencentes ao lote remetido a um destinatário localizado na Zona Franca de Manaus.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A estrutura do arquivo deve ser a seguinte:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="9" border="1" style="border-color : #e0e0e0 #808080 #808080 #e0e0e0; border-style: solid; border-width: 1px; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="634" bgcolor="#e6e6e6" style="width:634px; background-color:#e6e6e6; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="font-family: 'Verdana';">&lt;?xml version="1.0" encoding="UTF-8" ?&gt; </span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="font-family: 'Verdana';">- &lt;lote nro="" versao_sw="" dtEmissao=""&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span><span style="font-family: 'Verdana';">&lt;informações do lote&gt; </span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span><span style="font-family: 'Verdana';">&lt;notasFiscais&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">&lt;notaFiscal nro="" dtEmissao="" txZero=" " incent=""&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">&lt;informações das notas fiscais&gt; </span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;valores&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;Transportador&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;gnre&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;refaturamento&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;substTributaria&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">+ &lt;itens&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">&lt;informações dos itens&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">&lt;/item&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="width:48px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Verdana';">&lt;/itens&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="font-family: 'Verdana';">   &nbsp; &nbsp; &nbsp; &nbsp;&lt;/notaFiscal&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="font-family: 'Verdana';">  &nbsp; &nbsp; &nbsp; &nbsp;&lt;/notasFiscais&gt;</span></p>
+<p style="text-align: justify; text-indent: -16px; margin: 4px 0px 4px 0px;"><span style="font-family: 'Verdana';"> &nbsp;&lt;/lote&gt;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Gerando a WSSINAL</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Copie o arquivo de configuração WSSINAL.INI para o diretório correspondente ao \SYSTEM.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Instruções Normativas</span><span class="f_Topicos">, é apresentada a tela descritiva da rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">São apresentados os parâmetros da rotina.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Observe os seguintes dados:</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Data Inicial ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a data inicial para processamento da Instrução Normativa.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Data Final ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a data final para processamento da Instrução Normativa.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Instr. Normativa ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do arquivo de configuração, sem a extensão </span><span class="f_Conttopicos" style="font-weight: bold;">.INI</span><span class="f_Conttopicos">. Para este meio magnético, informe WSSINAL.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Arq. Destino ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do arquivo a ser gerado</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Observação: Para importação no WSSINAL, o arquivo deve estar com extensão SIN.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: 001062007.SIN</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Diretório Destino ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do diretório em que será gravado o arquivo texto gerado a partir da apuração.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: C:\MP10\SYSTEM\.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Seleciona Filial ? </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe se deseja selecionar mais de uma filial para a geração do arquivo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Conttopicos">Ao confirmar as dados, são apresentados os parâmetros específicos da WSSINAL. Informe-os conforme orientações a seguir:</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Número do Lote ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o número do lote de notas fiscais que está sendo remetido.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Observação: Nesse número de lote, serão adicionados o mês e o ano da geração.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: Informando 001, o número gerado será 001062007.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Destinatário ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o destinatário do lote, que deve estar no Cadastro de Clientes. </span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Loja Destinatário ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a loja do destinatário do lote.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Transportadora ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a transportadora responsável pelo transporte das mercadorias, que deve estar no Cadastro de Transportadoras do sistema e também estar cadastrada e regularizada na Suframa.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Observação: Caso a transportadora não seja informada, o campo será gerado em branco.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Versão ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a versão do WSSINAL ou do SINAL utilizada.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">De NF?</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Informe a nota fiscal inicial para filtro (deixe em branco para desconsiderar)</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Até NF?</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Informe a nota fiscal final para filtro (deixe em branco para desconsiderar)</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Seleciona Documentos?</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Se a resposta para essa pergunta for "SIM", será apresentada uma tela para o usuário selecionar os documentos que irão compor o lote a ser gerado.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Via Correios?</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Se a resposta para essa pergunta for "Sim", será informado no campo "Transportador" o CNPJ do destinatário.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso a mercadoria seja enviada ao destinatário voa Correios, nas informações do campo "Transportador" o CNPJ será do destinatário, que atuará no processo como transportador do tipo postal.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Conttopicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

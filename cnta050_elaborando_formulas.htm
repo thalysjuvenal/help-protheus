@@ -1,0 +1,39 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Elaborando fórmulas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Elaborando fórmulas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cadastro das fórmulas é a parte mais importante do processo de avaliação de multas ou bonificações, pois são nelas que serão estipuladas as regras para aplicação da multa ou bonificação e as regras para o cálculo de seu valor.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para a aplicação de multas ou bonificações na medição de contratos, os campos “Validação”, “Fórm. Valid.”, “Valor” e “Fórmula Valor” não serão utilizados. Em seus lugares serão empregados os campos “Fórm. Alt.Vld.” e “Fórm. Alt.Vlr.”, que permitem o uso de fórmulas alternativas. Neste caso, a fórmula consiste na criação de uma expressão de programação em linguagem AdvPl (</span><span class="f_CorpodoTexto" style="font-style: italic;">Advanced Protheus Language</span><span class="f_CorpodoTexto">), linguagem de programação nativa do </span><span class="f_CorpodoTexto" style="font-style: italic;">Protheus</span><span class="f_CorpodoTexto">, permitindo a personalização do cálculo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No momento de avaliação das fórmulas, as seguintes tabelas de dados estarão com seus registros posicionados, para que seus campos possam ser empregados na expressão:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">CN9 – Cabeçalho do contrato</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">CNA – Cabeçalho da planilha</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">CNF – Item do cronograma</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Devido ao fato de que no momento da aplicação das multas ou bonificações na medição dos contratos, os dados ainda não serem gravados no banco de dados, sugere-se que se utilize variáveis de memória, na elaboração das fórmulas alternativas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Assim, podem-se utilizar os campos das tabelas posicionadas, referenciando-os como variáveis de memória. Para isso, eles devem ser precedidos de “M-&gt;”, como por exemplo “M-&gt; CNE_DTENT”.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Considere a seguinte situação:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Deve-se aplicar uma multa ao fornecedor do produto e/ou serviço, caso o número de dias entre as datas de medição prevista e a real for superior a cinco dias e a data real da medição for superior à prevista (primeira expressão/fórmula).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O valor da multa será o resultado do número de dias em atraso vezes a vigésima parte do valor previsto da parcela.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para construir as expressões do exemplo, foram utilizados os campos “Data prevista de medição” (CNF_PRUMED), “Data de entrega da medição” (CNE_DTENT) e “Valor previsto da parcela” (CNF_VLPREV).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Deve-se criar duas fórmulas, uma da condição de aplicação de multa ou bonificação e outra para o valor a ser aplicado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A expressão de condição de aplicação da multa será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">(M-&gt;CNE_DTENT – CNF-&gt;CNF_PRUMED) &gt; 5</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A expressão de valor da multa será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">(M-&gt;CNE_DTENT – CNF-&gt;CNF_PRUMED ) * ( M-&gt;CNE_VLTOT / 20 )</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

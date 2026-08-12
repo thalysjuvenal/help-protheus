@@ -1,0 +1,87 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Verificações prévias SIGACON x SIGACTB</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Verificações prévias na conversão SIGACON x SIGACTB</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na conversão do SIGACON para o SIGACTB a base de dados "origem" da migração pode apresentar inconsistência nos registros com a mesma chave de identificação ou "chave única" na tabela de lançamentos contábeis. Estes dados serão evidenciados pelo próprio "atualizador de versão" ou pelo "verificador de duplicidades".</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Deve-se analisar o resultado certificando-se que se trata de "lançamentos válidos" identificados pela mesma chave de registro e que neste caso devem ser mantidos na base de lançamentos contábeis, principalmente se os livros fiscais do período já foram registrados. Ao se tratar de duplicidades não identificadas anteriormente, deverá efetuar-se a manutenção dos lançamentos para corrigir os saldos.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Procedimentos para verificação e correção dos dados na conversão SIGACON para SIGACTB</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao ser identificada inconsistência nos registros da "tabela de lançamentos contábeis" descrevemos a seguir os procedimentos que devem ser seguidos para não haver influencia na movimentação e nos saldos dos exercícios anteriores.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">a) No ambiente 7.10 Contabilidade Gerencial (CTB) para a versão 8.11 Contabilidade Gerencial (CTB)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando o ambiente que está em uso for a Contabilidade Gerencial na versão 7.10.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Execute o "verificador de duplicidades" ou o "atualizador de versão" que evidenciará a ocorrência de duplicidades na tabela de lançamentos contábeis (CT2).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 19px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Verifique se o campo CT2_SEQIDX na tabela de "lançamentos contábeis (CT2)" está configurado conforme a seguir:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nome</span></p>
+</td>
+<td valign="middle" width="75%" style="width:75%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CT2_SEQIDX</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="75%" style="width:75%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C (caracter)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="75%" style="width:75%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">05</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="75%" style="width:75%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sequência de índice</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span class="f_Topicos">3. Se este campo não existir será necessário cria-lo e executar novamente o atualizador de versão.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Enquanto estiver executando o atualizador, automaticamente o campo CT2_SEQIDX será incrementado &nbsp;sequencialmente a cada ocorrência de duplicidade de chave única, mantendo os registros na tabela de lançamentos contábeis na versão 8.11 e compatíveis com o conceito de chave única.</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span class="f_Importante" style="color: #00468c;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">O "verificador de duplicidade não corrige lançamentos.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">b) Ambiente 7.10 Contabilidade (CON) para versão 8.11 Contabilidade Gerencial (CTB)</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No ambiente 7.10 configure e execute o "Conversor SIGACON" pelo menu "Miscelâneas/ Integrações".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Após finalizar a conversão siga os passos descritos no item a).</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">c) Ambiente 8.11 com Contabilidade (CON) para versão 8.11 Contabilidade Gerencial (CTB)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ainda que já tenha se executado a migração do ambiente para a versão 8.11 porém, ainda esteja em uso a Contabilidade (CON) siga os procedimentos descritos a seguir:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No ambiente configurador da versão 8.11 acesse Base de Dados/Dicionário/Base de Dados e verifique se existe o campo CT2_SEQIDX e caso não exista, crie-o na tabela CT2 - Lançamentos Contábeis conforme explicação no ítem a) sub item "2".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Configure e execute no ambiente "Contabilidade Gerencial" versão 8.11, o "Conversor SIGACON" em </span><span class="f_Topicos" style="font-weight: bold;">"Miscelâneas / Integrações"</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">O conversor SIGACON verifica as inconsistências nos registros e incrementa o campo CT2_SEQIDX sequencialmente a cada ocorrência de duplicidade de chave na tabela CT2.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Para analisar as inconsistências detectadas na tabela CT2, os registros são identificados como duplicidades da seguinte forma:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 32px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Nas situações a) e b) as duplicidades são identificadas pelos registros tendo o campo CT2_SEQIDX preenchido, com conteúdo maior ou igual a "00001".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 32px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Na situação "c" as duplicidades são identificadas pelos registros tendo o campo CT2_SEQIDX preenchido com conteúdo maior que "00001".</span></td></tr></table></div><p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Podem-se filtrar registros utilizando a "consulta genérica" ou através de relatórios analíticos/ e de conferência impressos através do ambiente Contabilidade Gerencial.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">É necessário verificar se de fato são duplicidades que deverão ser eliminadas, ou se são registros de lançamentos válidos que deverão ser mantidos, embora gravados sob a mesma identificação de lote e documento.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo"> Veja também</span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="ctba999_conversor_sigacon_x_sigactb.htm">Conversor Sigacon x Sigactb</a></span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="ctba999_conversao_de_saldos.htm">Conversão de saldos iniciais e movimentos</a></span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="ctba999_informacao_tecnica.htm">Informação técnica</a></span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="ctba999_tabelas.htm">Tabelas</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

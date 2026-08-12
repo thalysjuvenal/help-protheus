@@ -1,0 +1,46 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Importação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Importação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar a importação de um metadado para um </span><span class="f_CorpodoTexto" style="font-style: italic;">data warehouse</span><span class="f_CorpodoTexto"> previamente criado:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Na opção "Importação" no menu "Ferramentas“, selecione o arquivo de metadados a ser importado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Clique em "enviar". </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O SigaDW irá gerar toda a estrutura das entidades contidas no metadado. A partir deste momento, bastam serem definidas as novas fontes de dados de acordo com as bases a serem acessadas.</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela" style="font-weight: bold;">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não realize uma importação sobrepondo um </span><span class="f_FontedaTabela" style="font-style: italic;">data warehouse</span><span class="f_FontedaTabela"> que já possua dimensões, cubos e consultas criadas.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O SIGADW, em conjunto com o </span><span class="f_CorpodoTexto" style="font-style: italic;">Schedule</span><span class="f_CorpodoTexto"> do Sistema, permite a realização de agendamentos de importação e exportação. Este recurso pode ser configurado utilizando servidores diferentes para o SIGADW e o </span><span class="f_CorpodoTexto" style="font-style: italic;">Schedule</span><span class="f_CorpodoTexto"> do Sistema, sem que seja necessário configurar os ambientes do SIGADW no arquivo de configuração do </span><span class="f_CorpodoTexto" style="font-style: italic;">Server</span><span class="f_CorpodoTexto"> que executa o </span><span class="f_CorpodoTexto" style="font-style: italic;">Schedule</span><span class="f_CorpodoTexto">. Com esta alteração, as rotinas agendadas serão executadas somente no servidor do SIGADW. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos para implementação </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. No arquivo de configuração do servidor, no qual o </span><span class="f_CorpodoTexto" style="font-style: italic;">Scheduler</span><span class="f_CorpodoTexto"> está sendo executado, inclua, na sessão “General”, a chave “DWSERVER”, que deverá conter o IP do servidor no qual o SIGADW está sendo executado.  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Caso haja algum agendamento anterior à alteração, no menu “Principal”, “Agendamento”, acione o “Efetuar a sincronização do SIGADW com o serviço de agendamento do Protheus”. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Procedimentos de utilização</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Configure o SIGADW e o Scheduler em Servers diferentes, porém que compartilhem o mesmo rootpath. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Realize um agendamento de importação ou exportação no SIGADW.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Resultado: A rotina agendada será executada no Server de origem. </span></p>
+<p style="text-align: justify; margin: 16px 0px 4px 0px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

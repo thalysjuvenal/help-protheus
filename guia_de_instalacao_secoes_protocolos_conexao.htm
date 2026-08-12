@@ -1,0 +1,49 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Seções de Protocolos de Conexão</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Seções de Protocolos de Conexão</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As seções de configurações de protocolos são definidas da mesma forma que no arquivo de configurações do </span><span class="f_CorpodoTexto" style="font-style: italic;">Application Se</span><span class="f_CorpodoTexto">rver.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não necessitam ter o mesmo nome que o definido no</span><span class="f_CorpodoTexto" style="font-style: italic;"> Application Server</span><span class="f_CorpodoTexto">, porém as informações devem ser as mesmas e somente os protocolos definidos na chave </span><span class="f_CorpodoTexto" style="font-style: italic;">Active</span><span class="f_CorpodoTexto"> da seção </span><span class="f_CorpodoTexto" style="font-style: italic;">Drivers</span><span class="f_CorpodoTexto"> do arquivo de configuração do </span><span class="f_CorpodoTexto" style="font-style: italic;">Application Server</span><span class="f_CorpodoTexto"> podem ser utilizados quando estiver configurando o</span><span class="f_CorpodoTexto" style="font-style: italic;">Smart Client</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 37px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Notas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para a execução local (</span><span class="f_FontedaTabela" style="font-style: italic;">Application Server</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-style: italic;">Smart Client</span><span class="f_FontedaTabela"> executados na mesma máquina), pode-se informar: Server=LocalHost.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para execução remota, o nome do servidor ou o endereço IP informado para o</span><span class="f_FontedaTabela" style="font-style: italic;"> Smart Client</span><span class="f_FontedaTabela"> deve ser o mesmo configurado no </span><span class="f_FontedaTabela" style="font-style: italic;">Application Server</span><span class="f_FontedaTabela">, em que o terminal está conectado. Do mesmo modo, a porta informada na chave Port deve ser a mesma configurada em ambos.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir, é apresentado um exemplo do arquivo de configurações do</span><span class="f_CorpodoTexto" style="font-style: italic;"> Smart Client</span><span class="f_CorpodoTexto">:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[�����������]</span><br>
+<span class="f_CorpodoTexto">���������=�����������</span><br>
+<span class="f_CorpodoTexto">[������]</span><br>
+<span class="f_CorpodoTexto">������������=�������</span><br>
+<span class="f_CorpodoTexto">[�������]</span><br>
+<span class="f_CorpodoTexto">������=���</span><br>
+<span class="f_CorpodoTexto">[���]</span><br>
+<span class="f_CorpodoTexto">����=�����</span><br>
+<span class="f_CorpodoTexto">������= [���� �� ���������� �� ������ �� �� ����������]</span><br>
+<span class="f_CorpodoTexto">����=1024</span><br>
+<span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para instalar o</span><span class="f_CorpodoTexto" style="font-style: italic;"> Application Server</span><span class="f_CorpodoTexto"> como serviço, execute a seguinte linha de comando a partir do diretório do executável do </span><span class="f_CorpodoTexto" style="font-style: italic;">server</span><span class="f_CorpodoTexto">:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">c:\protheus11\bin\appserver\appserver.exe – install</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

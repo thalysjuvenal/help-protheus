@@ -1,0 +1,138 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Reajuste Tabela por Cliente</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Reajuste da Tabela por Cliente</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite reajustar os valores dos ajustes efetuados para uma tabela de frete, informando um percentual de reajuste para cada componente da tabela. Os dados podem ser selecionados para o cálculo pelo intervalo de clientes, região origem, região destino, serviço de transporte ou produto. É possível configurar o reajuste para determinada tabela de frete, visualizá-lo e gravá-lo após sua verificação.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao confirmar o reajuste, é gravado um novo registro no cadastro de </span><span class="f_CorpodoTexto" style="font-weight: bold;">Ajustes da Tabela de Frete</span><span class="f_CorpodoTexto"> baseado nos ajustes efetuados anteriormente, alterando somente os campos: "Percentual Ajuste" (aplicado o percentual de reajuste sobre o já existente), "Valor Ajuste" (valor ajustado conforme percentual de reajuste) e "Seqüência" (incrementado 1 unidade).</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Observe o exemplo do Cadastro de Ajustes da Tabela de Frete com um reajuste de 10%:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td rowspan="2" valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo 01</span></p>
+</td>
+<td valign="top" width="13%" bgcolor="#efeff8" style="width:13%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Rodoviário</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Rodoviário</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cliente</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sequência</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Região Origem</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Região Destino</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MA</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AM</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor Ajuste</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11,00</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">12,10</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Percentual Ajuste</span></p>
+</td>
+<td valign="top" width="15%" style="width:15%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">110,00</span></p>
+</td>
+<td valign="top" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">121,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo" style="text-align: left; margin: 0px 0px 0px 13px;"><span class="f_Exemplo" style="font-weight: normal; color: #00468c;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste exemplo, já existia cadastrado um ajuste de 10% na tabela de frete "01", conforme demonstrado no item 01. Foi informado um novo reajuste (10%). Observe que foi gerado um novo registro para atualizar o conteúdo dos campos </span><span class="f_CorpodoTexto" style="font-weight: bold;">Seqüência</span><span class="f_CorpodoTexto">, </span><span class="f_CorpodoTexto" style="font-weight: bold;">Valor de Ajuste</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">Percentual Ajuste</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom46.gif" width="27" height="22" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É importante destacar que o valor original (campo </span><span class="f_FontedaTabela" style="font-weight: bold;">Valor</span><span class="f_FontedaTabela">), definido na tabela mãe (tabela de frete 01), não foi modificado, conservando assim seu histórico.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para reajustar tabelas de clientes:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Reajuste Tabela Cliente</span><span class="f_Topicos">, selecione </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta uma nova janela para a Escolha da </span><span class="f_Conttopicos" style="font-weight: bold;">Configuração da Tabela de Frete</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Os itens exibidos nesta janela foram configurados anteriormente na Tabela de Frete.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Selecione a tabela de frete clicando sobre o item desejado e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será apresentada a janela </span><span class="f_Conttopicos" style="font-weight: bold;">Reajuste de Preços por Cliente - Incluir</span><span class="f_Conttopicos">, dividida em áreas:</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Cabeçalho</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Nesta área, são exibidos os campos </span><span class="f_Conttopicos" style="font-weight: bold;">Tabela de Frete</span><span class="f_Conttopicos"> e </span><span class="f_Conttopicos" style="font-weight: bold;">Tipo de Frete</span><span class="f_Conttopicos"> preenchidos automaticamente conforme seleção na janela anterior. O usuário deve informar os intervalos relacionados ao código do cliente, região origem, região destino, serviço de transporte ou produto para filtrar os dados.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Itens</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Nesta área, são apresentados os componentes da tabela de frete, permitindo informar percentuais de reajuste.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Preencha os dados do </span><span class="f_Topicos" style="font-weight: bold;">Cabeçalho</span><span class="f_Topicos">, conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Na área "Itens", informe o campo "% Reajuste", podendo ser aplicado um valor diferenciado para cada componente.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Confira o dados e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema grava os dados, porém, o reajuste ainda não é efetuado; somente será aplicado quando o usuário confirmar o cálculo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Utilize </span><span class="f_Topicos" style="font-weight: bold;">Visualizar</span><span class="f_Topicos">, disponível no menu, para verificar o reajuste antes da sua gravação.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">Após a verificação, efetive o reajuste utilizando </span><span class="f_Topicos" style="font-weight: bold;">Confirmar</span><span class="f_Topicos">, disponível no menu.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">8.</span></td><td><span class="f_Topicos">Observe o resultado por meio de </span><span class="f_Topicos" style="font-weight: bold;">Atualizações</span><span class="f_Topicos"> + </span><span class="f_Topicos" style="font-weight: bold;">Comercial</span><span class="f_Topicos"> + </span><span class="f_Topicos" style="font-weight: bold;">Ajustes Tabela de Frete</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa030.htm" target="_top" class="weblink">Componentes de Frete</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa130.htm" target="_top" class="weblink">Configuração da Tabela de Frete</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa010.htm" target="_top" class="weblink">Tabela de Frete</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa011.htm" target="_top" class="weblink">Ajustes da Tabela de Frete</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa670.htm" target="_top" class="weblink">Cópia de Ajustes</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="/tmsa680.htm" target="_top" class="weblink">Exclusão de Ajustes</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

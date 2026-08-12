@@ -1,0 +1,47 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Utilização</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Utilização</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">No Cadastro de Produtos</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Em Cadastro de Produtos atribua o código NCM correspondente. O cálculo do Crédito Estímulo é efetuado para os produtos que possuírem o percentual informado. Indicar no campo se na saída o percentual utilizado é o informado no cadastro do produto, ou na amarração de </span><span class="f_Conttopicos" style="font-weight: bold;">NCM x Tipo do cliente</span><span class="f_Conttopicos">, no parâmetro </span><span class="f_Topicos"><a href="sigafis_c.htm" class="weblink">MV_CRDM001</a></span><span class="f_Conttopicos">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">No Cadastro de Clientes</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Em Cadastro de Clientes informe o enquadramento no Crédito Estímulo:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">1 = Não Incent.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">2 = Construtora</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">3 = Outros</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O cálculo do Crédito Estímulo é efetuado somente aos cadastrados para movimentação com </span><span class="f_Conttopicos" style="font-weight: bold;">Construtora (2)</span><span class="f_Conttopicos"> ou </span><span class="f_Conttopicos" style="font-weight: bold;">Outros (3)</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">No Cadastro de TES (Tipos de Entrada e Saída)</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Em Cadastro de TES atribuir se deve ou não calcular o Crédito Estímulo, informando no campo a forma de cálculo: </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">1 = Não Calcula;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">2 = Equipamentos Eletrônicos;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">3 = Construção Civil.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O cálculo do Crédito Estímulo os Tipos de Entrada e Saída é efetuado no cadastrado para movimentação com </span><span class="f_Conttopicos" style="font-weight: bold;">Equipamentos Eletrônicos (2)</span><span class="f_Conttopicos"> ou </span><span class="f_Conttopicos" style="font-weight: bold;">Construção Civil (3)</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Nas movimentações de Entrada/Saída:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Efetue a digitação das operações de entrada e saída utilizando os produtos e TES cadastrados como o descrito nos tópicos 3 e 4.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Na Apuração do ICMS:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Preencha as respectivas perguntas e informe </span><span class="f_Conttopicos" style="font-weight: bold;">Sim</span><span class="f_Conttopicos"> na pergunta </span><span class="f_Conttopicos" style="font-weight: bold;">Gera Créd. Estímulo ?</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Após o processamento da rotina, é exibido, na pasta <a href="mata953_informacoes_complementares.htm">Informações Complementares</a>, linha 024, o valor total do Crédito Estímulo. Caso queira apresentar o valor do crédito em </span><span class="f_Conttopicos" style="font-weight: bold;">Outros Créditos</span><span class="f_Conttopicos"> da pasta <a href="mata953_apuracao_icms.htm">Apuração-ICMS</a>, utilize o autopreenchimento disponibilizado pelo arquivo P9AUTOTEXT.AM.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Essa configuração lança, automaticamente, o valor apurado da seguinte forma: </span><span class="f_Conttopicos" style="font-weight: bold;">006.01 – Crédito Estímulo</span><span class="f_Conttopicos">. Caso seja necessário alterar a descrição ou a disposição do item, manipule o arquivo P9AUTOTEXT.AM.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">No Livro de Apuração de ICMS P9:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Acesse  <a href="matr940.htm" target="_top" class="weblink">Livro de Apuração do ICMS P9</a> e preencha as respectivas perguntas, informando </span><span class="f_Conttopicos" style="font-weight: bold;">Sim</span><span class="f_Conttopicos"> na pergunta </span><span class="f_Conttopicos" style="font-weight: bold;">Imprime Crédito Estímulo?</span><span class="f_Conttopicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Após o processamento da rotina, são exibidas, no </span><span class="f_Conttopicos" style="font-weight: bold;">Resumo de Apuração do Imposto</span><span class="f_Conttopicos">, </span><span class="f_Conttopicos" style="font-weight: bold;">Quadro Informações Complementares</span><span class="f_Conttopicos">, as informações referentes ao Crédito Estímulo, separadas por Percentual Restituível e Valor Restituível, conforme exigência da legislação vigente.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo" style="font-size: 8pt; font-family: 'Verdana'; font-weight: normal; color: #00468c;"> </span><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #000000;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana';"><a href="mata010.htm" target="_top" class="weblink">Cadastro de Produtos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #000000;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana';"><a href="mata080.htm" target="_top" class="weblink">Cadastro de TES </a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

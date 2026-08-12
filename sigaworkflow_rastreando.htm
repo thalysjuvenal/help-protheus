@@ -1,0 +1,41 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Rastreando</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Rastreando</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para habilitar o controle de rastreabilidade, basta informar em pontos estratégicos do seu programa a função </span><span class="f_CorpodoTexto" style="font-style: italic;">RastreiaWF</span><span class="f_CorpodoTexto"> ou o método</span><span class="f_CorpodoTexto" style="font-style: italic;"> oProc:Rastreia()</span><span class="f_CorpodoTexto">.:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto" style="font-style: italic;">RastreiaWF(cIDProcess,cProcesso,cStatus,cDescr,cUsuario)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto">ou</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto" style="font-style: italic;">oProc:Rastreia(cProcesso, cStatus, cDescr, cUsuario)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 62px;"><span class="f_CorpodoTexto">onde:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto" style="font-style: italic;">cIDProcess</span><span class="f_CorpodoTexto">: ID do Processo em execução</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto" style="font-style: italic;">cProcesso</span><span class="f_CorpodoTexto">: Código do Processo cadastrado.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto" style="font-style: italic;">cStatus</span><span class="f_CorpodoTexto">: Código do Status do Processo daquele ponto</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto" style="font-style: italic;">cDescr</span><span class="f_CorpodoTexto">: Caso queira que uma descrição diferente da cadastrada no Status, coloque-a neste parâmetro.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto" style="font-style: italic;">cUsuario</span><span class="f_CorpodoTexto">: Código do Usuário que participa deste ponto do processo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta função/método permite que os pontos a serem rastreados sejam gravados no sistema, permitindo a consulta da rastreabilidade do processo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Deverá ser criado um campo em cada tabela onde deverá ser gravado o ID do processo para posterior rastreabilidade. É através deste ID que é possível rastrear os processos.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Por exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Num processo de Aprovação de Pedido de Compras haveriam as seguintes linhas no código:</span></p>
+<p class="p_ExemploTexto" style="margin: 8px 0px 4px 81px;"><span class="f_ExemploTexto" style="font-style: italic;">RecLock("SC7",.F.)</span></p>
+<p class="p_ExemploTexto" style="margin: 8px 0px 4px 81px;"><span class="f_ExemploTexto" style="font-style: italic;">SC7-&gt;C7_WFID := oProcess:fProcessID</span></p>
+<p class="p_ExemploTexto" style="margin: 8px 0px 4px 81px;"><span class="f_ExemploTexto" style="font-style: italic;">MsUnlock("SC7")</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Caso queira realizar o Rastreamento via Microsoft Visio, veja o item <a href="sigaworkflow_integracao_com_o_visio.htm">Integração com o Visio®.</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="sigahsp.htm?hspahm52_cadastro_de_layout.htm"; }
+else { parent.lazysync('hspahm52_cadastro_de_layout.htm'); }
+//-->
+</script>
+   <title>Cadastro de Layout</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Cadastro de Layout</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem por objetivo montar a Query e interpretar o Layout dos arquivos de remessa para o Conv&ecirc;nio. Entretanto,&nbsp; pode ser utilizada tamb&eacute;m para outros fins que envolvam a cria&ccedil;&atilde;o de arquivos de exporta&ccedil;&atilde;o.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Cadastro do Layout ser</span><span class="f_CorpodoTexto">&aacute;</span><span class="f_CorpodoTexto"> utilizado ap&oacute;s o cadastro dos itens do layout. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informa&ccedil;&otilde;es contidas nos &quot;Itens do Layout&quot; dever&atilde;o ser organizadas no &quot;Cadastro do Layout&quot; de acordo com as necessidades e particularidades de cada Conv&ecirc;nio, ou seja, &eacute; necess&aacute;rio que estas informa&ccedil;&otilde;es cadastradas possibilitem ao sistema buscar o que dever&aacute; ser colocado no arquivo de remessa (Texto/DBF).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A tabela principal utilizada para a busca de informa&ccedil;&otilde;es </span><span class="f_CorpodoTexto">&eacute;</span><span class="f_CorpodoTexto"> chamada &quot;Tabela Pai&quot;. A primeira verifica&ccedil;&atilde;o </span><span class="f_CorpodoTexto">&eacute;</span><span class="f_CorpodoTexto"> feita nesta tabela, em seguida na &quot;Tabela Filho&quot;.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A consulta para o processo de interpreta&ccedil;&atilde;o do layout pode ser efetuada de duas maneiras:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1&ordf; - Pela apresenta&ccedil;&atilde;o do grupo de perguntas (SX1) e da consulta padr&atilde;o;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2&ordf; - SQL, caso o usu&aacute;rios possua conhecimento nesta linguagem de programa&ccedil;&atilde;o.</span></p>
+<p class="p_Subtitulo2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo2">Rotina Pr&eacute;via</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para o correto preenchimento desta rotina, &eacute; necess&aacute;ria a realiza&ccedil;&atilde;o dos seguintes cadastros:</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_CorpodoTexto"><a href="hspahabs.htm" target="_top" class="weblink">Cadastro de Itens do Layout</a></span></p>
+<p class="p_Subtitulo2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo2">Leiautes</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Arquivo magn&eacute;tico do TISS</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Com objetivo de manter o m&oacute;dulo “Gest&atilde;o Hospitalar” dentro das normas de regulamenta&ccedil;&atilde;o, foi criado o layout para exporta&ccedil;&atilde;o do arquivo magn&eacute;tico do TISS (Troca de Informa&ccedil;&otilde;es em Sa&uacute;de Suplementar) referente &agrave;s guias de honor&aacute;rios individuais no formato XML que &eacute; utilizado na transmiss&atilde;o eletr&ocirc;nica entre os prestadores de servi&ccedil;os de sa&uacute;de e suas respectivas operadoras de planos privados.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Primeiramente, &eacute; necess&aacute;rio importar o layout atrav&eacute;s da op&ccedil;&atilde;o <a href="hspahm52_imp_layout.htm">Imp.layout</a> e, somente ap&oacute;s este procedimento, ele poder&aacute; ser utilizado para exportar o arquivo magn&eacute;tico que resultar&aacute; no arquivo XML do TISS. O processo de exporta&ccedil;&atilde;o dever&aacute; ser realizado atrav&eacute;s da op&ccedil;&atilde;o <a href="hspahm52_exportar.htm">Exportar</a>.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">APAC Magn&eacute;tico</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema Gest&atilde;o Hospitalar disponibiliza o layout para exporta&ccedil;&atilde;o do arquivo magn&eacute;tico do APAC - Autoriza&ccedil;&atilde;o para Procedimentos de Alta Complexidade/Custo, conforme a portaria 208 de 08/11/96 do Minist&eacute;rio da Sa&uacute;de, que aprova esta gera&ccedil;&atilde;o. </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Este arquivo cont&eacute;m os procedimentos de alta complexidade/custo realizados pelos estabelecimentos de sa&uacute;de, e precisa ser encaminhado ao respectivo &oacute;rg&atilde;o de processamento do Sistema de Informa&ccedil;&otilde;es Ambulatoriais - SIA/SUS.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O C&oacute;digo do &Oacute;rg&atilde;o Emissor utilizado para o layout deve ser informado no par&acirc;metro <a href="sigahsp_parametros_c.htm" class="weblink">MV_CODEMIS</a>. Al&eacute;m disso, &eacute; necess&aacute;rio informar a cidade em <a href="hspaha04.htm" target="_top" class="weblink">Munic&iacute;pios</a> e a nacionalidade em <a href="hspaha58.htm" target="_top" class="weblink">Pacientes</a>,&nbsp; pois estas informa&ccedil;&otilde;es ser&atilde;o utilizadas para valida&ccedil;&atilde;o do Estado, do C&oacute;digo do IBGE e da Nacionalidade do paciente</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Primeiramente, &eacute; necess&aacute;rio importar o layout atrav&eacute;s da op&ccedil;&atilde;o <a href="hspahm52_imp_layout.htm">Imp.layout</a> e, somente ap&oacute;s este procedimento, ele poder&aacute; ser utilizado para <a href="hspahm52_exportar.htm">Exportar</a> o arquivo magn&eacute;tico.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4f78;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante!</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Na importa&ccedil;&atilde;o do arquivo APAC Magn&eacute;tico no sistema do SUS, deve-se informar no campo “Arquivo a Importar &lt;com extens&atilde;o&gt;” o nome do arquivo gerado pelo Protheus. Exemplo: “AP200905.TXT”</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cadastrar o Layout:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Na janela de Manuten&ccedil;&atilde;o do Cadastro do Layout selecione a op&ccedil;&atilde;o &quot;Incluir&quot;</span></p>
+<p class="p_CorpodoTexto"> &nbsp; &nbsp; &nbsp; &nbsp;<span class="f_CorpodoTexto"> O sistema apresenta a janela de inclus&atilde;o dividida em duas &aacute;reas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">&Aacute;</span><span class="f_Topicos2">rea Superior: dividida em duas pastas, nas quais ser</span><span class="f_Topicos2">&atilde;</span><span class="f_Topicos2">o informados os dados da consulta da interpreta</span><span class="f_Topicos2">&ccedil;&atilde;o:</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2"><a href="hspahm52_pasta_dados_gerais.htm">Pasta &quot;Dados Gerais&quot;</a></span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2"><a href="hspahm52_pasta_modo_avancado.htm">Pasta &quot;Modo Avan&ccedil;ado&quot;</a>  </span><span class="f_CorpodoTexto">  </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 60px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"> &Aacute;</span><span class="f_Topicos2">rea inferior: dividida em tr&ecirc;s pastas, nas quais ser</span><span class="f_Topicos2">&atilde;</span><span class="f_Topicos2">o informados os dados do item do layout:</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2"><a href="hspahm52_pasta_itens_da_estrutura.htm">Pasta &quot;Itens da Estrutura&quot;</a></span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2"><a href="hspahm52_pasta_tabela_filho.htm">Pasta &quot;Tabela Filho&quot;</a></span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2"><a href="hspahm52_pasta_campos_tabela_filho.htm">Pasta &quot;Campos Tabela Filho&quot;</a></span></p>
+<p class="p_Topicos"><span class="f_Topicos">2. Preencha os dados conforme orienta</span><span class="f_Topicos">&ccedil;&atilde;</span><span class="f_Topicos">o do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">3. Confira os dados e confirme. </span></p>
+<p class="p_Topicos"><span class="f_Topicos">4. Para enviar o arquivo de remessa foi disponibilizado no </span><span class="f_Topicos" style="font-style: italic;">browse</span><span class="f_Topicos"> a op&ccedil;&atilde;o &quot;Exportar&quot;, conforme descrito no quadro abaixo:</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="65%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="123px" bgcolor="#ebf0ff" style="width:123px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">OP&Ccedil;&Atilde;O</span></p>
+</td>
+<td valign="top" width="435px" bgcolor="#ebf0ff" style="width:435px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DESCRI&Ccedil;&Atilde;O</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="123px" bgcolor="#ffffff" style="width:123px; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Exportar</span></p>
+</td>
+<td valign="top" width="435px" bgcolor="#ffffff" style="width:435px; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&Eacute; nesse momento que o sistema far&aacute; toda a interpreta&ccedil;&atilde;o do layout relacionado com o resultado da consulta.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

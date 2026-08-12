@@ -1,0 +1,110 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Projeção de moedas por regressão linear</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Projeção por regressão linear" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Projeção de moedas utilizando regressão linear</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A seguir citamos exemplo de cálculo da projeção de moedas utilizando a regressão linear. Este modelo é utilizado pelo Protheus.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="79%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td rowspan="3" valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="175" bgcolor="#efeff8" style="width:175px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Período, variável x (independente)</span></p>
+</td>
+<td valign="middle" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor, variável y (Dependente)</span></p>
+</td>
+<td valign="middle" width="56" bgcolor="#efeff8" style="width:56px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">x2</span></p>
+</td>
+<td valign="middle" width="52" bgcolor="#efeff8" style="width:52px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">x * y</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="175" style="width:175px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="146" style="width:146px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,55</span></p>
+</td>
+<td valign="middle" width="56" style="width:56px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="52" style="width:52px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,55</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="175" style="width:175px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="146" style="width:146px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,58</span></p>
+</td>
+<td valign="middle" width="56" style="width:56px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4</span></p>
+</td>
+<td valign="middle" width="52" style="width:52px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3,16</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="103" bgcolor="#efeff8" style="width:103px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Somatório</span></p>
+</td>
+<td valign="middle" width="175" bgcolor="#efeff8" style="width:175px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">3</span></p>
+</td>
+<td valign="middle" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">3,13</span></p>
+</td>
+<td valign="middle" width="56" bgcolor="#efeff8" style="width:56px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">5</span></p>
+</td>
+<td valign="middle" width="52" bgcolor="#efeff8" style="width:52px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">4,71</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para projetar o valor da moeda, utiliza-se a equação da reta:</span></p>
+<p class="p_CorpoTextoDestaque" style="text-align: center;"><img src="mata090_reg_linear1.jpg" width="96" height="39" border="0" alt="mata090_reg_linear1"></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y = 80 + 4x</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Veja o gráfico da equação linear para a tendência:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_equacao_linear_tendencia.jpg" width="278" height="155" border="0" alt="mata090_equacao_linear_tendencia"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Primeiro é encontrado o "b":</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_reg_linear2.jpg" width="228" height="96" border="0" alt="mata090_reg_linear2"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">sendo que:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">n = quantidade de períodos. Neste exemplo é igual a 2, que é igual a quantidade de dias a regredir, antes da data base.</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_reg_linear3.jpg" width="228" height="58" border="0" alt="mata090_reg_linear3"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Depois é encontrado o "a":</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_reg_linear4.jpg" width="153" height="58" border="0" alt="mata090_reg_linear4"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">sendo que:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">n = quantidade de períodos. Neste exemplo é igual a 2, que é igual a quantidade de dias a regredir, antes da data base.</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_reg_linear5.jpg" width="217" height="77" border="0" alt="mata090_reg_linear5"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em seguida é montada a equação da reta:</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><img src="mata090_reg_linear6.jpg" width="153" height="58" border="0" alt="mata090_reg_linear6"></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para encontrar o valor do período 3:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y = 1,52 + 0,03*3 = 1,61</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para encontrar o valor do período 4:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y = 1,52 + 0,03*4 = 1,64</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para encontrar o valor do período 5:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y = 1,52 + 0,03*5 = 1,67</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Para encontrar o valor do período 6:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y = 1,52 + 0,03*6 = 1,70</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O período refere-se a um dia, um mês, um ano etc.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">No exemplo acima foram utilizados apenas dois períodos como regressão, porém podem ser utilizados mais períodos.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; line-height: 1.45; margin: 0px 0px 0px 56px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

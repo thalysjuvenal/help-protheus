@@ -1,0 +1,38 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Dados SEFIP</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Dados SEFIP</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina integra os módulos <a href="sigafin.htm" target="_top" class="weblink">Financeiro</a> e <a href="sigagpe.htm" target="_top" class="weblink">Gestão de Pessoal</a> no que se refere à geração de dados para a SEFIP - Sistema Empresa de Recolhimento do FGTS e Informações à Previdência Social.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Com essa integração, é possível lançar os dados dos títulos de fornecedores (que são pessoa física e possuem retenção de valores para a Previdência Social) na Tabela de Movimento do Período (SRC), para futuro tratamento da rotina de geração de dados para SEFIP (<a href="sigagpe.htm" target="_top" class="weblink">SIGAGPE</a>).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No processo de integração, o sistema verifica, por meio do CNPJ/CPF, se o fornecedor está cadastrado como funcionário na Tabela de Cadastro de Funcionários (SRA). Caso não exista cadastro, o sistema inclui automaticamente um registro para esse funcionário, utilizando como matrícula o código "900000". Esse código é incrementado à medida que forem feitas novas inclusões na Tabela SRA. Por isso, atente para o correto cadastramento do CNJP/CPF, tanto no Cadastro de Fornecedores (SA2), como no Cadastro de Funcionários (SRA).</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Apenas serão calculados as verbas com o código de folha </span><span class="f_FontedaTabela" style="font-weight: bold;">218</span><span class="f_FontedaTabela">,</span><span class="f_FontedaTabela"> e as verbas para calculo de ISS serão lançadas. Sendo permitido o preenchimento do campo <a href="gpea010_ocorrencia_bra.htm" class="weblink">Ocorrência</a> com o código </span><span class="f_FontedaTabela" style="font-weight: bold;">05</span><span class="f_FontedaTabela">.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Os códigos de folha: 221, 064, 015, 066, 437, 047 e 059 serão calculadas pela Folha de Pagamento.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos </span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para gerar os dados da SEFIP:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Dados SEFIP</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme orientação do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira a configuração dos parâmetros e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Prossiga com a configuração da consulta.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

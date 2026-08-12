@@ -1,0 +1,77 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="sigatms.htm?tmsa870_introd.htm"; }
+else { parent.lazysync('tmsa870_introd.htm'); }
+//-->
+</script>
+   <title>Transfer&#234;ncias</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Aprova&ccedil;&atilde;o/Rejei&ccedil;&atilde;o de Transfer&ecirc;ncias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina &eacute; utilizada para efetuar a aprova&ccedil;&atilde;o ou rejei&ccedil;&atilde;o de uma transfer&ecirc;ncia de documento de transporte solicitada atrav&eacute;s da rotina de &quot;</span><span class="f_CorpodoTexto">Solicita&ccedil;&atilde;o de Transfer&ecirc;ncia</span><span class="f_CorpodoTexto">&quot; ou &quot;</span><span class="f_CorpodoTexto">Transfer&ecirc;ncia por Lote</span><span class="f_CorpodoTexto">&quot;, nesta &uacute;ltima somente se o par&acirc;metro &quot;MV_APSOLTR&quot; estiver preenchido com &quot;F&quot; (desabilitado).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema disponibiliza os recursos de aprova&ccedil;&atilde;o, rejei&ccedil;&atilde;o e exclus&atilde;o para as transfer&ecirc;ncias solicitadas.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Aprovar</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Efetua a transfer&ecirc;ncia, substituindo a filial de d&eacute;bito pela filial de destino, e/ou cliente/loja de destino.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Rejeitar</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Rejeita a solicita&ccedil;&atilde;o ap&oacute;s a informa&ccedil;&atilde;o do motivo, assim, n&atilde;o efetua a substitui&ccedil;&atilde;o da filial de d&eacute;bito, cliente ou loja, registrando no arquivo de solicita&ccedil;&otilde;es a sua rejei&ccedil;&atilde;o.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Excluir</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Exclui a solicita&ccedil;&atilde;o de transfer&ecirc;ncia inclu&iacute;da previamente, sem deixar nenhum registro.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A janela de manuten&ccedil;&atilde;o de transfer&ecirc;ncias apresenta tamb&eacute;m o status das solicita&ccedil;&otilde;es relacionadas, de acordo com a seguinte legenda:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="1" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="143px" bgcolor="#efeff8" style="width:143px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cor</span></p>
+</td>
+<td valign="top" width="504px" bgcolor="#efeff8" style="width:504px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Status</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="143px" style="width:143px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="br_verde.png" width="14" height="14" border="0" alt="br_verde"></p>
+</td>
+<td valign="top" width="504px" style="width:504px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Solicita&ccedil;&atilde;o em aberto.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="143px" style="width:143px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="br_azul.png" width="14" height="14" border="0" alt="br_azul"></p>
+</td>
+<td valign="top" width="504px" style="width:504px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Solicita&ccedil;&atilde;o aprovada.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="143px" style="width:143px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="br_vermelho.png" width="14" height="14" border="0" alt="br_vermelho"></p>
+</td>
+<td valign="top" width="504px" style="width:504px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Solicita&ccedil;&atilde;o rejeitada.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom42.gif" width="25" height="20" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Apenas a filial de destino pode aprovar ou rejeitar uma solicita&ccedil;&atilde;o.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar a aprova&ccedil;&atilde;o, rejei&ccedil;&atilde;o ou exclus&atilde;o de uma transfer&ecirc;ncia:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em &quot;Transfer&ecirc;ncia&quot;, configure a janela de par&acirc;metros apresentada na abertura da rotina e configure os dados para apresenta&ccedil;&atilde;o das solicita&ccedil;&otilde;es: todas as solicita&ccedil;&otilde;es de transfer&ecirc;ncia ou somente solicita&ccedil;&otilde;es em aberto.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta os t&iacute;tulos referentes as solicita&ccedil;&otilde;es, conforme configura&ccedil;&atilde;o do par&acirc;metro.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Selecione uma das op&ccedil;&otilde;es do menu: &quot;Aprovar&quot;, &quot;Rejeitar&quot; ou &quot;Excluir&quot;.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Na janela de pesquisa, informe o item a ser aprovado/rejeitado/exclu&iacute;do e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a janela como os dados da transfer&ecirc;ncia posicionada.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os dados e confirme a aprova&ccedil;&atilde;o/rejei&ccedil;&atilde;o/exclus&atilde;o.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

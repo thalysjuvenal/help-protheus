@@ -1,0 +1,67 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Messenger</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Messenger</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Messenger permite a troca de mensagens de texto entre os usuários do sistema e a abertura das mensagens do Workflow dentro de um Browser. Este recurso verifica constantemente se existem mensagens para o usuário conectado ao remote e o notifica caso haja novas mensagens a serem lidas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Requisitos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É necessário que o Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto"> esteja com o servidor HTTP ativado, pois as respostas para os processos do Workflow são processadas por meio de chamadas de funções em ADVPLASP. Veja com a Microsiga como ativar este servidor.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Configurações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que o Messenger esteja ativado, basta configurar o parâmetro </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_WFMESSE</span><span class="f_CorpodoTexto"> com </span><span class="f_CorpodoTexto" style="font-weight: bold;">S</span><span class="f_CorpodoTexto">. Isto ativará o recurso para todos os usuários que se conectem ao Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para possibilitar a leitura das mensagens do Workflow à partir de um browse, é necessário configurar o parâmetro </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_WFTIBRW</span><span class="f_CorpodoTexto"> com o nome do Browser de Internet que será usado para responder os processos, como por exemplo IEXPLORE.EXE. Além disso, deve-se colocar no path do sistema operacional de cada estação de trabalho o diretório de armazenamento do arquivo informado em </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_WFTIBRW</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Processos do Workflow</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na programação dos processos do Workflow nada muda. Apenas nas propriedades cTo, cCc e cBcc da classe TWFProcess em vez de se colocar o endereço de e-mail pode-se colocar o nome do usuário do Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto">. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">oProcess:cTo := “marcelo”</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ou ainda, pode-se mesclar usuários do Microsiga Protheus</span><span style="font-size: 5pt; font-family: 'Verdana'; color: #515151; vertical-align: super;">®</span><span class="f_CorpodoTexto"> com endereços de e-mail. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">oProcess:cTo := “marcelo;fernando;re123@micro.com.br”</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No caso acima, as duas primeiras pessoas receberão a mensagem dentro do Microsiga Protheus® e a última através de e-mail.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Recebendo e Enviando Mensagens </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para receber as mensagens, é necessário que o usuário esteja conectado a um remote do Microsiga Protheus®.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao chegar novas mensagens, será apresentada uma tela informando a quantidade de novas mensagens.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">· &nbsp; &nbsp; &nbsp; &nbsp;Caso não queira ler as mensagens neste instante, basta dar um clique em Fechar.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">· &nbsp; &nbsp; &nbsp; &nbsp;Caso contrário, clique no botão do tipo de mensagem que se deseja ler e será mostrada a tela com as mensagens separadas por status.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta tela, as mensagens poderão estar em três situações diferentes, colocadas em uma árvore:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Workflow:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Processos em Aberto: A mensagem necessita de uma resposta que ainda não foi executada pelo usuário</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Processos Em Execução: A mensagem está sendo executada pelo Workflow, após ser respondida pelo usuário</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Processos Respondidos: A mensagem retornou e foi processada com sucesso pelo Workflow.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Mensagens:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Itens em aberto: apresenta as mensagens pendentes de leitura.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Itens lidos: apresenta as mensagens lidas pelo usuário.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Itens enviados: apresenta as mensagens enviadas pelo usuário.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para ler/responder uma mensagem, basta selecionar a mensagem e dar um duplo clique na mesma.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Workflow:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A mensagem, em formato HTML será aberta no Browser definido no parâmetro MV_WFTIBRW. A partir daí então siga o procedimento de resposta de acordo com o processo aberto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O botão Rastreabilidade mostra a tela de consulta à rastreabilidade daquele processo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O botão Remover remove os processos escolhidos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Mensagens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Feito isto, aparecerá a tela de descrição da mensagem. O usuário poderá responder de volta a mensagem ou encaminhar a mesma para outra pessoa, bastando dar um clique no botão correspondente existente na barra de botões.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso escolha responder a mensagem, basta escrever o texto que será enviado. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso deseje encaminhar a mensagem, basta escolher os destinatários através do botão Para. Este botão abre uma janela com os usuários do sistema. Marque para quem deseja enviar o e-mail e clique em OK para confirmar a escolha dos destinatários.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para enviar a mensagem de resposta ou encaminhamento, basta dar um clique no botão OK.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para criar uma nova mensagem e enviar para algum usuário do Protheus, basta dar um clique no botão Nova Mensagem que abrirá uma tela onde deverá &nbsp;ser informado o(s) destinatário(s), o título da mensagem (subject) e a mensagem a ser enviada. Você pode escolher a prioridade da mensagem. Esta prioridade (normal, alta e baixa) definirá a ordem das mensagens pendentes que aparecerão na caixa de entrada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Botão Histórico faz o rastreio do histórico de uma mensagem mostrando todas as mensagens ligadas à ela.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Verificando as mensagens</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Você poderá ver a qualquer instante as suas mensagens, bastando para isto escolher a opção de menu Miscelânea -Workflow - Messenger.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

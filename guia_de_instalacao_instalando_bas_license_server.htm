@@ -1,0 +1,30 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>License Server</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1" style="font-style: italic;">License Server</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta janela, informe o nome ou endereço IP (preferível) do </span><span class="f_CorpodoTexto" style="font-weight: bold;">Servidor de Licenças </span><span class="f_CorpodoTexto">e a porta de conexão. Se o equipamento onde o</span><span class="f_CorpodoTexto" style="font-style: italic;"> Application Server</span><span class="f_CorpodoTexto"> está sendo instalado também for o Servidor de Licenças, deve-se marcar a opção </span><span class="f_CorpodoTexto" style="font-weight: bold;">Este servidor também é um Servidor de Licenças</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> é um recurso do produto </span><span class="f_CorpodoTexto" style="font-style: italic;">Application Server</span><span class="f_CorpodoTexto">, que têm como objetivo realizar o controle das licenças de uso dos softwares e aplicações TOTVS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por meio deste recurso, aliado ao uso de um dispositivo fÍsico Hardlock (HASP/USB e o Compact-500 USB e paralelo), dotado de um código identificador único e da utilização de uma chave de liberação de licenças de uso, codificada e exclusiva para cada cliente, é possível prover, de forma eficiente e segura, as licenças e liberações de utilização de módulos e/ou funcionalidades das aplicações TOTVS em conformidade com o contrato firmado entre o cliente e a TOTVS. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por ser um serviço de instância única, isto é, em um ambiente e/ou instalação de um ou mais produtos TOTVS, somente deve haver um único </span><span class="f_CorpodoTexto" style="font-style: italic;"> License Server</span><span class="f_CorpodoTexto">, este serviço também é utilizado internamente por programas e rotinas para semaforizações, controles de execução mutuamente exclusivos (usados para programas ou rotinas que exigem uma única execução simultânea no ambiente) e sequências de numeração automática.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Dada a criticidade de ambiente, o</span><span class="f_CorpodoTexto" style="font-style: italic;"> License Server</span><span class="f_CorpodoTexto"> foi projetado para permitir uma configuração de alta disponibilidade do serviço de controle, pois, assim, se o </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> ou o </span><span class="f_CorpodoTexto" style="font-style: italic;">hardware</span><span class="f_CorpodoTexto"> sair de operação, um segundo serviço pode, automaticamente, substituir o primeiro. Neste projeto de arquitetura, quando o primeiro serviço é interrompido os usuários terão que reconectar no sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os módulos do ERP e suas rotinas necessitam de um </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> para o controle das licenças de uso e, em ambientes/arquiteturas, onde existem restrições ou segmentações, é possível instalar/configurar um ou mais </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> adicionais para cada um destes sites. Para tais casos, inclusive para a configuração de redundância no serviço de licenciamento, deve-se verificar a documentação do ERP que trata de forma mais detalhada este tópico, inclusive as indicações, impactos e eventuais restrições de uso do </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No projeto de arquitetura do </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto">, foram previstos qualquer tipo de ocorrência de hardware que pudesse interromper o seu uso, para esses casos, a TOTVS fornece uma senha de emergência que pode ser obtida em nosso canal de atendimento (CST - Centro de Serviços TOTVS). Tal senha permite que o ERP opere sem a necessidade do </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> até o problema ser solucionado. Por ter uma arquitetura simples, o </span><span class="f_CorpodoTexto" style="font-style: italic;">License Server</span><span class="f_CorpodoTexto"> não necessita de nenhum outro componente, além dos fornecidos pela TOTVS, simplificando o processo de restauração no qual um simples </span><span class="f_CorpodoTexto" style="font-style: italic;">restore</span><span class="f_CorpodoTexto"> do diretório de instalação possibilita seu uso.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

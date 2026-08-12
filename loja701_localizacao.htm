@@ -1,0 +1,60 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="loja701.htm?loja701_localizacao.htm"; }
+else { parent.lazysync('loja701_localizacao.htm'); }
+//-->
+</script>
+   <title>Localiza&#231;&#227;o</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">C&oacute;digo de Controle de Faturas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A Administra&ccedil;&atilde;o Tribut&aacute;ria boliviana institui que todo contribuinte que emite faturas por meio de sistemas computadorizados deve incorporar a elas um c&oacute;digo de controle, sendo esse baseado nos dados das faturas, tendo por objetivo identific&aacute;-las de forma &uacute;nica.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No m&oacute;dulo &quot;<a href="sigafis_livros_fiscais.htm" target="_top" class="weblink">Livros Fiscais</a>&quot;, em &quot;<a href="mata992_controle_de_formularios.htm" target="_top" class="weblink">Control. Formul&aacute;rio</a>&quot;, deve ser criado um registro para cada s&eacute;rie utilizada na venda e troca/devolu&ccedil;&atilde;o. O par&acirc;metro <a href="sigaloja_l.htm" class="weblink">MV_LOJANF</a> define a s&eacute;rie em uso para o Controle de Lojas.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Integra&ccedil;&atilde;o com Controle de F&oacute;lios (n&uacute;mero de autoriza&ccedil;&atilde;o)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cada Nota Fiscal emitida, &eacute; gerado um c&oacute;digo de controle &uacute;nico, que ser&aacute; armazenado e disponibilizado para o sistema de integra&ccedil;&atilde;o DaVinci.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Altera&ccedil;&atilde;o do Nome e NIT do Cliente ao Finalizar a Venda</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao finalizar a venda, &eacute; permitido informar o nome e NIT do cliente para o qual foi realizada a venda. Para clientes j&aacute; cadastrados, s&atilde;o exibidos os dados desse cliente para confirma&ccedil;&atilde;o, permitindo sua altera&ccedil;&atilde;o para a venda corrente.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Integra&ccedil;&atilde;o com a Tabela de Pre&ccedil;os (por cliente)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cadastro de tabela de pre&ccedil;os est&aacute; dispon&iacute;vel em &quot;<a href="omsa010_int.htm" target="_top" class="weblink">Tabela de Pre&ccedil;os</a>&quot;, que permite a configura&ccedil;&atilde;o e manuten&ccedil;&atilde;o de uma Tabela de Pre&ccedil;os para compor diversas formas de comercializa&ccedil;&atilde;o, considerando, para um ou diversos produtos, condi&ccedil;&otilde;es espec&iacute;ficas de venda e utilizando crit&eacute;rios diferenciados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando a integra&ccedil;&atilde;o com o cen&aacute;rio de vendas est&aacute; habilitada, o sistema busca os pre&ccedil;os dos produtos comercializados por meio da tabela cadastrada no par&acirc;metro <a href="sigaloja_t.htm" class="weblink">MV_TABPAD</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema permite a utiliza&ccedil;&atilde;o de tabela de pre&ccedil;o atribu&iacute;da ao cliente, em seu cadastro, por meio do campo A1_TABELA. Quando o cliente selecionado possui uma tabela diferente da tabela padr&atilde;o, s&atilde;o utilizados os pre&ccedil;os da tabela associada ao cliente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que tal opera&ccedil;&atilde;o seja habilitada, deve-se configurar o par&acirc;metro <a href="sigaloja_c.htm" class="weblink">MV_CONFCLI</a> com o conte&uacute;do igual a “S” e habilitar a integra&ccedil;&atilde;o com o cen&aacute;rio de vendas, por meio do par&acirc;metro <a href="sigaloja_l.htm" class="weblink">MV_LJCNVDA</a>.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Pagamento com Cart&atilde;o de Cr&eacute;dito/D&eacute;bito</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao utilizar o pagamento com cart&atilde;o de cr&eacute;dito/d&eacute;bito, o operador pode selecionar o banco respons&aacute;vel na finaliza&ccedil;&atilde;o da venda. Essa informa&ccedil;&atilde;o &eacute; armazenada no campo L4_BCOCART.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O n&uacute;mero do cart&atilde;o &eacute; armazenado no campo L4_NUMCART, de forma criptografada.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Controle de M&uacute;ltiplas Moedas para o Or&ccedil;amento/Venda</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema adota a moeda configurada no novo par&acirc;metro <a href="sigaloja_l.htm" class="weblink">MV_LJMDORC</a> como moeda padr&atilde;o para a realiza&ccedil;&atilde;o de venda/or&ccedil;amento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tamb&eacute;m devem ser configurados os par&acirc;metros <a href="sigaloja_s.htm" class="weblink">MV_SIMB1</a>, <a href="sigaloja_m.htm" class="weblink">MV_MOEDA1</a>, </span><span class="f_CorpodoTexto"><a href="sigaloja_m.htm" class="weblink">MV_MOEDAP1</a></span><span class="f_CorpodoTexto"> e <a href="sigaloja_c.htm" class="weblink">MV_CENT</a> referentes &agrave; moeda local Bolivianos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A venda &eacute; realizada na moeda selecionada, por&eacute;m, todos os valores s&atilde;o convertidos para a moeda oficial e armazenados nas tabelas fiscais (SF2, SD2, SF3). A convers&atilde;o &eacute; realizada de acordo com a cota&ccedil;&atilde;o das moedas utilizadas no dia.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Integra&ccedil;&atilde;o entre Impostos IVA e IT</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao acessar o m&oacute;dulo Controle de Lojas pela primeira vez, o sistema inicializa a tabela de tipos de entrada e sa&iacute;da (SF4) com os tipos mais utilizados. Entre eles, &eacute; gerado um registro de TES com a associa&ccedil;&atilde;o dos impostos IVA e IT.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Cria&ccedil;&atilde;o do cliente gen&eacute;rico (cliente padr&atilde;o)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao acessar o m&oacute;dulo Controle de Lojas pela primeira vez, o sistema cria o registro de cliente padr&atilde;o, denominado &quot;Cliente Gen&eacute;rico&quot; para essa localiza&ccedil;&atilde;o.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Cancelamento da Venda</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao anular a venda, o sistema atualiza os campos F3_DTCANC, F3_OBSERV e F3_STATUS, para correta integra&ccedil;&atilde;o com o software Da Vinci. Tais campos t&ecirc;m seus valores zerados.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Fatura Manual</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na tela para digita&ccedil;&atilde;o de NIT e nome do cliente, na Finaliza&ccedil;&atilde;o da Venda, h&aacute; um </span><span class="f_CorpodoTexto" style="font-style: italic;">check-box</span><span class="f_CorpodoTexto"> que permite definir se a Fatura &eacute; manual.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se a Fatura for Manual, o Sistema grava os Campo&nbsp; F2_MANUAL = 1, F2_CODCTR = 0 e Campo SF3_ CODCTR = 0</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se a Fatura n&atilde;o for Manual, o Sistema grava o Campo F2_MANUAL = 2 e os Campos de Controle s&atilde;o gravados conforme as regras j&aacute; existentes.</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Motivo de Devolu&ccedil;&atilde;o</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em &quot;<a href="loja720_rotina_de_troca.htm" target="_top" class="weblink">Rotina de Troca</a>&quot;, h&aacute; o campo para informar o Motivo da Devolu&ccedil;&atilde;o. </span></p>
+
+</td></tr></table>
+
+</body>
+</html>

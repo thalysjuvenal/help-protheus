@@ -1,0 +1,39 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Ger Pagto Dividido</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Ger Pagto Dividido</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina possui uma estreita relação com a <a href="plsa360.htm" target="_top" class="weblink">RDA-Cadastro</a>, isto porque, o conceito de <a href="plsa360_divisao_remuneracao.htm" class="weblink">Divisão Remuneração</a> refere-se às duas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que a divisão seja efetuada, após a valorização das guias dos prestadores que possuem divisão de remuneração cadastrada, deve ser executada a </span><span class="f_CorpodoTexto" style="font-weight: bold;">Geração de Pagto Dividido</span><span class="f_CorpodoTexto">, que deve ser efetuado periódicamente. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina busca as informações da RDA, na pasta Produção Médica em <a href="plsa360.htm" target="_top" class="weblink">RDA-Cadastro</a>, que possui a divisão de remuneração cadastrada e checa se no período informado existem movimentações. Se sim, será lançado um registro de </span><span class="f_CorpodoTexto" style="font-weight: bold;">Débito</span><span class="f_CorpodoTexto">, em <a href="plsa756.htm" target="_top" class="weblink">Débito/Crédito</a>, para a respectiva RDA. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta mesma rotina, também, serão lançados registros de </span><span class="f_CorpodoTexto" style="font-weight: bold;">Crédito</span><span class="f_CorpodoTexto"> para os prestadores que compõem o corpo clínico. Desta forma, o débito/crédito será lançado para o médico no momento em que o sistema buscar essas informações diretamente em <a href="plsa256.htm" target="_top" class="weblink">Tp Lanc deb / Créditos</a>. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="700" style="width:700px; border: solid 1px #000000;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela"> </span><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica!</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Consulte a opção <a href="plsa126_parametros.htm">Parâmetros</a> que exibe os links para os principais parâmetros a serem configurados, bem como o detalhamento de cada um deles.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Rotinas Prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="plsa360.htm" target="_top" class="weblink">RDA - Cadastro</a> / <a href="plsa498.htm" target="_top" class="weblink">Digitação Contas</a></span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para gerar um pagamento dividido:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Ger Pagto Dividido</span><span class="f_Topicos"> clique </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme orientações de </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

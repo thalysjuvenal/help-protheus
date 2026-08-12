@@ -1,0 +1,80 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Procedimentos para Implementação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Procedimentos para implementação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que o Simples Paulista seja implementado corretamente, é necessário observar os seguintes procedimentos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No </span><span class="f_Topicos" style="font-weight: bold;">Livros Fiscais</span><span class="f_Topicos">, é necessário realizar uma apuração do período dos impostos ICMS e IPI. Para a perfeita integridade dos dados apurados, as datas de referência e de apuração deverão ser correspondentes.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">, observe e/ou crie os parâmetros a seguir:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CODMUN</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo da tabela SA1 que indica o código do município do cliente.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo:A1_COD_MUN</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso o parâmetro não esteja preenchido, não existirá o código do município no Simples Paulista.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_MUNA2</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo da tabela SA2 que indica o código do município do fornecedor.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: A2_COD_MUN</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso este campo não esteja preenchido, não existirá o código do município no Simples Paulista.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CODDP</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código do município em que o contribuinte está estabelecido.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este parâmetro é utilizado quando existem operações interestaduais, ou seja, como o aplicativo do Simples Paulista só possui códigos de municípios paulistas, deve ser informado o código em que o contribuinte está localizado nas operações interestaduais.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_RE</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo da tabela SD2 que indica o número do registro de exportação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: D2_RE</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-style: italic;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso não haja integração com o ambiente de Exportações (SIGAEEC) e seja necessário informar o número do Registro de Exportação na geração do CR = 31, deve ser configurado o parâmetro MV_RE.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso haja integração com o ambiente de Exportações (SIGAEEC), não é necessário informar esse parâmetro, que deve ser deixado em branco, uma vez que já existem informações específicas para a situação. Essas informações serão extraídas das tabelas de Embarque e Itens de Embarque.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; height:51px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_DIP11</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; height:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe os CFOPs de entrada cujo código de Dipam seja 1.1 (compras escrituradas de mercadorias de produtores agropecuários, inclusive hortifrutigranjeiros, por município de origem).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 1111/1113/ (CFOPs separados por barra)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-style: italic;">Observação</span><span class="f_FontedaTabela">: A verificação do fornecedor (se é produtor rural) será feita no campo A2_TIPORUR, logo, esse campo deve ser preenchido para geração do Cód.Dip. 1.1.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_DIP13</span></p>
+</td>
+<td valign="top" width="79%" style="width:79%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe os CFOPs de entrada cujo código de Dipam-B seja 1.3 (recebimentos, por cooperativas, de mercadorias remetidas por produtores agropecuários, inclusive hortifrutigranjeiros, por municípios de origem).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 1101/1116/ (CFOPs separados por barra)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-style: italic;">Observações</span><span class="f_FontedaTabela">: </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este parâmetro é utilizado na geração do Registro CR 80 – Dipam.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A verificação do fornecedor (se é produtor rural), será feita no campo A2_TIPORUR, logo, esse campo deve ser preenchido para geração do Cód.Dip. 1.3.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Na opção de menu </span><span class="f_Topicos"><a href="mata950_est_sp_simples_paulista_arquivo.htm" class="weblink">Miscelânea/Arquivos Magnéticos/Instruções Normativas</a></span><span class="f_Topicos">, efetue a geração do Simples Paulista.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo"> Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata953.htm" target="_top" class="weblink">Apuração de ICMS</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata952.htm" target="_top" class="weblink">Apuração de IPI</a></span></td></tr></table></div><p style="text-align: justify; margin: 13px 0px 13px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

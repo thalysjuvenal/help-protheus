@@ -1,0 +1,216 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Cálculo de AFP</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Cálculo de AFP</span></p>
+<p class="p_CorpodoTexto"><img src="chi.jpg" width="27" height="18" border="0" alt="chi"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É descontada &nbsp;uma percentagem fixa em conceito de "Fondo de Jubilación (FJ)" e uma taxa variável que depende da AFP escolhida (SIS - Seguro de Invalidez e Sobrevivência).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Parâmetro MV_20255</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A lei 20.255 estabelece uma taxa única de 1,87% para o cálculo do Seguro Invalidez, independente da Instituição em que o funcionário é filiado. No parâmetro <a href="sigagpe_chi_parametros.htm" class="weblink">MV_20255</a>, é definido se o cálculo do seguro será um custo da empresa ou do funcionário e pode ser configurado com: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">S: indica que o custo será da empresa. Neste caso é gerada a verba de Base associada ao Id de Cálculo 923.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">N: indica que o custo será do funcionário. Neste caso é gerada a verba de desconto associada ao Id de Cálculo 924.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que o sistema considere este cálculo, é necessário criar duas <a href="gpea040.htm" target="_top" class="weblink">verbas</a> denominadas Seguro Invalidez e Sobrevivência, sendo uma de base e a outra de desconto, associando o Identificador de Cálculo 923 à verba de base e o identificador 924 à verba de desconto. E, conferir em<a href="gpea300.htm" target="_top" class="weblink"> Mnemônico</a> se o campo conteúdo do mnemônico PERCSEG, está preenchido com o valor 1.87.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Além disso, a verba utilizada no cálculo do Seguro Invalidez era definida no parâmetro 62 da tabela de AFP’s na coluna “Concepto SIS”. Esta coluna foi redefinida para “Comis. AFP” (Comission AFP) e passa a conter a verba utilizada no cálculo da Comissão AFP, em que o percentual é estabelecido de acordo com a instituição (regra anteriormente aplicada no cálculo do Seguro Invalidez).</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Algumas considerações do cálculo</span><span class="f_CorpodoTexto">:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Base de cálculo</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Existe um limite na base de cálculo definido em UFs, ou seja, a base de cálculo será o mínimo entre este limite e o valor calculado;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Depósito Voluntário e Voluntário Adicional</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Pode haver opção por um depósito voluntário (Ahorro Voluntário). O valor desse deposito pode ser calculado por percentual, fixo ou em UFs. O tipo de deposito deve ser informado no campo "Tipo AFP Vol" (RA_TIPOAFP) e o valor no campo "AFP Volunt." (RA_AFPVOL). Se o depósito for por percentual, será utilizado a mesma base de cálculo da AFP;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Pode existir um outro depósito voluntário adicional que pode ser definido em percentual ou em valor. Esta condição deve ser definida no campo "AFP Cot. Vol." (RA_AFPCTV) e "Tipo Cot. Vol." (RA_TIPOCTV) (Cotización Voluntária);</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">A diferença entre o depósito voluntário e adicional, é que o segundo possui um Limite em UFs. Se o valor do do adicional for superior ao limite em UFs será gerada a verba com o valor do limite e uma outra verba com a diferença entre elas. Caso contrário, será gerado somente o valor do depósito adicional.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo:</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">No <a href="gpea010.htm" target="_top" class="weblink">Cadastro de Funcionários</a>:</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 76px;"><table width="60%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:25px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Salário</span></p>
+</td>
+<td valign="middle" width="191" style="width:191px; height:25px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">400.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AFP</span></p>
+</td>
+<td valign="middle" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo AFP</span></p>
+</td>
+<td valign="top" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AFP Voluntário</span></p>
+</td>
+<td valign="top" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo CTV</span></p>
+</td>
+<td valign="top" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">$</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AFP CTV</span></p>
+</td>
+<td valign="top" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20.000,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">No <a href="gpea150.htm" target="_top" class="weblink">Cadastro de Parâmetros</a>:</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 76px;"><table width="60%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:25px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetro</span></p>
+</td>
+<td valign="middle" width="191" style="width:191px; height:25px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">64</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="159" bgcolor="#ebf0ff" style="width:159px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor da UF</span></p>
+</td>
+<td valign="middle" width="191" style="width:191px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.000,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="margin: 0px 0px 0px 76px;">&nbsp;</p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 76px;"><table width="70%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:24px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetro</span></p>
+</td>
+<td valign="middle" width="255" style="width:255px; height:24px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">62</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Alíquota FJ</span></p>
+</td>
+<td valign="middle" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10 (AFP Fixa)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Alíquota SIS</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2,49 (AFP Variável)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Limite UF</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">60</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Limite Af. UF</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4,20 (Limite UF p/ depósito Adicional</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba FJ</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">500</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba SIS</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">501</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba Dep. Vol.</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">502 (Concepto Vol)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba Dep. Vol. Ad.</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">503 (Concepto Cotización Voluntária)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verba Dif. Dep. Vol. Ad.</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">501 (Cotización Voluntária n/Af)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">&nbsp;</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2" style="font-weight: bold;">Cálculo</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 76px;"><table width="70%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:24px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base de Cálculo</span></p>
+</td>
+<td valign="middle" width="255" style="width:255px; height:24px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">400.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Limite em UF</span></p>
+</td>
+<td valign="middle" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">60 * 1.000,00 = 60.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Limite em UF Adicional</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.000,00 * 4,20 = 4.200,00</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A base de Cálculo AFP ultrapassou o Limite, então é considerado o valor do Limite</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AFP Fixa</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">60.000,00 * 10% = 6.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AFP Vairável</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">60.000,00 * 2,49% = 1.494,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Depósito Voluntário</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">60.000,00 * 15% = 9.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Depósito Vol. Adicional</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4.200,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="156" bgcolor="#ebf0ff" style="width:156px; height:23px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dif. Dep. Vol. Adcional</span></p>
+</td>
+<td valign="top" width="255" style="width:255px; height:23px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15.800,00 (20.000,00 - 4.200,00)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Verbas</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Para definir as verbas que devem incidir na base de cálculo deve ser utilizado o campo "Inc. AFP" (RV_INSS) no <a href="gpea040.htm" target="_top" class="weblink">Cadastro de Verbas</a>;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">São geradas duas verbas, sendo uma fixa e outra variável, a saber:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Fixa: "Fondo de Pensiones/Jubilación" (FJ)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Variável: "Seguro de Invalidez y Sobrevivéncia" (SIS)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">No <a href="gpea150.htm" target="_top" class="weblink">Cadastro de Parâmetros</a>:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será usado parâmetro 62 da folha de pagamento para definir as AFPs e suas características.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">No <a href="gpea010.htm" target="_top" class="weblink">Cadastro de Funcionários</a>:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">A AFP selecionada deve ser informada no campo "AFP" (RA_AFP);</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

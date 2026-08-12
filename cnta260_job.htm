@@ -1,0 +1,93 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>job</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Exemplo para a configuração do</span><span class="f_Heading1" style="font-style: italic;"> JOB</span><span class="f_Heading1"> (Tarefa)</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. Configuração do JOB por intervalo de repetições em milésimos de segundos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="514" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="37%" bgcolor="#ebf0ff" style="width:37%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MP8SRV.INI</span></p>
+</td>
+<td rowspan="2" valign="top" width="63%" style="width:63%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Rotina</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Ambiente</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Qtd. parâmetros</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Empresa</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Filial</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Intervalo de repetipções em milésimos de segundo, 10000 -&gt; 10 segundos</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="37%" style="width:37%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">[ONSTART]</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Jobs=MEDGCT</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">[MEDGCT]</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Main=CNTA260</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Environment=ENV811TOP</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">nParms=3</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm1=99</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm2=01</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm3=10000</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span style="font-size: 8pt; font-family: 'Verdana';"> </span><span class="f_Topicos">2. Configuração do JOB por intervalo de horas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="514" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="37%" bgcolor="#ebf0ff" style="width:37%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MP8SRV.INI</span></p>
+</td>
+<td rowspan="2" valign="top" width="63%" style="width:63%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Rotina</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Ambiente</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Qtd. parâmetros</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Empresa</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Filial</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;- Horário de execução da rotina</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="37%" style="width:37%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">[ONSTART]</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Jobs=MEDGCT</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">[MEDGCT]</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Main=CNTA260</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Environment=ENV811TOP</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">nParms=3</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm1=99</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm2=01</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parm3=22:00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

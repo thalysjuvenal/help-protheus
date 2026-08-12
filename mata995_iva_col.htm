@@ -1,0 +1,193 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>IVA - Imposto sobre as Vendas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">IVA - Imposto sobre as Vendas</span></p>
+<p class="p_CorpodoTexto"><img src="col.jpg" width="27" height="18" border="0" alt="col"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O </span><span class="f_CorpodoTexto">Imposto sobre as Vendas (IVA) incide sobre diversas operações que estejam relacionadas a Vendas, conforme o artigo 3 do Manual de IVA e Timbre de 2009.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este imposto é calculado pelo Sistema durante os lançamentos dos respectivos documentos fiscais. Os cálculos somente são possíveis a partir do cadastro prévio da alíquota padrão na Tabela Impostos Variáveis, que será fonte de informação para as outras rotinas envolvidas neste processo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo é efetuado nas compras e vendas de bens e serviços, sendo que alguns itens são isentos conforme a sua classificação fiscal. Atualmente a alíquota padrão é de 16% e sua base de cálculo é:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial'; color: #515151;">•</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Perc.IVA (F4_PERCIVA)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial'; color: #515151;">•</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Perc.IVA (B1_ALQIVA)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial'; color: #515151;">•</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">% Alíquota (FB_ALIQ)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo do IVA também verifica o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Calc. IVA (F4_CALCIVA)</span><span class="f_CorpodoTexto">, caso esteja com 2 ou 3 não calcula o imposto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Somente a principal alíquota (16%) deve ser cadastrada nesta tabela, as demais variáveis (7,5 e 10%) serão informadas no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro de Produtos</span><span class="f_CorpodoTexto">, quando for de tal competência ou no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro do TES</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Em alguns tipos de documentos, comum às empresas de Construção Civil, existe a taxa de Administração de Utilidades e Imprevistos (AUI). Neste caso, o IVA é calculado sobre 10% do valor da AUI do documento. Há os tipos de TES que indiquem as variantes quanto ao calculo de AUI e IVA. Nestes casos, a base de cálculo do IVA difere do padrão "valor da mercadoria ou serviço".</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O percentual do AUI é armazenado pelo parâmetro <a href="mata995_parametros_col.htm">MV_PERAUI</a>.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Podem ocorrer situações nas quais esteja prevista a isenção do imposto. Para tais casos, habilite esta configuração no Cadastro do TES (veja mais detalhes mais adiante, no item </span><span class="f_Subtitulo">Campos e rotinas</span><span class="f_Subtitulo"> envolvidos no cálculo</span><span class="f_CorpodoTexto">).</span></p>
+<p class="p_Heading1Abertura" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1Abertura">Cadastro prévio para o Cálculo do Imposto</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Impostos Variáveis</span><span class="f_Topicos">, selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta a tela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme orientação do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Este cadastro possui preenchimento autoexplicativo, no entanto, v</span><span class="f_CorpodoTexto">eja as informações mais importantes para cadastrar este imposto:</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="3" valign="middle" width="507" bgcolor="#ebf0ff" style="width:507px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informações importantes na criação do imposto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="101" bgcolor="#ebf0ff" style="width:101px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="106" bgcolor="#ebf0ff" style="width:106px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conteúdo</span></p>
+</td>
+<td valign="middle" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Observações importantes</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="3" valign="top" width="507" bgcolor="#ebf0ff" style="width:507px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cadastrando um imposto - IVA</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código do Imposto</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IVA</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Impuesto sobre &nbsp;las Ventas</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo no livro fiscal</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="top" width="320" style="width:320px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O IVA sempre será gravado nos campos 1. Base do Imposto, Alíquota e Valor do Imposto.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula cálculo entrada</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M100IVA</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#e6ecff" style="width:320px; background-color:#e6ecff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esta função será analisada com o cálculo do IVA nas entradas. É chamada internamente para a geração das faturas de entrada, sejam manuais ou por meio do pedido de compras.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula cálculo saída</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M46OIVA</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#e6ecff" style="width:320px; background-color:#e6ecff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esta função será analisada com o cálculo do IVA nas saídas. É chamada internamente para a geração das faturas de saídas, sejam por faturamento manual ou por meio do pedido de vendas.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Taxa</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16</span></p>
+</td>
+<td valign="top" width="320" style="width:320px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Padrão de 16%</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="3" valign="middle" width="507" bgcolor="#ebf0ff" style="width:507px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informações importantes na criação do imposto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="101" bgcolor="#ebf0ff" style="width:101px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="106" bgcolor="#ebf0ff" style="width:106px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conteúdo</span></p>
+</td>
+<td valign="middle" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Observações importantes</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="3" valign="top" width="507" bgcolor="#ebf0ff" style="width:507px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cadastrando um imposto - AUI</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código do Imposto</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AUI</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adm.Util.Impr.</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#ebf0ff" style="width:320px; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo no livro fiscal</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" width="320" style="width:320px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O AUI sempre será gravado nos campos 6. Base do Imposto, Alíquota e Valor do Imposto.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula cálculo entrada</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M100AUI</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#e6ecff" style="width:320px; background-color:#e6ecff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esta função será analisada com o cálculo do AUI nas entradas. É chamada internamente para a geração das faturas de entrada, sejam manuais ou por meio do pedido de compras.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula cálculo saída</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M46OAUI</span></p>
+</td>
+<td valign="top" width="320" bgcolor="#e6ecff" style="width:320px; background-color:#e6ecff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Esta função será analisada com o cálculo do AUI nas saídas. É chamada internamente para a geração das faturas de saídas, sejam por faturamento manual ou por meio do pedido de vendas.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="101" style="width:101px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Taxa</span></p>
+</td>
+<td valign="top" width="106" style="width:106px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="top" width="320" style="width:320px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Padrão de 10%</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_CorpodoTexto">Confira os dados e confirme.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja mais campos e rotinas envolvidos no cálculo:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Produtos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">O campo </span><span class="f_Topicos" style="font-weight: bold;">Tip. Prd/Serv</span><span class="f_Topicos"> (Tipo de Produto/Serviço) &nbsp;deve estar configurado com:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Excluídos = 0: Não gera imposto.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Isentos = 1: Gera imposto com alíquota zero (0).</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Gravados = 2: Gera imposto sob alíquota pré-definida.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de TES</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando estiver prevista a isenção do imposto, habilite-a no </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cadastro do TES</span><span class="f_CorpodoTexto"> na aba </span><span class="f_CorpodoTexto" style="font-weight: bold;">Impostos</span><span class="f_CorpodoTexto">, por meio do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Calcula IVA</span><span class="f_CorpodoTexto">. As opções apresentadas serão:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">1=Calculado; </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">2=Não Calculado;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">3=Isento.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Percentual IVA</span><span class="f_CorpodoTexto"> indica o percentual do IVA. Quando cadastrado com "0" (zero), indica que o TES deve conter a alíquota padrão de 16%.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Amarração TES x Impostos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Soma na Duplicata</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Soma na Nota Fiscal</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Estes campos devem ser preenchidos com </span><span class="f_Conttopicos" style="font-weight: bold;">1</span><span class="f_Conttopicos"> para que o valor do IVA seja considerado no título e na Nota Fiscal respectivamente, tanto para Compras como para Vendas.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Calcula sobre valor Líquido</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Este campo deve ser preenchido com </span><span class="f_Conttopicos" style="font-weight: bold;">1</span><span class="f_Conttopicos"> para que a base do imposto considere o desconto.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cadastro de Impostos x Zona Fiscal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por meio do código fiscal do TES e o Estado do Cliente/Fornecedor, é realizada uma busca no arquivo de Impostos x Zona Fiscal. A alíquota do imposto é indicada no campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Alíquota</span><span class="f_CorpodoTexto"> e a base é calculada segundo o percentual do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Perc.Base</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata080_cadtesiva_col.htm" class="weblink">Cadastros TES</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata992_controleform_col.htm" class="weblink">Controle de Formulários</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata465n_notas_cred_col.htm" class="weblink">Notas de Débito e Crédito - Faturamento</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata466n_notascredito_deb_col.htm" class="weblink">Notas de Débito e Crédito - Compras</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata467n_fatmansaidaiva_col.htm" class="weblink">Faturamento Manual</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata410_pedidovendas_col.htm" class="weblink">Pedido de Vendas</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

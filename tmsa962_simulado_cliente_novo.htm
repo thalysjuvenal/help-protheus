@@ -1,0 +1,73 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Simulado Cliente Novo</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Simulado Cliente Novo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por meio desta rotina é possível simular o cálculo do valor de frete para um novo cliente (prospect). O cálculo será efetuado com base nos dados dos documentos de transporte deste novo cliente, que serão enviados à transportadora. Essas informações poderão ser atualizadas no sistema de duas formas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Por meio do processo de leitura do EDI (Intercâmbio Eletrônico de Dados), rotina "Recebimento";</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Por meio de lançamentos manuais, rotina "Docts. Novos Clientes".</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os dados recebidos, manual ou automaticamente, são gravados da tabela DEF para posterior utilização na simulação de cálculo do frete.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para a simulação do valor de frete, o novo cliente não precisa ser cadastrado na base de dados do sistema. O usuário deve informar duas tabelas de preços que serão consideradas no cálculo, obtendo como resultado a comparação de preços entre elas.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos para Utilização</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para o correto processamento dessa rotina é necessário observar os seguintes parâmetros:</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Cód. Novo Cliente/ Loja Novo Cliente</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o código e a loja do novo cliente.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Apesar de não haver nenhum dado no cadastro de clientes, por se tratar de um </span><span class="f_Conttopicos" style="font-style: italic;">prospect, </span><span class="f_Conttopicos">os campos “Cód. Novo Cliente” e “Loja Novo Cliente” serão necessários para seleção dos dados utilizados no cálculo do simulado e para a impressão de relatórios. </span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Nome Novo Cliente</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do novo cliente. Este campo será impresso nos relatórios de simulado.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Data Proc. De/ Data Proc. Até</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o intervalo de datas de processamento a ser considerado no cálculo do simulado. O sistema considera as datas de importação ou de digitação.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Data Proc. De – data inicial </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Data Proc. Até – data final</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Arquivo Proc.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do arquivo texto que contém os dados dos documentos do novo cliente e que será utilizado no cálculo do simulado. A seleção dos dados que serão considerados no cálculo da simulação poderá ser feita de duas maneiras: pela data de processamento dos documentos de transporte gravados no arquivo “DEF” (Documentos dos Novos Clientes para Simulado) ou pelo nome do arquivo texto também gravado no arquivo “DEF”.</span></p>
+<p class="p_Conttopicos"><span class="f_ExemploTopico">Base Cliente/Loja Base Cliente</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o código e a loja do cliente que será utilizado como referência para comparação do cálculo do simulado.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tipo Transporte</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe qual o tipo de transporte que o documento deverá possuir para ser calculado na simulação, sendo possíveis as opções: rodoviário, aéreo ou fluvial.</span></p>
+<p class="p_Conttopicos"><span class="f_ExemploTopico">Documento</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe qual o tipo de documento que será considerado no cálculo da simulação, sendo possíveis as opções: conhecimento de frete, nota fiscal ou ambos.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tipo Frete</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe qual o tipo de frete que o documento deverá possuir para ser calculado na simulação, sendo possíveis as opções : CIF, FOB ou ambos.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Filial Origem</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual o código da filial de origem, cujos &nbsp;documentos serão selecionados para o cálculo da simulação. </span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Com. Imposto ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe se o imposto será adicionado ao cálculo do frete.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tab. Frete Simulado</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione a tabela de frete que será utilizada no cálculo da simulação. Esta é a tabela que está sendo proposta para o novo cliente.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tipo Tab. Simulado</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual o tipo de tabela de frete será utilizado no cálculo da simulação. Este é o tipo de tabela que está sendo proposta para o novo cliente.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Produto Simulado</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual produto será utilizado no cálculo da simulação. Este é o produto base para frete que está sendo proposto para o cliente</span><span style="font-family: 'Arial';">.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Serviço Simulado</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual serviço será utilizado no cálculo da simulação. Este é o serviço que sendo proposto para o cliente.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tab. Frete Padrão</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione a tabela de frete padrão que será utilizada no cálculo da simulação. Esta tabela servirá como base para comparação com a nova tabela de preços.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tipo Tab. Padrão</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione o tipo de tabela de frete padrão que será utilizado no cálculo da simulação. Este é o tipo de tabela que servirá como base para comparação</span><span style="font-family: 'Arial';">.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Produto Padrão</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual produto será utilizado no cálculo da simulação. Este é o produto base para frete que servirá como base para comparação.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Serviço Padrão</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione qual serviço será utilizado no cálculo da simulação. Este é o serviço que servirá como base para comparação</span></p>
+<p class="p_Conttopicos"><span class="f_ExemploTopico">Calcula por ajuste ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe “SIM”, se deverão ser considerados os ajustes da tabela de frete padrão no cálculo da simulação, caso existam.</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Tipo relatório</span></p>
+<p class="p_ExemploTopico"><span class="f_CorpodoTexto">Após o processamento da simulação, será disponibilizado ao usuário a impressão de relatórios que apresentarão o resultado da comparação das tabelas de preços, simulando o valor de frete. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Após a configuração dos parâmetros, serão selecionados os documentos de transporte no novo cliente a calcular. Será apresentada uma nova tela que permite a simulação de descontos ou acréscimos por componente até um determinado peso.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Ao confirmar, o sistema efetua o cálculo dos documentos selecionados e em seguida apresenta a tela para a configuração do relatório com as simulações do valor de frete.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">É possível emitir este relatório com quatro tipos leiautes diferentes, conforme parametrização e visualizá-lo da forma desejada:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">a.</span></td><td><span class="f_Conttopicos">Composição por faixa do cliente: filial de negociação e geral empresa.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">b.</span></td><td><span class="f_Conttopicos">Resumo do cliente.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">c.</span></td><td><span class="f_Conttopicos">Filial de negociação por cliente analítico: cliente e filial de negociação.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">d.</span></td><td><span class="f_Conttopicos">Filial de negociação por unidade federativa de cálculo: Analítico e Sintético. </span><br>
+<span class="f_Conttopicos">&nbsp;</span><br>
+<span class="f_Conttopicos">Se for selecionado o tipo “Sintético”, pode-se escolher as quebras por cidade de cálculo, unidade federativa de cálculo, cliente, filial de negociação e geral empresa.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

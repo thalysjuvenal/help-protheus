@@ -1,0 +1,70 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Tab Proc x P. Anest.</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tab Proc x P. Anest.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As tabelas de procedimentos agrupam procedimentos utilizadas pelo hospital para melhor organização. Cada tabela possui os valores, em Real, por quantidade de CHs para cada procedimento. Os procedimentos cirúrgicos possuem porte anestésico que determinam o tipo de anestesia que será empregada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os portes anestésicos podem ser definidos como classificação anestésica, de acordo com a intensidade do procedimento. Obedecem a uma escala de "0" a "8" e os procedimentos são enquadrados nesta ordem, de acordo com o grau de intensidade, sendo o porte zero considerado um procedimento que utiliza anestesia local.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina deve relacionar a tabela de procedimentos com o porte anestésico. O procedimento possui um porte anestésico e, de acordo com este porte, é determinado o valor em CHs para cada procedimento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A Associação Médica Brasileira (AMB) possui uma tabela-base que contém, além do preço recomendado pela AMB, as demais propriedades básicas dos procedimentos como: código, descrição, número de auxiliares de cirurgia admitidos no procedimento, etc.; ressalta-se que essas propriedades são inalteráveis.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha15.htm" target="_top" class="weblink">Tabela de Procedimentos</a>/ <a href="hspaha87.htm" target="_top" class="weblink">Cadastro de Porte Anestésico.</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotina relacionada</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha28.htm" target="_top" class="weblink">Cadastro de Procedimentos.</a></span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de Tabela de Procedimentos X Porte Anestésico:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="61%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tab. Procedim.</span></p>
+</td>
+<td valign="top" width="62%" style="width:62%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">90</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nome Tabela</span></p>
+</td>
+<td valign="top" width="62%" style="width:62%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela AMB 90</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Porte Aneste.</span></p>
+</td>
+<td valign="top" width="62%" style="width:62%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nome P. Anest.</span></p>
+</td>
+<td valign="top" width="62%" style="width:62%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Porte 0</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CH. P. Anestes.</span></p>
+</td>
+<td valign="top" width="62%" style="width:62%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">175,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar o relacionamento entre tabela de procedimentos X porte anestésico:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de Manutenção Tab. Proc. x P. Anest, selecione a &nbsp;opção "Incluir".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a tela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme o help de campo. Observe a função do seguinte campo:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">CH Porte Anestésico</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2">Determina o valor em CHs que o profissional deverá receber quando realizar algum procedimento que utilize a tabela indicada, conforme o porte anestésico.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

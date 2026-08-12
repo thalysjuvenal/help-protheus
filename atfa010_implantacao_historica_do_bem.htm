@@ -1,0 +1,106 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Implantação histórica do bem</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Implantação histórica do bem" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Implantação histórica do bem</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na inclusão do Ativo, o Protheus calcula automaticamente o valor atual de um bem adquirido antes de 01/01/1996. Dessa forma, ao incluir um bem com data de aquisição anterior a 01/01/1996, o sistema calculará o valor atual, convertendo o valor informado, de acordo com o boletim IOB - Imposto de Renda e Legislação Societária nº 49/1998.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A conversão é efetuada da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Para bens adquiridos até 31/01/1989 (inclusive):</span></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><img src="atfa010_eqn1.jpg" width="358" height="34" border="0" alt="atfa010_eqn1"></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><img src="atfa010_eqn2.jpg" width="261" height="17" border="0" alt="atfa010_eqn2"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para bens adquiridos após 31/01/1989:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><img src="atfa010_eqn3.jpg" width="361" height="34" border="0" alt="atfa010_eqn3"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar a conversão, o sistema cria a tabela ATFCOE.DBF, no diretório "\SYSTEM", com os fatores de conversão e índices que devem ser utilizados. Esta tabela tem a seguinte estrutura:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Campo</span></p>
+</td>
+<td valign="top" width="27%" bgcolor="#efeff8" style="width:27%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="24%" bgcolor="#efeff8" style="width:24%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+<td valign="top" width="13%" bgcolor="#efeff8" style="width:13%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tamanho</span></p>
+</td>
+<td valign="top" width="13%" bgcolor="#efeff8" style="width:13%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Decimais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Dt. Final</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Data final do fator</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Data</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">8</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">0</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fator</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fator de conversão</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Numérico</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">7</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indice</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Índice de conversão</span></p>
+</td>
+<td valign="middle" width="24%" style="width:24%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Numérico</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">12</span></p>
+</td>
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A data final do fator se refere ao último dia do período em que esse fator poderá ser utilizado, por exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em 1977, o fator é 187,00 para o primeiro trimestre, então a data final será 31/03/1977. Em 1980, o fator será 487,83 para o mês de Janeiro, então a data final será 31/01/1980.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema localiza a data de aquisição posterior mais próxima ou a própria data de aquisição, no arquivo de Fatores de Conversão e, então, aplica a fórmula para encontrar o valor atual do bem em reais.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo: Se o bem foi adquirido em 04/01/1988, o sistema encontra 31/01/1988, no arquivo de fatores e faz a conversão com o fator de jan/1988, que é de 596,94, encontrando o valor em reais.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Suponha um bem adquirido em 04/01/1988 por Cz$ 1.790.820,00, o seu valor em reais será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p style="text-align: justify; text-indent: -19px; margin: 8px 0px 4px 57px;"><img src="atfa010_eqn4.jpg" width="234" height="34" border="0" alt="atfa010_eqn4"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Valor em UFIR = 20.760,00</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Valor em Reais = 20.760,00 x 0,8287</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Valor em Reais = R$ 17.203,81</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">A depreciação acumulada deve ser informada, no respectivo campo, pois o sistema não calcula as depreciações retroativas, apenas faz a conversão do valor atual do bem.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>
