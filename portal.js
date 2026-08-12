@@ -86,6 +86,22 @@
           });
         }, 120);
       });
+
+      // Chegada pelo campo de busca do header de um tópico (?q=…): repete o termo aqui e
+      // já dispara a busca em texto completo, sem esperar o usuário digitar de novo.
+      //
+      // NÃO dispara também o evento 'input' (a busca instantânea por código/título): os
+      // dois caminhos escrevem no mesmo nó `out.innerHTML` e correm em paralelo — um por
+      // setTimeout de 120ms, o outro pela cadeia de promises do Pagefind. Medido ao testar
+      // de ponta a ponta: em localhost o Pagefind resolve em bem menos de 120ms, então o
+      // debounce da busca instantânea vencia por último e apagava o resultado da busca de
+      // texto — exatamente o oposto do que esta etapa promete ("já com a busca de texto
+      // executada"). Chamar só `portalBuscaTexto` evita a corrida.
+      var inicial = new URLSearchParams(location.search).get('q');
+      if (inicial) {
+        q.value = inicial;
+        window.portalBuscaTexto(inicial, out);
+      }
     });
   }
 
@@ -189,9 +205,36 @@
       .catch(function () { painel.innerHTML = '<p>Sumário indisponível.</p>'; });
   }
 
-  // Preenchida na Task 11 (Pagefind). Enquanto isso, degrada avisando.
-  window.portalBuscaTexto = window.portalBuscaTexto || function (termo, destino) {
-    destino.innerHTML = '<p>Busca em texto completo ainda não disponível.</p>';
+  // ── Busca em texto completo (Pagefind) ──────────────────────────────────
+  var pagefind = null;
+  function carregarPagefind() {
+    if (!pagefind) pagefind = import(BASE + 'pagefind/pagefind.js');
+    return pagefind;
+  }
+
+  window.portalBuscaTexto = function (termo, destino) {
+    destino.innerHTML = '<p>Buscando…</p>';
+    carregarPagefind().then(function (pf) {
+      return pf.search(termo);
+    }).then(function (busca) {
+      var total = busca.results.length;
+      return Promise.all(busca.results.slice(0, 20).map(function (r) { return r.data(); }))
+        .then(function (itens) {
+          if (!itens.length) { destino.innerHTML = '<p>Nada encontrado no texto dos tópicos.</p>'; return; }
+          destino.innerHTML = '<p>' + total + ' tópicos encontrados (mostrando ' + itens.length + '):</p>'
+            + itens.map(function (d) {
+              var rot = (d.meta && d.meta.rotina) ? d.meta.rotina + ' — ' : '';
+              // d.excerpt NÃO passa por esc(): já vem do Pagefind com <mark> em volta do
+              // termo, e o próprio Pagefind já escapa o restante do texto. Escapar de novo
+              // aqui transformaria as tags <mark> em texto literal e quebraria o destaque.
+              return '<a class="cartao" href="' + esc(d.url) + '">'
+                + '<b>' + esc(rot + (d.meta.title || '')) + '</b>'
+                + '<span>' + d.excerpt + '</span></a>';
+            }).join('');
+        });
+    }).catch(function () {
+      destino.innerHTML = '<p>Não foi possível carregar a busca em texto completo.</p>';
+    });
   };
 
   if (pagina === 'home') montarHome();

@@ -1,0 +1,15 @@
+{
+  "name": "help-protheus-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tools/test/*.test.mjs",
+    "index": "pagefind --site . --glob \"help/**/*.{htm,html}\"",
+    "check": "node tools/check-links.mjs . && node tools/check-size.mjs .",
+    "serve": "http-server . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "http-server": "^14.1.1"
+  }
+}

@@ -87,6 +87,19 @@ test('funciona na forma antiga do export, sem </head> (97% dos alvos da Task 7)'
   assert.equal(duas, out, 'precisa ser idempotente também na forma antiga');
 });
 
+test('fecha </head> explicitamente quando o export não fecha (Pagefind exige, o navegador não)', () => {
+  // Regressão da Task 11: o navegador sintetiza o fechamento de <head> ao encontrar <body>
+  // e por isso a forma antiga sempre renderizou certo — mas o parser HTML do Pagefind não
+  // faz essa síntese. Sem `</head>` explícito, Pagefind nunca localiza o <body> e descarta
+  // a página inteira da busca sem aviso. Medido: 713 de ~36.000 tópicos indexados antes
+  // desta correção — exatamente os poucos que já vinham com `</head>` do Help & Manual.
+  const out = transformTopic(ORIG_ANTIGA, OPTS);
+  assert.ok(out.toLowerCase().includes('</head>'), 'precisa fechar </head> mesmo na forma antiga');
+  assert.ok(out.toLowerCase().indexOf('</head>') < out.toLowerCase().indexOf('<body'),
+    '</head> precisa vir antes de <body>');
+  assert.equal((out.match(/<\/head>/gi) || []).length, 1, 'não pode duplicar </head>');
+});
+
 test('lança quando não há <body>', () => {
   assert.throws(() => transformTopic('<html><head></head></html>', OPTS), /sem <body>/);
 });
