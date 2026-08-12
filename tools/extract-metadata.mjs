@@ -1,0 +1,121 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { parseToc } from './lib/toc-parser.mjs';
+import { classify } from './lib/classify.mjs';
+import { extractDefaultTopic, extractTitle } from './lib/frameset.mjs';
+
+const RAIZ = process.argv[2] ?? '.';
+const SAIDA = path.join(RAIZ, 'data');
+
+const nomes = fs.readdirSync(RAIZ, { withFileTypes: true })
+  .filter(d => d.isFile()).map(d => d.name);
+const existentes = new Set(nomes);
+
+// Um projeto existe quando há um `<codigo>_content_dyn.html`.
+const projetos = nomes
+  .filter(n => /_content_dyn\.html$/i.test(n))
+  .map(n => n.replace(/_content_dyn\.html$/i, ''));
+
+/** Acha o frameset de entrada respeitando a caixa real do arquivo. */
+function acharFrameset(codigo) {
+  for (const cand of [`${codigo}.htm`, `${codigo}.html`,
+                      `${codigo.toUpperCase()}.htm`, `${codigo.toUpperCase()}.html`]) {
+    if (existentes.has(cand)) return cand;
+  }
+  return null;
+}
+
+function contarTopicos(nos) {
+  return nos.reduce((n, no) => n + (no.href ? 1 : 0) + contarTopicos(no.filhos), 0);
+}
+
+/** Todos os href do TOC, em ordem de leitura. */
+function topicosDo(nos) {
+  return nos.flatMap(no => (no.href ? [no.href] : []).concat(topicosDo(no.filhos)));
+}
+
+const ESTRUTURAL = /_(content|kwindex|ftsearch|headerframe)(_dyn|_static)?\.html?$/i;
+
+/** Último recurso: qualquer tópico do projeto que exista no disco. */
+function topicoPorPrefixo(codigo) {
+  const alvo = codigo.toLowerCase() + '_';
+  return nomes.find(n =>
+    /\.html?$/i.test(n) && !ESTRUTURAL.test(n) && n.toLowerCase().startsWith(alvo)) ?? null;
+}
+
+fs.mkdirSync(path.join(SAIDA, 'toc'), { recursive: true });
+
+const rotinas = [];
+const avisos = [];
+const prefixosDesconhecidos = new Map();
+
+for (const codigo of projetos) {
+  const toc = parseToc(fs.readFileSync(path.join(RAIZ, `${codigo}_content_dyn.html`), 'utf8'));
+  const frameset = acharFrameset(codigo);
+
+  let topicoDefault = null;
+  if (frameset) {
+    topicoDefault = extractDefaultTopic(fs.readFileSync(path.join(RAIZ, frameset), 'utf8'));
+  }
+  topicoDefault ??= topicosDo(toc)[0] ?? null;
+
+  // Uma rotina só entra no índice se o tópico para onde ela aponta EXISTE no disco.
+  // Medido no acervo: 3 projetos declaram no frameset um defaulttopic cujo arquivo sumiu
+  // (gper009, orgm050, tmsao05) e 3 não têm frameset nem TOC (integracao_sigatms_x_opentech,
+  // mata898, sigacom(c115642)). Sem esta guarda eles entrariam no índice apontando para 404 —
+  // e o check-links da Task 8 não os pegaria, porque ele varre href/src de HTML, não este JSON.
+  if (topicoDefault && !existentes.has(topicoDefault)) {
+    avisos.push(`TÓPICO INEXISTENTE: ${codigo} → ${topicoDefault}`);
+    topicoDefault = topicosDo(toc).find(h => existentes.has(h)) ?? topicoPorPrefixo(codigo);
+    if (topicoDefault) avisos.push(`  fallback aplicado: ${codigo} → ${topicoDefault}`);
+  }
+  topicoDefault ??= topicoPorPrefixo(codigo);
+
+  if (!topicoDefault) { avisos.push(`DESCARTADA (nenhum tópico existe): ${codigo}`); continue; }
+
+  const titulo = extractTitle(fs.readFileSync(path.join(RAIZ, topicoDefault), 'utf8'))
+    ?? toc[0]?.titulo ?? codigo.toUpperCase();
+
+  const { modulo, tipo, prefixo } = classify(codigo);
+  if (modulo === 'Outros') {
+    prefixosDesconhecidos.set(prefixo, (prefixosDesconhecidos.get(prefixo) ?? 0) + 1);
+  }
+
+  rotinas.push({
+    codigo: codigo.toUpperCase(),
+    titulo,
+    modulo,
+    tipo,
+    topicoDefault,
+    qtdTopicos: contarTopicos(toc),
+  });
+
+  fs.writeFileSync(path.join(SAIDA, 'toc', `${codigo}.json`), JSON.stringify(toc), 'utf8');
+}
+
+rotinas.sort((a, b) => a.codigo.localeCompare(b.codigo, 'pt-BR'));
+fs.writeFileSync(path.join(SAIDA, 'routines.json'), JSON.stringify(rotinas), 'utf8');
+
+// Framesets sem `_content_dyn.html` correspondente ficam órfãos e precisam ser vistos.
+const comToc = new Set(projetos.map(p => p.toLowerCase()));
+for (const n of nomes) {
+  const m = n.match(/^([A-Za-z0-9_]+)\.html?$/);
+  if (m && /var\s+defaulttopic/.test(fs.readFileSync(path.join(RAIZ, n), 'utf8').slice(0, 4000))
+        && !comToc.has(m[1].toLowerCase())) {
+    avisos.push(`FRAMESET SEM TOC: ${n}`);
+  }
+}
+
+const relatorio = [
+  `rotinas extraídas: ${rotinas.length}`,
+  `tópicos somados: ${rotinas.reduce((n, r) => n + r.qtdTopicos, 0)}`,
+  `prefixos sem módulo mapeado: ${prefixosDesconhecidos.size}`,
+  ...[...prefixosDesconhecidos].sort((a, b) => b[1] - a[1]).slice(0, 40)
+      .map(([p, n]) => `  ${p}: ${n} rotinas`),
+  ``,
+  `avisos: ${avisos.length}`,
+  ...avisos,
+].join('\n');
+
+fs.writeFileSync(path.join(SAIDA, '_relatorio-extracao.txt'), relatorio, 'utf8');
+console.log(relatorio.split('\n').slice(0, 45).join('\n'));

@@ -1,0 +1,296 @@
+rotinas extraídas: 6351
+tópicos somados: 100184
+prefixos sem módulo mapeado: 131
+  HS_: 11 rotinas
+  AE1: 8 rotinas
+  APC: 7 rotinas
+  AVG: 6 rotinas
+  NOT: 6 rotinas
+  QAX: 6 rotinas
+  U_C: 6 rotinas
+  U_F: 6 rotinas
+  U_I: 6 rotinas
+  EAS: 5 rotinas
+  FRT: 5 rotinas
+  PRR: 5 rotinas
+  U_L: 5 rotinas
+  WFA: 5 rotinas
+  AP1: 4 rotinas
+  ARG: 4 rotinas
+  SPE: 4 rotinas
+  U_M: 4 rotinas
+  U_S: 4 rotinas
+  WFC: 4 rotinas
+  AA1: 3 rotinas
+  AT1: 3 rotinas
+  CAT: 3 rotinas
+  EXT: 3 rotinas
+  FWG: 3 rotinas
+  RC1: 3 rotinas
+  SI1: 3 rotinas
+  TOT: 3 rotinas
+  AS1: 2 rotinas
+  CHQ: 2 rotinas
+  EI2: 2 rotinas
+  FIR: 2 rotinas
+  GES: 2 rotinas
+  GNR: 2 rotinas
+  LJG: 2 rotinas
+  MSS: 2 rotinas
+  NGI: 2 rotinas
+  PAI: 2 rotinas
+  U_A: 2 rotinas
+  : 1 rotinas
+
+avisos: 251
+TÓPICO INEXISTENTE: acar810 → acarr810_presenca.htm
+  fallback aplicado: acar810 → acar810_headframe.html
+TÓPICO INEXISTENTE: agra608 → agra608_tipo_classificacao.htm
+DESCARTADA (nenhum tópico existe): agra608
+TÓPICO INEXISTENTE: agra611 → agra611_conjuntos.htm
+DESCARTADA (nenhum tópico existe): agra611
+TÓPICO INEXISTENTE: agra620 → agra620_encerramento_beneficiamento.htm
+DESCARTADA (nenhum tópico existe): agra620
+TÓPICO INEXISTENTE: agra660 → agra660_unidade_de_beneficiamento.htm
+DESCARTADA (nenhum tópico existe): agra660
+TÓPICO INEXISTENTE: agra690 → agra690_produtores.htm
+DESCARTADA (nenhum tópico existe): agra690
+TÓPICO INEXISTENTE: apda240 → apda240_status_avaliacoes.htm
+DESCARTADA (nenhum tópico existe): apda240
+TÓPICO INEXISTENTE: atfa015 → .htm
+  fallback aplicado: atfa015 → atfa015_tabela_ipc_2.htm
+TÓPICO INEXISTENTE: ctba410 → ctba410_lanc_encerramento.htm
+DESCARTADA (nenhum tópico existe): ctba410
+TÓPICO INEXISTENTE: ctbr402 → ctbr402_raz�o_contabil_per_col.htm
+  fallback aplicado: ctbr402 → ctbr402_headframe.html
+TÓPICO INEXISTENTE: gcpa017 → gcpa017_regra_licita%E7%E3o.htm
+  fallback aplicado: gcpa017 → gcpa017_parametros.htm
+TÓPICO INEXISTENTE: gestao_corporativat → config_emp_configuracao.htm
+  fallback aplicado: gestao_corporativat → gestao_corporativat_headframe.html
+TÓPICO INEXISTENTE: gpea840 → gpea840_manuten%E7%E3o_rra.htm
+  fallback aplicado: gpea840 → gpea840_tabelas.htm
+TÓPICO INEXISTENTE: gpem805 → gpem805_gera%E7%E3o_arq_pdt_per.htm
+  fallback aplicado: gpem805 → gpem805_layouts.htm
+TÓPICO INEXISTENTE: gpem831 → gpem831_gera��o_arquivo_sua_mex.htm
+  fallback aplicado: gpem831 → gpem831_tabelas_utilizadas_mex.htm
+TÓPICO INEXISTENTE: gper009 → gper009_impressao_mapa_beneficios.htm
+DESCARTADA (nenhum tópico existe): gper009
+TÓPICO INEXISTENTE: gper440 → gper440_sal%E1rio_fam%EDlia_bra.htm
+  fallback aplicado: gper440 → gper440_salário_família_bra.htm
+TÓPICO INEXISTENTE: index20 → z20_aa100doc_htm.htm
+DESCARTADA (nenhum tópico existe): index20
+TÓPICO INEXISTENTE: integracao_protheus_com_softsite → integracao_protheus_com_softsite_introducao.htm
+DESCARTADA (nenhum tópico existe): integracao_protheus_com_softsite
+DESCARTADA (nenhum tópico existe): integracao_sigatms_x_opentech
+TÓPICO INEXISTENTE: jura152 → jura152_tipo_doc_juridico.htm
+  fallback aplicado: jura152 → jura152_tabelas.htm
+TÓPICO INEXISTENTE: mata412 → mata412_programacao_de_entrega.htm
+DESCARTADA (nenhum tópico existe): mata412
+TÓPICO INEXISTENTE: matc710 → matc710_necessidades_por_filial.htm
+DESCARTADA (nenhum tópico existe): matc710
+TÓPICO INEXISTENTE: matr103a → matr103a_ley_bancarizaci%F3n_bol.htm
+  fallback aplicado: matr103a → matr103a_tabelas_utilizadas.htm
+TÓPICO INEXISTENTE: matr185 → matr185_relatcartacorre%E7%E3o.htm
+  fallback aplicado: matr185 → matr185_tabelasrelat.htm
+TÓPICO INEXISTENTE: orgm050 → orgm050_gerar_vagas.htm
+DESCARTADA (nenhum tópico existe): orgm050
+TÓPICO INEXISTENTE: pcoa080 → pcoa080_opera��es.htm
+  fallback aplicado: pcoa080 → pcoa080_tabelas.htm
+TÓPICO INEXISTENTE: plsr018o → plsr018o_demonst__pagamento_odonto.htm
+  fallback aplicado: plsr018o → plsr018o_demonst_pagamento_odonto.htm
+TÓPICO INEXISTENTE: prac921 → prac921_historico_de_movimenta%E7%E3o_de_pessoas.htm
+  fallback aplicado: prac921 → prac921_principais_campos_e_controles.htm
+DESCARTADA (nenhum tópico existe): sigacom(c115642)
+TÓPICO INEXISTENTE: tafa001 → tafa001_cadastro_modelos_docs_fiscais.htm
+DESCARTADA (nenhum tópico existe): tafa001
+TÓPICO INEXISTENTE: tafa002 → tafa002_cadastro_situacoes_docs_fiscais.htm
+DESCARTADA (nenhum tópico existe): tafa002
+TÓPICO INEXISTENTE: tafa003 → tafa003_cadastro_origens_mercadorias.htm
+DESCARTADA (nenhum tópico existe): tafa003
+TÓPICO INEXISTENTE: tafa004 → tafa004_cadastro_base_calculo_icms.htm
+DESCARTADA (nenhum tópico existe): tafa004
+TÓPICO INEXISTENTE: tafa005 → tafa005_cadastro_modalidades_base_calculo_icms_st.htm
+DESCARTADA (nenhum tópico existe): tafa005
+TÓPICO INEXISTENTE: tafa006 → tafa006_cadastro_tipos_logradouros.htm
+DESCARTADA (nenhum tópico existe): tafa006
+TÓPICO INEXISTENTE: tafa007 → tafa007_cadastro_municipios_ibge.htm
+DESCARTADA (nenhum tópico existe): tafa007
+TÓPICO INEXISTENTE: tafa008 → tafa008_cadastro_pais_banco_central_siscomex.htm
+DESCARTADA (nenhum tópico existe): tafa008
+TÓPICO INEXISTENTE: tafa009 → tafa009_cadastro_uf.htm
+DESCARTADA (nenhum tópico existe): tafa009
+TÓPICO INEXISTENTE: tafa010 → tafa010_cadastro_ncm.htm
+DESCARTADA (nenhum tópico existe): tafa010
+TÓPICO INEXISTENTE: tafa011 → tafa011_cadastro_codigo_servicos.htm
+DESCARTADA (nenhum tópico existe): tafa011
+TÓPICO INEXISTENTE: tafa012 → tafa012_cadastro_combustiveis_tabela_anp.htm
+DESCARTADA (nenhum tópico existe): tafa012
+TÓPICO INEXISTENTE: tafa013 → tafa013_cadastro_indicador_num_parcelas_depreciacao.htm
+DESCARTADA (nenhum tópico existe): tafa013
+TÓPICO INEXISTENTE: tafa014 → tafa014_cadastro_cst_do_icms.htm
+DESCARTADA (nenhum tópico existe): tafa014
+TÓPICO INEXISTENTE: tafa015 → tafa015_cadastro_cst_do_ipi.htm
+DESCARTADA (nenhum tópico existe): tafa015
+TÓPICO INEXISTENTE: tafa016 → tafa016_cadastro_indicador_tipo_transporte.htm
+DESCARTADA (nenhum tópico existe): tafa016
+TÓPICO INEXISTENTE: tafa017 → tafa017_cadastro_cst_da_pis_cofins.htm
+DESCARTADA (nenhum tópico existe): tafa017
+TÓPICO INEXISTENTE: tafa018 → tafa018_cadastro_cst_do_iss.htm
+DESCARTADA (nenhum tópico existe): tafa018
+TÓPICO INEXISTENTE: tafa019 → tafa019_cadastro_ajustes_provenientes_documento_fiscal.htm
+DESCARTADA (nenhum tópico existe): tafa019
+TÓPICO INEXISTENTE: tafa020 → tafa020_cadastro_ajustes_apuracao_icms.htm
+DESCARTADA (nenhum tópico existe): tafa020
+TÓPICO INEXISTENTE: tafa023 → tafa023_cadastro_grupos_tensao.htm
+DESCARTADA (nenhum tópico existe): tafa023
+TÓPICO INEXISTENTE: tafa026 → tafa026_cadastro_veiculos.htm
+DESCARTADA (nenhum tópico existe): tafa026
+TÓPICO INEXISTENTE: tafa028 → tafa028_cadastro_tipos_conhecimento_embarque_exportacao.htm
+DESCARTADA (nenhum tópico existe): tafa028
+TÓPICO INEXISTENTE: tafa030 → tafa030_cadastro_finalidades_documento_fiscal.htm
+DESCARTADA (nenhum tópico existe): tafa030
+TÓPICO INEXISTENTE: tafa031 → tafa031_cadastro_ecf.htm
+DESCARTADA (nenhum tópico existe): tafa031
+TÓPICO INEXISTENTE: tafa032 → tafa032_cadastro_modalidades_frete.htm
+DESCARTADA (nenhum tópico existe): tafa032
+TÓPICO INEXISTENTE: tafa033 → tafa033_cadastro_posse_mercadoria.htm
+DESCARTADA (nenhum tópico existe): tafa033
+TÓPICO INEXISTENTE: tafa034 → tafa034_cadastro_modalidades__base_calculo_icms.htm
+DESCARTADA (nenhum tópico existe): tafa034
+TÓPICO INEXISTENTE: tafa036 → tafa036_cadastro_tipo_receita.htm
+DESCARTADA (nenhum tópico existe): tafa036
+TÓPICO INEXISTENTE: tafa037 → tafa037_cadastro_indicador_natureza_retencao_fonte.htm
+DESCARTADA (nenhum tópico existe): tafa037
+TÓPICO INEXISTENTE: tafa038 → tafa038_cadastro_indicador_origem_deducoes_diversas.htm
+DESCARTADA (nenhum tópico existe): tafa038
+TÓPICO INEXISTENTE: tafa039 → tafa039_cadastro_indicador_natureza_evento_sucessao.htm
+DESCARTADA (nenhum tópico existe): tafa039
+TÓPICO INEXISTENTE: tafa040 → tafa040_cadastro_de_participantes.htm
+DESCARTADA (nenhum tópico existe): tafa040
+TÓPICO INEXISTENTE: tafa041 → tafa041_cadastro_de_indicador_do_tipo_de_sociedade_cooperativa.htm
+DESCARTADA (nenhum tópico existe): tafa041
+TÓPICO INEXISTENTE: tafa042 → tafa042_cadastro_natureza_cred_diferido.htm
+DESCARTADA (nenhum tópico existe): tafa042
+TÓPICO INEXISTENTE: tafa043 → tafa043_cad_natureza_receita.htm
+DESCARTADA (nenhum tópico existe): tafa043
+TÓPICO INEXISTENTE: tafa045 → tafa045_natureza_acao_federal.htm
+DESCARTADA (nenhum tópico existe): tafa045
+TÓPICO INEXISTENTE: tafa046 → tafa046_antecipacao_tributaria.htm
+DESCARTADA (nenhum tópico existe): tafa046
+TÓPICO INEXISTENTE: tafa047 → tafa047_bancos.htm
+DESCARTADA (nenhum tópico existe): tafa047
+TÓPICO INEXISTENTE: tafa048 → tafa048_natureza_frete_contratado.htm
+DESCARTADA (nenhum tópico existe): tafa048
+TÓPICO INEXISTENTE: tafa049 → tafa049_identificacao_periodos_dispensados_efd_contribuicoes.htm
+DESCARTADA (nenhum tópico existe): tafa049
+TÓPICO INEXISTENTE: tafa050 → tafa050_compl_estabelecimento.htm
+DESCARTADA (nenhum tópico existe): tafa050
+TÓPICO INEXISTENTE: tafa051 → tafa051_cadastro_processos_referenciados.htm
+DESCARTADA (nenhum tópico existe): tafa051
+TÓPICO INEXISTENTE: tafa052 → tafa052_cadastro_contabilista.htm
+DESCARTADA (nenhum tópico existe): tafa052
+TÓPICO INEXISTENTE: tafa054 → tafa054_reg_apur_contrib_prev.htm
+DESCARTADA (nenhum tópico existe): tafa054
+TÓPICO INEXISTENTE: tafa055 → tafa055_unidades_de_medida.htm
+DESCARTADA (nenhum tópico existe): tafa055
+TÓPICO INEXISTENTE: tafa056 → tafa056_fatores_de_conversao_de_um.htm
+DESCARTADA (nenhum tópico existe): tafa056
+TÓPICO INEXISTENTE: tafa057 → tafa057_cadastro_identificacao_item_produtos_servicos.htm
+DESCARTADA (nenhum tópico existe): tafa057
+TÓPICO INEXISTENTE: tafa058 → tafa058_cadastro_bens_componentes_ativo_imobilizado.htm
+DESCARTADA (nenhum tópico existe): tafa058
+TÓPICO INEXISTENTE: tafa059 → tafa059_natureza_de_operacao.htm
+DESCARTADA (nenhum tópico existe): tafa059
+TÓPICO INEXISTENTE: tafa060 → tafa060_cadastro_plano_contas_contabeis.htm
+DESCARTADA (nenhum tópico existe): tafa060
+TÓPICO INEXISTENTE: tafa061 → tafa061_cadastro_centro_custos.htm
+DESCARTADA (nenhum tópico existe): tafa061
+TÓPICO INEXISTENTE: tafa064 → tafa064_cadastro_apuracao_ipi.htm
+  fallback aplicado: tafa064 → tafa064_parametros.htm
+TÓPICO INEXISTENTE: tafa067 → tafa067_cadastro_demais_docs_oper_geradoras_contr_cred_nao_vinculados.htm
+DESCARTADA (nenhum tópico existe): tafa067
+TÓPICO INEXISTENTE: tafa070 → tafa070_cadastro_operacoes_atividade_imobiliaria.htm
+DESCARTADA (nenhum tópico existe): tafa070
+TÓPICO INEXISTENTE: tafa073 → tafa073_cadastro_creditos_decorrentes_eventos_incorporacao_fusao_cisao.htm
+DESCARTADA (nenhum tópico existe): tafa073
+TÓPICO INEXISTENTE: tafa076 → tafa076_cadastro_contribuicao_pispasep_cofins_diferida_periodos_anteriores.htm
+DESCARTADA (nenhum tópico existe): tafa076
+TÓPICO INEXISTENTE: tafa099 → tafa099_importacao_layout_taf.htm
+  fallback aplicado: tafa099 → tafa099_funcionalidade.htm
+TÓPICO INEXISTENTE: tafa160 → tafa160_tabelas_natureza_receita.htm
+DESCARTADA (nenhum tópico existe): tafa160
+TÓPICO INEXISTENTE: tafa161 → tafa161_grupos.htm
+DESCARTADA (nenhum tópico existe): tafa161
+TÓPICO INEXISTENTE: tafr111 → tafr111_registro_apuracao_icms.htm
+DESCARTADA (nenhum tópico existe): tafr111
+TÓPICO INEXISTENTE: tafr112 → tafr112_lista_codigos_eminentes_lce_modp10.htm
+DESCARTADA (nenhum tópico existe): tafr112
+TÓPICO INEXISTENTE: tafr116 → tafr116_dados_recolhimento_gnr_lp1_modp14.htm
+DESCARTADA (nenhum tópico existe): tafr116
+TÓPICO INEXISTENTE: tcfa001 → tcfa004_dados_cadastrais.htm
+  fallback aplicado: tcfa001 → tcfa001_dicionarios.htm
+TÓPICO INEXISTENTE: tcfa004 → tcfa004_dados_cadastrais.htm
+DESCARTADA (nenhum tópico existe): tcfa004
+TÓPICO INEXISTENTE: tcfa005 → tcfa005_informe_rendimentos.htm
+DESCARTADA (nenhum tópico existe): tcfa005
+TÓPICO INEXISTENTE: tcfa130 → tcfa130_manutencao_usuarios.htm
+DESCARTADA (nenhum tópico existe): tcfa130
+TÓPICO INEXISTENTE: tmsao05 → tmsao05_macros_de_viagem.htm
+DESCARTADA (nenhum tópico existe): tmsao05
+TÓPICO INEXISTENTE: tmsr410 → tmsr410_programa%E7%E3o_diaria.htm
+  fallback aplicado: tmsr410 → tmsr410_tabelas.htm
+TÓPICO INEXISTENTE: veivc210 → veivc210_gerenc_ve%EDculos_bra.htm
+  fallback aplicado: veivc210 → veivc210_tabelas_bra.htm
+TÓPICO INEXISTENTE: wmsc921 → wmsc921_historico_de_movimenta%E7%E3o_de_pessoas.htm
+  fallback aplicado: wmsc921 → wmsc921_principais_campos_e_controles.htm
+FRAMESET SEM TOC: GRA620.htm
+FRAMESET SEM TOC: TFR450.htm
+FRAMESET SEM TOC: _content_static.html
+FRAMESET SEM TOC: apcfg020.htm
+FRAMESET SEM TOC: apcfgr040.htm
+FRAMESET SEM TOC: cbmonrf.htm
+FRAMESET SEM TOC: ctba130est.htm
+FRAMESET SEM TOC: eical100_.htm
+FRAMESET SEM TOC: eice100.html
+FRAMESET SEM TOC: finr13a.htm
+FRAMESET SEM TOC: finr13h.htm
+FRAMESET SEM TOC: fisa056htm.html
+FRAMESET SEM TOC: gestao_corporatyiva.htm
+FRAMESET SEM TOC: hspaccci.htm
+FRAMESET SEM TOC: icpadfi1.htm
+FRAMESET SEM TOC: index.html
+FRAMESET SEM TOC: integracao_gct_pco.htm
+FRAMESET SEM TOC: integracao_mp_com_pbm_vldalink.htm
+FRAMESET SEM TOC: integracao_protheus_x_wms_logix_introducao.htm
+FRAMESET SEM TOC: integracao_sigatms_opentech.htm
+FRAMESET SEM TOC: integracaoplsgrc.htm
+FRAMESET SEM TOC: librgua.htm
+FRAMESET SEM TOC: ljwvalcon.htm
+FRAMESET SEM TOC: matrar.htm
+FRAMESET SEM TOC: matrar3.htm
+FRAMESET SEM TOC: matrbol1.html
+FRAMESET SEM TOC: mnta700.htm
+FRAMESET SEM TOC: mnta710.htm
+FRAMESET SEM TOC: mnta765.htm
+FRAMESET SEM TOC: mnta855.htm
+FRAMESET SEM TOC: mnta885.htm
+FRAMESET SEM TOC: mnta995.htm
+FRAMESET SEM TOC: notas_de_release_v115_por.htm
+FRAMESET SEM TOC: notas_de_release_v11_por.htm
+FRAMESET SEM TOC: ofiom450.htm
+FRAMESET SEM TOC: pea720.htm
+FRAMESET SEM TOC: plscargrc.htm
+FRAMESET SEM TOC: plsua920.htm
+FRAMESET SEM TOC: repositorio.htm
+FRAMESET SEM TOC: sigaeic.htm
+FRAMESET SEM TOC: sigamnt.htm
+FRAMESET SEM TOC: sigapec.htm
+FRAMESET SEM TOC: template.htm
+FRAMESET SEM TOC: template_spa_paises_v11_5.html
+FRAMESET SEM TOC: tmsa015htm.html
+FRAMESET SEM TOC: tmsae070.htm
+FRAMESET SEM TOC: tmso05.htm
+FRAMESET SEM TOC: tss.htm
+FRAMESET SEM TOC: u_gper905.htm
+FRAMESET SEM TOC: u_nfloc.htm
+FRAMESET SEM TOC: wmsr401.htm
