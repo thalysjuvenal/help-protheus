@@ -1,5 +1,6 @@
 referências checadas: 502530
 caixa errada (quebra no Linux): 0
+forma Unicode errada (quebra no Pages): 0
 inexistentes: 36358 únicos (36519 ocorrências)
   destes, já no baseline: 36358
   NOVOS (barram publicação): 0

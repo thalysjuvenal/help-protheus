@@ -22,6 +22,7 @@ for (const n of reais) porCaixaBaixa.set(n.toLowerCase(), n);
 
 const quebrados = [];      // arquivo inexistente
 const caixaErrada = [];    // existe, mas com outra caixa → 404 no Linux
+const unicodeErrado = [];  // existe, mas em outra forma Unicode → 404 no Pages
 let refsChecadas = 0;
 
 for (const nome of fs.readdirSync(ACERVO)) {
@@ -29,7 +30,14 @@ for (const nome of fs.readdirSync(ACERVO)) {
   const html = fs.readFileSync(path.join(ACERVO, nome), 'utf8');
 
   for (const bruta of extrairRefs(html)) {
-    const ref = normalizarRef(bruta)?.normalize('NFC') ?? null;
+    // NÃO normalizar aqui. Normalizar os dois lados antes de comparar apagaria justamente a
+    // distinção que este gate existe para detectar: uma href em NFD "casaria" com o arquivo
+    // real em NFC, o gate diria "existe", e o Pages — que serve a sequência de bytes exata,
+    // sem normalizar nada — devolveria 404 mesmo assim. Mesmo erro do bloco de imagens que
+    // aceitava `Images/` e `images/` como equivalentes: a tolerância apaga a distinção que
+    // importa. `reais` continua em NFC porque essa É a forma que o Pages serve; é só a
+    // referência que precisa ficar crua até a checagem específica abaixo.
+    const ref = normalizarRef(bruta);
     if (ref === null) continue;
     if (ref.startsWith('/')) { quebrados.push(`${nome} → ${ref} (caminho absoluto proibido)`); continue; }
 
@@ -49,7 +57,15 @@ for (const nome of fs.readdirSync(ACERVO)) {
     if (ref.startsWith('../')) continue;   // portal.css / portal.js, validados na Task 11
 
     if (reais.has(ref)) continue;
-    const alt = porCaixaBaixa.get(ref.toLowerCase());
+
+    // Mesma sequência de caracteres, forma Unicode diferente: erro corrigível, nunca herança.
+    const nfc = ref.normalize('NFC');
+    if (nfc !== ref && reais.has(nfc)) {
+      unicodeErrado.push(`${nome} → ${ref} (real: ${nfc})`);
+      continue;
+    }
+
+    const alt = porCaixaBaixa.get(nfc.toLowerCase());
     if (alt) caixaErrada.push(`${nome} → ${ref} (real: ${alt})`);
     else quebrados.push(`${nome} → ${ref}`);
   }
@@ -90,6 +106,8 @@ const relatorio = [
   `referências checadas: ${refsChecadas}`,
   `caixa errada (quebra no Linux): ${caixaErrada.length}`,
   ...caixaErrada.slice(0, 200),
+  `forma Unicode errada (quebra no Pages): ${unicodeErrado.length}`,
+  ...unicodeErrado.slice(0, 200),
   `inexistentes: ${atual.size} únicos (${quebrados.length} ocorrências)`,
   `  destes, já no baseline: ${jaNoBaseline}`,
   `  NOVOS (barram publicação): ${novos.length}`,
@@ -100,5 +118,7 @@ const relatorio = [
 fs.writeFileSync(path.join(RAIZ_, 'data', '_relatorio-links.txt'), relatorio, 'utf8');
 console.log(relatorio.split('\n').slice(0, 60).join('\n'));
 
-// Caixa errada e quebra nova barram; quebra pré-existente registrada, não.
-process.exit(caixaErrada.length + novos.length > 0 ? 1 : 0);
+// Caixa errada, forma Unicode errada e quebra nova barram; quebra pré-existente registrada, não.
+// Unicode errado nunca entra em baseline — pelo mesmo motivo da caixa: é sempre nossa e
+// sempre corrigível, nunca herança do acervo original.
+process.exit(caixaErrada.length + unicodeErrado.length + novos.length > 0 ? 1 : 0);
