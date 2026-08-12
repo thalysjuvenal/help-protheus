@@ -29,6 +29,27 @@ export function donoDoArquivo(nomeArquivo, codigosRegistrados) {
   return dono;
 }
 
+/**
+ * Identidade neutra para conteúdo órfão — arquivo que não pertence a projeto registrado.
+ *
+ * O código sai do prefixo até o primeiro `_`, e isso é seguro AQUI por um motivo que não é
+ * óbvio e precisa estar escrito: `donoDoArquivo` já testou esse exato candidato — o laço
+ * percorre todo prefixo delimitado por `_`, inclusive o mais curto — e o rejeitou. Se ele
+ * tivesse casado, a função teria devolvido dono e este caminho nem seria alcançado. Logo o
+ * código produzido aqui **não pode** colidir com uma rotina registrada.
+ *
+ * Este comentário existe porque o projeto já teve três defeitos da família "identidade
+ * resolvida por prefixo ingênuo", e um leitor futuro veria aqui exatamente o corte que o
+ * docblock de `donaDe` chama de errado. A diferença é a pré-condição, não o corte.
+ */
+export function identidadeNeutra(nomeArquivo) {
+  return {
+    codigo: nomeArquivo.replace(/\.html?$/i, '').split('_')[0].toUpperCase(),
+    modulo: 'Outros',
+    tipo: 'Outros',
+  };
+}
+
 /** Último recurso: um tópico que comprovadamente pertença a ESTE projeto. */
 export function acharTopicoDoProjeto(codigo, nomes, codigosRegistrados) {
   const alvo = codigo.toLowerCase();

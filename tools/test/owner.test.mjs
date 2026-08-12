@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { donoDoArquivo, acharTopicoDoProjeto, ESTRUTURAL } from '../lib/owner.mjs';
+import { donoDoArquivo, acharTopicoDoProjeto, identidadeNeutra, ESTRUTURAL } from '../lib/owner.mjs';
 
 const REG = new Set(['frta271', 'frta271_apo', 'mata950', 'mata950_estaduais', 'agra630']);
 
@@ -48,6 +48,24 @@ test('acharTopicoDoProjeto nunca devolve o próprio frameset do projeto como "t�
   assert.equal(acharTopicoDoProjeto('agra630', ['agra630.htm', 'agra630_tabelas.htm'], REG),
     'agra630_tabelas.htm');
   assert.equal(acharTopicoDoProjeto('agra630', ['agra630.htm'], REG), null);
+});
+
+test('identidadeNeutra devolve código do prefixo e categoria Outros', () => {
+  assert.deepEqual(identidadeNeutra('gfea019_tabelas.htm'),
+    { codigo: 'GFEA019', modulo: 'Outros', tipo: 'Outros' });
+});
+
+test('identidadeNeutra NUNCA colide com projeto registrado (propriedade de segurança)', () => {
+  // A propriedade: para todo nome cujo dono é null, o código neutro não está registrado.
+  // Ela vale porque `donoDoArquivo` já testou e rejeitou esse mesmo prefixo. Este teste
+  // é o que impede alguém de "otimizar" o fallback e reintroduzir colisão silenciosa.
+  const orfaos = ['gfea019_tabelas.htm', 'xyz_x.htm', 'frta271x_y.htm',
+                  'mata950x_a.htm', 'desconhecido.htm', 'agra630x_b.htm'];
+  for (const n of orfaos) {
+    assert.equal(donoDoArquivo(n, REG), null, `${n} deveria ser órfão neste fixture`);
+    assert.ok(!REG.has(identidadeNeutra(n).codigo.toLowerCase()),
+      `${n} produziu código registrado: ${identidadeNeutra(n).codigo}`);
+  }
 });
 
 test('ESTRUTURAL casa as duas grafias de headframe', () => {

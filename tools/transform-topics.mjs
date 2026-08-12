@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { transformTopic } from './lib/transform.mjs';
-import { ESTRUTURAL, donoDoArquivo } from './lib/owner.mjs';   // fonte única de estrutural e propriedade
+import { ESTRUTURAL, donoDoArquivo, identidadeNeutra } from './lib/owner.mjs';   // fonte única de estrutural e propriedade
 
 const RAIZ = process.argv[2] ?? '.';
 const ACERVO = path.join(RAIZ, 'help');
@@ -57,14 +57,11 @@ for (const nome of fs.readdirSync(ACERVO)) {
     // projeto algum) ainda recebe shell, com identidade neutra: Pagefind indexa esses
     // tópicos de qualquer forma, e sem cabeçalho/busca eles ficam sem caminho de volta ao
     // portal para quem chega por busca. `semDona` continua contando, agora como
-    // informação — não mais como descarte.
-    const própria = donaDe(nome);
-    if (!própria) semDona++;
-    const dona = própria ?? {
-      codigo: nome.replace(/\.html?$/i, '').split('_')[0].toUpperCase(),
-      modulo: 'Outros',
-      tipo: 'Outros',
-    };
+    // informação — não mais como descarte. `identidadeNeutra` mora em owner.mjs junto da
+    // pré-condição de donoDoArquivo que a torna segura — ver o docblock lá.
+    const propria = donaDe(nome);
+    if (!propria) semDona++;
+    const dona = propria ?? identidadeNeutra(nome);
 
     const depois = transformTopic(antes, { rotina: dona.codigo.toLowerCase(), modulo: dona.modulo, tipo: dona.tipo });
     if (depois === antes) { pulados++; continue; }
