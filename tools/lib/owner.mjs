@@ -13,6 +13,15 @@ export const ESTRUTURAL = /_(content|kwindex|ftsearch|head(er)?frame)(_dyn|_stat
  */
 export function donoDoArquivo(nomeArquivo, codigosRegistrados) {
   const base = nomeArquivo.toLowerCase().replace(/\.html?$/, '');
+
+  // O nome inteiro sendo um código registrado é o match mais longo possível, e precisa
+  // ser testado ANTES do laço: o laço só enxerga prefixos seguidos de `_`, então um
+  // arquivo como `frta271_apo.htm` (o frameset do projeto `frta271_apo`) seria atribuído
+  // a `frta271` — devolvendo ao vizinho o conteúdo de outro projeto, que é justamente o
+  // vazamento silencioso que esta função existe para impedir. Medido: 29 arquivos do
+  // acervo caem neste caso (`mata950_estaduais.htm`, `pcoa210_1.htm`, …).
+  if (codigosRegistrados.has(base)) return base;
+
   let dono = null;
   for (let i = 0; i < base.length; i++) {
     if (base[i] === '_' && codigosRegistrados.has(base.slice(0, i))) dono = base.slice(0, i);
@@ -23,7 +32,16 @@ export function donoDoArquivo(nomeArquivo, codigosRegistrados) {
 /** Último recurso: um tópico que comprovadamente pertença a ESTE projeto. */
 export function acharTopicoDoProjeto(codigo, nomes, codigosRegistrados) {
   const alvo = codigo.toLowerCase();
-  return nomes.find(n =>
-    /\.html?$/i.test(n) && !ESTRUTURAL.test(n)
-    && donoDoArquivo(n, codigosRegistrados) === alvo) ?? null;
+  return nomes.find(n => {
+    const base = n.toLowerCase().replace(/\.html?$/, '');
+    // `<codigo>.htm`/`.html` é sempre o frameset de entrada do projeto — o mesmo
+    // arquivo que acharFrameset() já usa para extrair defaulttopic — nunca um tópico
+    // de conteúdo real. Desde que donoDoArquivo resolve o nome inteiro para si mesmo
+    // (necessário para não atribuir `frta271_apo.htm` ao vizinho `frta271`), esse
+    // mesmo arquivo bateria como "dono = codigo" para o PRÓPRIO projeto também — e
+    // sem esta exclusão o fallback devolveria o esqueleto <frameset> como se fosse
+    // conteúdo. Medido: 75 rotinas do acervo caíam nisso (tafa001, agra608, ...).
+    return /\.html?$/i.test(n) && !ESTRUTURAL.test(n) && base !== alvo
+      && donoDoArquivo(n, codigosRegistrados) === alvo;
+  }) ?? null;
 }
