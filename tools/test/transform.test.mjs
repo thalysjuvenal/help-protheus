@@ -50,6 +50,16 @@ test('preserva o BOM', () => {
   assert.ok(transformTopic(ORIG, OPTS).startsWith('﻿'));
 });
 
+test('PRESERVA byte inválido em UTF-8 — o acervo tem lixo Windows-1252', () => {
+  const lixo = String.fromCharCode(0x93);   // aspa curva do Windows-1252, inválida em UTF-8
+  const entrada = `<html><head><title>x</title></head><body><p>ac${lixo}rdo</p></body></html>`;
+
+  const saida = transformTopic(entrada, OPTS);
+
+  assert.ok(saida.includes(`ac${lixo}rdo`), 'o byte 0x93 tem de sobreviver intacto');
+  assert.ok(!saida.includes('�'), 'nenhum caractere de substituição pode aparecer');
+});
+
 test('é idempotente', () => {
   const uma = transformTopic(ORIG, OPTS);
   const duas = transformTopic(uma, OPTS);

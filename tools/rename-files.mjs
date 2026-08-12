@@ -28,17 +28,23 @@ for (const [de, para] of renomeados) {
 }
 
 // 2) Reescreve referências em todos os HTML/JS.
+//
+// `latin1`, não `utf8`, nas duas pontas — o mesmo vetor que corrompeu 614 arquivos em
+// transform-topics.mjs. `latin1` mapeia byte↔caractere um-para-um e é lossless para
+// qualquer byte; os nomes buscados (`de`/`para`) são sempre ASCII, então a busca e a
+// substituição funcionam igual sobre a string latin1 e o resto do arquivo é preservado
+// byte a byte.
 const alvos = fs.readdirSync(raiz).filter(f => /\.(html?|js|css)$/i.test(f));
 let tocados = 0;
 for (const alvo of alvos) {
   const p = path.join(raiz, alvo);
-  let txt = fs.readFileSync(p, 'utf8');
+  let txt = fs.readFileSync(p, 'latin1');
   const original = txt;
   for (const [de, para] of renomeados) {
     if (!txt.includes(de) && !txt.includes(encodeURI(de))) continue;
     txt = txt.split(de).join(para).split(encodeURI(de)).join(para);
   }
-  if (txt !== original) { fs.writeFileSync(p, txt, 'utf8'); tocados++; }
+  if (txt !== original) { fs.writeFileSync(p, txt, 'latin1'); tocados++; }
 }
 
 console.log(`renomeados: ${renomeados.size} | arquivos com referência atualizada: ${tocados}`);
