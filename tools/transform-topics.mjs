@@ -33,7 +33,7 @@ function ehEntrada(arquivo) {
   return codigosRegistrados.has(arquivo.replace(/\.html?$/i, '').toLowerCase());
 }
 
-let feitos = 0, pulados = 0, semDona = 0, erros = [];
+let feitos = 0, pulados = 0, semDona = 0, framesets = 0, erros = [];
 
 for (const nome of fs.readdirSync(ACERVO)) {
   if (!/\.html?$/i.test(nome) || ESTRUTURAL.test(nome) || ehEntrada(nome)) continue;
@@ -42,8 +42,15 @@ for (const nome of fs.readdirSync(ACERVO)) {
   if (!dona) { semDona++; continue; }
 
   const p = path.join(ACERVO, nome);
-  const antes = fs.readFileSync(p, 'utf8');
   try {
+    const antes = fs.readFileSync(p, 'utf8');
+
+    // 137 arquivos de frameset têm nome que não bate com nenhum código registrado, então
+    // ehEntrada não os pega. Frameset nunca tem <body> — transformTopic lançaria — mas
+    // deixar isso virar 137 linhas em `erros` esconderia falhas reais no meio do ruído.
+    // Detecção por conteúdo, com contador próprio.
+    if (/<frameset/i.test(antes)) { framesets++; continue; }
+
     const depois = transformTopic(antes, { rotina: dona.codigo.toLowerCase(), modulo: dona.modulo, tipo: dona.tipo });
     if (depois === antes) { pulados++; continue; }
     fs.writeFileSync(p, depois, 'utf8');
@@ -53,5 +60,5 @@ for (const nome of fs.readdirSync(ACERVO)) {
   }
 }
 
-console.log(`transformados: ${feitos} | já marcados: ${pulados} | sem rotina dona: ${semDona} | erros: ${erros.length}`);
+console.log(`transformados: ${feitos} | já marcados: ${pulados} | sem rotina dona: ${semDona} | framesets: ${framesets} | erros: ${erros.length}`);
 for (const e of erros.slice(0, 30)) console.log('  ' + e);

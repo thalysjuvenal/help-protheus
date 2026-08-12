@@ -6,6 +6,11 @@ import { transformTopic, MARCADOR } from '../lib/transform.mjs';
 const ORIG = fs.readFileSync(new URL('./fixtures/agra630_tabelas.htm', import.meta.url), 'utf8');
 const OPTS = { rotina: 'agra630', modulo: 'Agroindústria', tipo: 'Atualizações' };
 
+// Forma antiga do export do Help & Manual: vai de <link> direto para <body>, sem fechar
+// <head>. Mede-se no acervo real que essa forma é 97% dos alvos da Task 7 — a fixture
+// agra630 (com </head>) é a exceção, não a regra.
+const ORIG_ANTIGA = fs.readFileSync(new URL('./fixtures/aa100doc_documentos.htm', import.meta.url), 'utf8');
+
 test('remove o bloco de auto-redirect', () => {
   assert.ok(ORIG.includes('Redirect browser to frame page'), 'fixture precisa ter o bloco');
   const out = transformTopic(ORIG, OPTS);
@@ -58,8 +63,30 @@ test('funciona em tópico sem bloco de redirect (92,6% do acervo)', () => {
   assert.ok(out.includes('data-pagefind-meta="rotina:AGRA630"'));
 });
 
-test('lança quando não há </head>', () => {
-  assert.throws(() => transformTopic('<html><body>x</body></html>', OPTS), /sem <\/head>/);
+test('funciona na forma antiga do export, sem </head> (97% dos alvos da Task 7)', () => {
+  assert.ok(!ORIG_ANTIGA.toLowerCase().includes('</head>'), 'fixture precisa não ter </head>');
+  assert.ok(ORIG_ANTIGA.toLowerCase().includes('<body'), 'fixture precisa ter <body>');
+
+  const out = transformTopic(ORIG_ANTIGA, OPTS);
+  const semDup = out.toLowerCase();
+  assert.ok(semDup.indexOf(MARCADOR.toLowerCase()) < semDup.indexOf('<body'), 'injeção precisa vir antes do <body>');
+  assert.ok(out.includes('data-pagefind-filter="modulo:Agroindústria,tipo:Atualizações"'));
+  assert.ok(out.includes('data-pagefind-meta="rotina:AGRA630"'));
+
+  const duas = transformTopic(out, OPTS);
+  assert.equal(duas, out, 'precisa ser idempotente também na forma antiga');
+});
+
+test('lança quando não há <body>', () => {
+  assert.throws(() => transformTopic('<html><head></head></html>', OPTS), /sem <body>/);
+});
+
+test('lança para frameset (nunca tem <body>, usa <frameset>)', () => {
+  // Forma real de frameset do acervo: tem </head>, mas nunca <body> — usa <frameset> no
+  // lugar. 137 arquivos de frameset no acervo caem aqui; transform-topics.mjs precisa
+  // pulá-los ANTES de chamar transformTopic, e esta é a rede de segurança caso não pule.
+  const frameset = '<html><head></head><frameset rows="80,*"><frame src="a.html" /></frameset></html>';
+  assert.throws(() => transformTopic(frameset, OPTS), /sem <body>/);
 });
 
 test('escapa aspas em valores de módulo', () => {
