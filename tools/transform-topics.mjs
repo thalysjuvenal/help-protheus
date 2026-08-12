@@ -17,11 +17,8 @@ const codigosRegistrados = new Set(porCodigo.keys());
  * Cortar no primeiro `_` não serve: atribuiria `mata950_estaduais_parametros_go.htm` a
  * `mata950` em vez de `mata950_estaduais`, e `pcoa210_1_tabelas.htm` a `pcoa210`. Medido
  * no acervo: 313 arquivos iriam para a rotina errada — recebendo `data-rotina`, módulo e
- * tipo de outro projeto, e sendo indexados assim na busca. `donoDoArquivo` resolve pelo
- * prefixo registrado mais longo. Quando não encontra nenhum (arquivo órfão, sem projeto
- * `_content_dyn.html` no acervo), o chamador aplica uma identidade neutra em vez de pular
- * o arquivo — Pagefind indexa esses tópicos de qualquer forma, e sem shell eles ficam sem
- * caminho de volta ao portal para quem chega por busca.
+ * tipo de outro projeto, e sendo indexados assim na busca — e outros 741 ficariam sem dona,
+ * portanto sem shell do portal. `donoDoArquivo` resolve pelo prefixo registrado mais longo.
  */
 function donaDe(arquivo) {
   const dono = donoDoArquivo(arquivo, codigosRegistrados);
@@ -36,6 +33,9 @@ function ehEntrada(arquivo) {
   return codigosRegistrados.has(arquivo.replace(/\.html?$/i, '').toLowerCase());
 }
 
+/** Converte texto em sua representação de bytes UTF-8 dentro de uma string latin1. */
+const paraBytesUtf8 = s => Buffer.from(s, 'utf8').toString('latin1');
+
 let feitos = 0, pulados = 0, semDona = 0, framesets = 0, erros = [];
 
 for (const nome of fs.readdirSync(ACERVO)) {
@@ -43,34 +43,50 @@ for (const nome of fs.readdirSync(ACERVO)) {
 
   const p = path.join(ACERVO, nome);
   try {
-    const antes = fs.readFileSync(p, 'utf8');
+    // `latin1` e não `utf8`: byte↔caractere um-para-um, lossless. Ver Global Constraints —
+    // ler como `utf8` destrói silenciosamente bytes Windows-1252 soltos que o acervo carrega.
+    const antes = fs.readFileSync(p, 'latin1');
 
-    // guarda de frameset PRIMEIRO, para o contador não mentir. 80 arquivos de frameset
-    // morto têm nome que não bate com nenhum código registrado — se a dona fosse resolvida
-    // antes, esses arquivos cairiam em `semDona` e o contador de framesets ficaria zerado,
-    // escondendo a categoria real atrás de outra. Frameset nunca tem <body> — transformTopic
-    // lançaria — mas deixar isso virar dezenas de linhas em `erros` esconderia falhas reais
-    // no meio do ruído. Detecção por conteúdo, com contador próprio.
+    // Frameset órfão: ponto de entrada cujo nome não é um código registrado, então o
+    // `ehEntrada` não o pegou. Medido: 80 arquivos (`GRA620.htm`, `agra608.htm`, …), todos
+    // com destino ausente do acervo. Não é conteúdo — usa <frameset> no lugar de <body>.
+    //
+    // Esta guarda vem ANTES da contabilidade de dona de propósito: se vier depois, os 80
+    // caem no balde de `semDona` e o contador de framesets fica em zero. O resultado
+    // prático é o mesmo (nada é escrito), mas o relatório passa a mentir sobre o motivo,
+    // e é pelo relatório que se decide se a execução foi sã.
     if (/<frameset/i.test(antes)) { framesets++; continue; }
 
-    // Arquivo de conteúdo sem rotina dona registrada (órfão, sem `_content_dyn.html` de
-    // projeto algum) ainda recebe shell, com identidade neutra: Pagefind indexa esses
-    // tópicos de qualquer forma, e sem cabeçalho/busca eles ficam sem caminho de volta ao
-    // portal para quem chega por busca. `semDona` continua contando, agora como
-    // informação — não mais como descarte. `identidadeNeutra` mora em owner.mjs junto da
-    // pré-condição de donoDoArquivo que a torna segura — ver o docblock lá.
+    // Conteúdo sem rotina dona ainda recebe shell, com identidade neutra.
+    //
+    // Medido: 1.442 arquivos de conteúdo pertencem a "projetos" que nunca tiveram
+    // `_content_dyn.html` no acervo — são tópicos órfãos, sem TOC de projeto algum. Só 65
+    // deles são alcançáveis por link, MAS o Pagefind indexa todos, então o usuário chega
+    // neles pela busca. Sem shell, ele cai numa página sem cabeçalho, sem busca e sem
+    // nenhum caminho de volta ao portal. Pulá-los era tirar 4,8% do conteúdo da navegação
+    // em silêncio.
+    //
+    // O `portal.js` degrada sozinho: não achando a rotina em `routines.json`, deixa o
+    // breadcrumb vazio, e o `fetch` do sumário cai no catch e mostra "Sumário indisponível".
+    // Cabeçalho e busca continuam funcionando, que é o que importa aqui.
     const propria = donaDe(nome);
     if (!propria) semDona++;
     const dona = propria ?? identidadeNeutra(nome);
 
-    const depois = transformTopic(antes, { rotina: dona.codigo.toLowerCase(), modulo: dona.modulo, tipo: dona.tipo });
+    // Valores acentuados viram bytes UTF-8 ANTES de entrar na string latin1, senão
+    // `Agroindústria` gravaria `ú` como 0xFA em vez da sequência correta C3 BA.
+    const depois = transformTopic(antes, {
+      rotina: dona.codigo.toLowerCase(),
+      modulo: paraBytesUtf8(dona.modulo),
+      tipo: paraBytesUtf8(dona.tipo),
+    });
     if (depois === antes) { pulados++; continue; }
-    fs.writeFileSync(p, depois, 'utf8');
+    fs.writeFileSync(p, depois, 'latin1');
     feitos++;
   } catch (e) {
     erros.push(`${nome}: ${e.message}`);
   }
 }
 
-console.log(`transformados: ${feitos} | já marcados: ${pulados} | sem rotina dona: ${semDona} | framesets: ${framesets} | erros: ${erros.length}`);
+console.log(`transformados: ${feitos} | já marcados: ${pulados} | framesets pulados: ${framesets} | sem rotina dona: ${semDona} | erros: ${erros.length}`);
 for (const e of erros.slice(0, 30)) console.log('  ' + e);
