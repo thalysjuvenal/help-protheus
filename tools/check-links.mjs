@@ -7,8 +7,11 @@ const ACERVO = path.join(process.argv[2] ?? '.', 'help');
 // Conjunto com a caixa EXATA dos nomes reais. É isto que torna a checagem
 // case-sensitive mesmo rodando num filesystem case-insensitive.
 const reais = new Set(fs.readdirSync(ACERVO));
-const imagens = fs.existsSync(path.join(ACERVO, 'Images'))
-  ? new Set(fs.readdirSync(path.join(ACERVO, 'Images'))) : new Set();
+const DIR_IMAGENS = fs.readdirSync(ACERVO, { withFileTypes: true })
+  .find(d => d.isDirectory() && d.name.toLowerCase() === 'images')?.name ?? null;
+
+const imagens = DIR_IMAGENS
+  ? new Set(fs.readdirSync(path.join(ACERVO, DIR_IMAGENS))) : new Set();
 
 const porCaixaBaixa = new Map();
 for (const n of reais) porCaixaBaixa.set(n.toLowerCase(), n);
@@ -28,9 +31,15 @@ for (const nome of fs.readdirSync(ACERVO)) {
 
     refsChecadas++;
 
-    if (ref.startsWith('Images/') || ref.startsWith('images/')) {
-      const base = ref.slice(ref.indexOf('/') + 1);
-      if (!imagens.has(base)) quebrados.push(`${nome} → ${ref}`);
+    const barra = ref.indexOf('/');
+    if (barra > 0 && ref.slice(0, barra).toLowerCase() === 'images') {
+      const prefixo = ref.slice(0, barra);
+      const base = ref.slice(barra + 1);
+      if (DIR_IMAGENS && prefixo !== DIR_IMAGENS) {
+        caixaErrada.push(`${nome} → ${ref} (real: ${DIR_IMAGENS}/${base})`);
+      } else if (!imagens.has(base)) {
+        quebrados.push(`${nome} → ${ref}`);
+      }
       continue;
     }
     if (ref.startsWith('../')) continue;   // portal.css / portal.js, validados na Task 11
