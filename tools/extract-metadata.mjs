@@ -3,6 +3,7 @@ import path from 'node:path';
 import { parseToc } from './lib/toc-parser.mjs';
 import { classify } from './lib/classify.mjs';
 import { extractDefaultTopic, extractTitle } from './lib/frameset.mjs';
+import { acharTopicoDoProjeto } from './lib/owner.mjs';
 
 const RAIZ = process.argv[2] ?? '.';
 const SAIDA = path.join(RAIZ, 'data');
@@ -37,19 +38,15 @@ function topicosDo(nos) {
   return nos.flatMap(no => (no.href ? [no.href] : []).concat(topicosDo(no.filhos)));
 }
 
-// O acervo usa DUAS grafias para o frame de cabeçalho: `_headframe.html` (4.867 arquivos)
-// e `_headerframe.html` (3.261). O `(er)?` cobre as duas — sem ele, tópicos de cabeçalho
-// (sem conteúdo real) escapavam do filtro estrutural e entravam no índice como se fossem
-// conteúdo (medido: ACAR810, CTBR402, GESTAO_CORPORATIVAT, MATA898).
-const ESTRUTURAL = /_(content|kwindex|ftsearch|head(er)?frame)(_dyn|_static)?\.html?$/i;
+const codigosRegistrados = new Set(projetos.map(p => p.toLowerCase()));
+const topicoPorPrefixo = codigo => acharTopicoDoProjeto(codigo, nomes, codigosRegistrados);
 
-/** Último recurso: qualquer tópico do projeto que exista no disco. */
-function topicoPorPrefixo(codigo) {
-  const alvo = codigo.toLowerCase() + '_';
-  return nomes.find(n =>
-    /\.html?$/i.test(n) && !ESTRUTURAL.test(n) && n.toLowerCase().startsWith(alvo)) ?? null;
-}
-
+// Apaga a saída anterior ANTES de regerar. Sem isto, um projeto que deixe de existir
+// (ou que passe a ser descartado) mantém seu `toc/<rotina>.json` órfão de execuções
+// passadas, e `data/toc/` deixa de ser 1:1 com `routines.json`. O Step 4 desta task manda
+// reexecutar o script como parte normal da curadoria, então isso reincidiria sempre.
+// A idempotência precisa estar no código, não numa limpeza manual antes de rodar.
+fs.rmSync(path.join(SAIDA, 'toc'), { recursive: true, force: true });
 fs.mkdirSync(path.join(SAIDA, 'toc'), { recursive: true });
 
 const rotinas = [];
