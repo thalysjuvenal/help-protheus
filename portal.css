@@ -37,6 +37,9 @@ body.portal { margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Robo
 .cartao:hover { border-color: var(--acento); }
 .cartao b { display: block; }
 .cartao span { color: var(--fg-fraco); font-size: .9rem; }
+/* Rola só a tabela, não a página inteira — a listagem de 6.347 rotinas tem 4
+   colunas que não cabem em viewport de celular sem esse contêiner. */
+.tabela-scroll { overflow-x: auto; }
 table.rotinas { width: 100%; border-collapse: collapse; }
 table.rotinas th { text-align: left; padding: .45rem .5rem; border-bottom: 2px solid var(--borda);
   font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; color: var(--fg-fraco); }
@@ -48,3 +51,12 @@ table.rotinas td:first-child { white-space: nowrap; font-family: ui-monospace, m
   .portal-wrap { padding: 1rem .75rem 3rem; }
   #portal-header { font-size: 13px; }
 }
+
+/* Os tópicos do acervo (help/*.htm) preservam o HTML original do Help & Manual,
+   que usa <table width="Npx"> tanto para dados quanto para o layout da própria
+   página. Sem isto, uma tabela de 438px força o body inteiro a rolar na horizontal
+   num viewport de celular (390px) — mesmo a tabela de exemplo mais simples de um
+   tópico já reproduz o problema. max-width nunca alarga, só limita quando excede;
+   não altera as tabelas que já cabem no desktop. Idem para <img> com width fixo. */
+table { max-width: 100%; }
+img { max-width: 100%; height: auto; }
