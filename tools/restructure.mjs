@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { redirectHtml } from './lib/redirect.mjs';
 
 const RAIZ = process.argv[2] ?? '.';
 const ACERVO = path.join(RAIZ, 'help');
@@ -65,22 +66,10 @@ function caminhoAtual(nome) {
 // "ainda referenciados" e escapam da poda. Medido no acervo: 18.703 arquivos, **125 MB**
 // dos 148 MB alvo, são citados APENAS pelo frameset de entrada. Convertendo primeiro, o
 // redirect passa a citar só o tópico de destino e a poda enxerga o que de fato ficou órfão.
-const escaparHtml = s => String(s)
-  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-/** Página de redirecionamento que substitui um frameset. Fora da busca, por `data-pagefind-ignore`. */
-function redirectHtml(titulo, destino) {
-  const t = escaparHtml(titulo), d = escaparHtml(destino);
-  return `﻿<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>${t}</title>
-<link rel="canonical" href="${d}" />
-<meta http-equiv="refresh" content="0; url=${d}" />
-<script>location.replace(new URL(${JSON.stringify(destino)}, location.href).href);</script>
-</head><body data-pagefind-ignore><p>Redirecionando para <a href="${d}">${t}</a>…</p></body></html>
-`;
-}
+//
+// `redirectHtml` mora em `./lib/redirect.mjs` — extraída de lá, não daqui, para que uma
+// correção pontual de redirect (fora desta execução única) possa importar a mesma função
+// pura sem reexecutar os passos 1–4 deste script.
 
 // Em modo seco nada é escrito em disco, mas as análises seguintes (a segunda passada e a
 // varredura de referências do passo 3) precisam "ver" o conteúdo pós-conversão para o preview

@@ -6,7 +6,11 @@ const ACERVO = path.join(process.argv[2] ?? '.', 'help');
 
 // Conjunto com a caixa EXATA dos nomes reais. É isto que torna a checagem
 // case-sensitive mesmo rodando num filesystem case-insensitive.
-const reais = new Set(fs.readdirSync(ACERVO));
+//
+// O disco entrega nomes acentuados em NFD (macOS decompõe); o git — e portanto o GitHub
+// Pages — guarda em NFC. Normalizar aqui garante que a comparação usa a forma que será
+// servida em produção, não a forma que o macOS entrega localmente.
+const reais = new Set(fs.readdirSync(ACERVO).map(n => n.normalize('NFC')));
 const DIR_IMAGENS = fs.readdirSync(ACERVO, { withFileTypes: true })
   .find(d => d.isDirectory() && d.name.toLowerCase() === 'images')?.name ?? null;
 
@@ -25,7 +29,7 @@ for (const nome of fs.readdirSync(ACERVO)) {
   const html = fs.readFileSync(path.join(ACERVO, nome), 'utf8');
 
   for (const bruta of extrairRefs(html)) {
-    const ref = normalizarRef(bruta);
+    const ref = normalizarRef(bruta)?.normalize('NFC') ?? null;
     if (ref === null) continue;
     if (ref.startsWith('/')) { quebrados.push(`${nome} → ${ref} (caminho absoluto proibido)`); continue; }
 
