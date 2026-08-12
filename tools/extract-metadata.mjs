@@ -8,8 +8,16 @@ import { acharTopicoDoProjeto } from './lib/owner.mjs';
 const RAIZ = process.argv[2] ?? '.';
 const SAIDA = path.join(RAIZ, 'data');
 
-const nomes = fs.readdirSync(RAIZ, { withFileTypes: true })
-  .filter(d => d.isFile()).map(d => d.name);
+// Depois da Task 6 o acervo vive em `help/`; antes dela, na raiz. Detectar em vez de presumir
+// evita repetir o erro medido em produção: rodar `extract-metadata.mjs .` a partir da raiz,
+// depois que o acervo já foi movido, encontra zero projetos e apagaria `data/toc` à toa.
+const ACERVO = fs.existsSync(path.join(RAIZ, 'help')) ? path.join(RAIZ, 'help') : RAIZ;
+
+// O disco entrega nomes acentuados em NFD (macOS decompõe); o git e o GitHub Pages guardam
+// em NFC. Normalizar aqui garante que `existentes` (e tudo que compara contra ele) usa a
+// mesma forma que será servida em produção.
+const nomes = fs.readdirSync(ACERVO, { withFileTypes: true })
+  .filter(d => d.isFile()).map(d => d.name.normalize('NFC'));
 const existentes = new Set(nomes);
 
 // Um projeto existe quando há um `<codigo>_content_dyn.html` COM código não vazio.
@@ -41,6 +49,16 @@ function topicosDo(nos) {
 const codigosRegistrados = new Set(projetos.map(p => p.toLowerCase()));
 const topicoPorPrefixo = codigo => acharTopicoDoProjeto(codigo, nomes, codigosRegistrados);
 
+// Guarda contra o cenário medido em produção: rodar o script da raiz depois que o acervo
+// já mora em `help/` (ou de qualquer diretório sem o padrão `<codigo>_content_dyn.html`)
+// encontra zero projetos. Sem esta guarda, o `rmSync` abaixo apagaria os milhares de
+// sumários existentes em `data/toc/` e gravaria `routines.json = []` por cima — perda de
+// dados a partir de um comando documentado no README. Abortar antes de tocar em `data/`.
+if (projetos.length === 0) {
+  console.error(`nenhum projeto encontrado em ${ACERVO} — abortando sem tocar em data/`);
+  process.exit(1);
+}
+
 // Apaga a saída anterior ANTES de regerar. Sem isto, um projeto que deixe de existir
 // (ou que passe a ser descartado) mantém seu `toc/<rotina>.json` órfão de execuções
 // passadas, e `data/toc/` deixa de ser 1:1 com `routines.json`. O Step 4 desta task manda
@@ -54,12 +72,12 @@ const avisos = [];
 const prefixosDesconhecidos = new Map();
 
 for (const codigo of projetos) {
-  const toc = parseToc(fs.readFileSync(path.join(RAIZ, `${codigo}_content_dyn.html`), 'utf8'));
+  const toc = parseToc(fs.readFileSync(path.join(ACERVO, `${codigo}_content_dyn.html`), 'utf8'));
   const frameset = acharFrameset(codigo);
 
   let topicoDefault = null;
   if (frameset) {
-    topicoDefault = extractDefaultTopic(fs.readFileSync(path.join(RAIZ, frameset), 'utf8'));
+    topicoDefault = extractDefaultTopic(fs.readFileSync(path.join(ACERVO, frameset), 'utf8'));
   }
   topicoDefault ??= topicosDo(toc)[0] ?? null;
 
@@ -77,7 +95,7 @@ for (const codigo of projetos) {
 
   if (!topicoDefault) { avisos.push(`DESCARTADA (nenhum tópico existe): ${codigo}`); continue; }
 
-  const titulo = extractTitle(fs.readFileSync(path.join(RAIZ, topicoDefault), 'utf8'))
+  const titulo = extractTitle(fs.readFileSync(path.join(ACERVO, topicoDefault), 'utf8'))
     ?? toc[0]?.titulo ?? codigo.toUpperCase();
 
   const { modulo, tipo, prefixo } = classify(codigo);
@@ -104,7 +122,7 @@ fs.writeFileSync(path.join(SAIDA, 'routines.json'), JSON.stringify(rotinas), 'ut
 const comToc = new Set(projetos.map(p => p.toLowerCase()));
 for (const n of nomes) {
   const m = n.match(/^([A-Za-z0-9_]+)\.html?$/);
-  if (m && /var\s+defaulttopic/.test(fs.readFileSync(path.join(RAIZ, n), 'utf8').slice(0, 4000))
+  if (m && /var\s+defaulttopic/.test(fs.readFileSync(path.join(ACERVO, n), 'utf8').slice(0, 4000))
         && !comToc.has(m[1].toLowerCase())) {
     avisos.push(`FRAMESET SEM TOC: ${n}`);
   }
