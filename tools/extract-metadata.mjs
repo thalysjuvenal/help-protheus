@@ -11,10 +11,13 @@ const nomes = fs.readdirSync(RAIZ, { withFileTypes: true })
   .filter(d => d.isFile()).map(d => d.name);
 const existentes = new Set(nomes);
 
-// Um projeto existe quando há um `<codigo>_content_dyn.html`.
+// Um projeto existe quando há um `<codigo>_content_dyn.html` COM código não vazio.
+// O acervo tem um `_content_dyn.html` solto na raiz (o sumário mestre): sem o filtro
+// final ele viraria uma rotina de `codigo: ""`, sem URL válida no portal.
 const projetos = nomes
   .filter(n => /_content_dyn\.html$/i.test(n))
-  .map(n => n.replace(/_content_dyn\.html$/i, ''));
+  .map(n => n.replace(/_content_dyn\.html$/i, ''))
+  .filter(codigo => codigo !== '');
 
 /** Acha o frameset de entrada respeitando a caixa real do arquivo. */
 function acharFrameset(codigo) {
@@ -34,7 +37,11 @@ function topicosDo(nos) {
   return nos.flatMap(no => (no.href ? [no.href] : []).concat(topicosDo(no.filhos)));
 }
 
-const ESTRUTURAL = /_(content|kwindex|ftsearch|headerframe)(_dyn|_static)?\.html?$/i;
+// O acervo usa DUAS grafias para o frame de cabeçalho: `_headframe.html` (4.867 arquivos)
+// e `_headerframe.html` (3.261). O `(er)?` cobre as duas — sem ele, tópicos de cabeçalho
+// (sem conteúdo real) escapavam do filtro estrutural e entravam no índice como se fossem
+// conteúdo (medido: ACAR810, CTBR402, GESTAO_CORPORATIVAT, MATA898).
+const ESTRUTURAL = /_(content|kwindex|ftsearch|head(er)?frame)(_dyn|_static)?\.html?$/i;
 
 /** Último recurso: qualquer tópico do projeto que exista no disco. */
 function topicoPorPrefixo(codigo) {

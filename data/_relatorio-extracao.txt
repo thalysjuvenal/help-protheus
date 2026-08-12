@@ -1,6 +1,6 @@
-rotinas extraídas: 6351
-tópicos somados: 100184
-prefixos sem módulo mapeado: 131
+rotinas extraídas: 6347
+tópicos somados: 100165
+prefixos sem módulo mapeado: 130
   HS_: 11 rotinas
   AE1: 8 rotinas
   APC: 7 rotinas
@@ -33,18 +33,18 @@ prefixos sem módulo mapeado: 131
   CHQ: 2 rotinas
   EI2: 2 rotinas
   FIR: 2 rotinas
-  GES: 2 rotinas
   GNR: 2 rotinas
   LJG: 2 rotinas
   MSS: 2 rotinas
   NGI: 2 rotinas
   PAI: 2 rotinas
   U_A: 2 rotinas
-  : 1 rotinas
+  AJA: 1 rotinas
+  AUD: 1 rotinas
 
-avisos: 251
+avisos: 252
 TÓPICO INEXISTENTE: acar810 → acarr810_presenca.htm
-  fallback aplicado: acar810 → acar810_headframe.html
+DESCARTADA (nenhum tópico existe): acar810
 TÓPICO INEXISTENTE: agra608 → agra608_tipo_classificacao.htm
 DESCARTADA (nenhum tópico existe): agra608
 TÓPICO INEXISTENTE: agra611 → agra611_conjuntos.htm
@@ -62,11 +62,11 @@ TÓPICO INEXISTENTE: atfa015 → .htm
 TÓPICO INEXISTENTE: ctba410 → ctba410_lanc_encerramento.htm
 DESCARTADA (nenhum tópico existe): ctba410
 TÓPICO INEXISTENTE: ctbr402 → ctbr402_raz�o_contabil_per_col.htm
-  fallback aplicado: ctbr402 → ctbr402_headframe.html
+  fallback aplicado: ctbr402 → ctbr402_razão_contabil_per_col.htm
 TÓPICO INEXISTENTE: gcpa017 → gcpa017_regra_licita%E7%E3o.htm
   fallback aplicado: gcpa017 → gcpa017_parametros.htm
 TÓPICO INEXISTENTE: gestao_corporativat → config_emp_configuracao.htm
-  fallback aplicado: gestao_corporativat → gestao_corporativat_headframe.html
+DESCARTADA (nenhum tópico existe): gestao_corporativat
 TÓPICO INEXISTENTE: gpea840 → gpea840_manuten%E7%E3o_rra.htm
   fallback aplicado: gpea840 → gpea840_tabelas.htm
 TÓPICO INEXISTENTE: gpem805 → gpem805_gera%E7%E3o_arq_pdt_per.htm
@@ -86,6 +86,7 @@ TÓPICO INEXISTENTE: jura152 → jura152_tipo_doc_juridico.htm
   fallback aplicado: jura152 → jura152_tabelas.htm
 TÓPICO INEXISTENTE: mata412 → mata412_programacao_de_entrega.htm
 DESCARTADA (nenhum tópico existe): mata412
+DESCARTADA (nenhum tópico existe): mata898
 TÓPICO INEXISTENTE: matc710 → matc710_necessidades_por_filial.htm
 DESCARTADA (nenhum tópico existe): matc710
 TÓPICO INEXISTENTE: matr103a → matr103a_ley_bancarizaci%F3n_bol.htm
