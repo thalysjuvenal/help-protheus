@@ -24,3 +24,13 @@ node tools/transform-topics.mjs .    # injeção no acervo (idempotente)
 npm run index                        # índice Pagefind
 npm test && npm run check            # gates
 ```
+
+## `tools/restructure.mjs` — não rode de novo
+
+Este script é de **execução única**: ele já rodou e moveu o acervo para `help/`,
+convertendo framesets em páginas de redirect. A lista `PORTAL`/`PASTAS_PORTAL` que
+protege arquivos do portal contra o passo 1 (mover tudo que não é acervo para `help/`)
+só conhece os arquivos que existiam **antes** do portal ser construído — três dotfiles.
+Ela não protege `index.html`, `browse.html`, `portal.css`, `portal.js`, `README.md` nem
+`package.json`, que passaram a existir depois. Rodar `restructure.mjs` de novo hoje
+moveria esses seis arquivos para dentro de `help/`, quebrando o portal.
