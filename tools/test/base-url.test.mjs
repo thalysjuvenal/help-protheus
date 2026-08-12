@@ -6,8 +6,15 @@ test('resolve base a partir de portal.js na raiz do projeto', () => {
   assert.equal(baseDe('https://u.github.io/repo/portal.js'), 'https://u.github.io/repo/');
 });
 
-test('resolve base quando carregado de help/ com caminho relativo', () => {
+test('descarta query string', () => {
   assert.equal(baseDe('https://u.github.io/repo/portal.js?v=1'), 'https://u.github.io/repo/');
+});
+
+test('resolve src relativo contra a base — o caso de um tópico dentro de help/', () => {
+  assert.equal(baseDe('../portal.js', 'https://u.github.io/repo/help/agra630_tabelas.htm'),
+    'https://u.github.io/repo/');
+  assert.equal(baseDe('portal.js', 'https://u.github.io/repo/index.html'),
+    'https://u.github.io/repo/');
 });
 
 test('funciona em domínio raiz', () => {
