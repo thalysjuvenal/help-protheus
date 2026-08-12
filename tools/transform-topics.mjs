@@ -17,8 +17,11 @@ const codigosRegistrados = new Set(porCodigo.keys());
  * Cortar no primeiro `_` não serve: atribuiria `mata950_estaduais_parametros_go.htm` a
  * `mata950` em vez de `mata950_estaduais`, e `pcoa210_1_tabelas.htm` a `pcoa210`. Medido
  * no acervo: 313 arquivos iriam para a rotina errada — recebendo `data-rotina`, módulo e
- * tipo de outro projeto, e sendo indexados assim na busca — e outros 741 ficariam sem dona,
- * portanto sem shell do portal. `donoDoArquivo` resolve pelo prefixo registrado mais longo.
+ * tipo de outro projeto, e sendo indexados assim na busca. `donoDoArquivo` resolve pelo
+ * prefixo registrado mais longo. Quando não encontra nenhum (arquivo órfão, sem projeto
+ * `_content_dyn.html` no acervo), o chamador aplica uma identidade neutra em vez de pular
+ * o arquivo — Pagefind indexa esses tópicos de qualquer forma, e sem shell eles ficam sem
+ * caminho de volta ao portal para quem chega por busca.
  */
 function donaDe(arquivo) {
   const dono = donoDoArquivo(arquivo, codigosRegistrados);
@@ -38,18 +41,30 @@ let feitos = 0, pulados = 0, semDona = 0, framesets = 0, erros = [];
 for (const nome of fs.readdirSync(ACERVO)) {
   if (!/\.html?$/i.test(nome) || ESTRUTURAL.test(nome) || ehEntrada(nome)) continue;
 
-  const dona = donaDe(nome);
-  if (!dona) { semDona++; continue; }
-
   const p = path.join(ACERVO, nome);
   try {
     const antes = fs.readFileSync(p, 'utf8');
 
-    // 137 arquivos de frameset têm nome que não bate com nenhum código registrado, então
-    // ehEntrada não os pega. Frameset nunca tem <body> — transformTopic lançaria — mas
-    // deixar isso virar 137 linhas em `erros` esconderia falhas reais no meio do ruído.
-    // Detecção por conteúdo, com contador próprio.
+    // guarda de frameset PRIMEIRO, para o contador não mentir. 80 arquivos de frameset
+    // morto têm nome que não bate com nenhum código registrado — se a dona fosse resolvida
+    // antes, esses arquivos cairiam em `semDona` e o contador de framesets ficaria zerado,
+    // escondendo a categoria real atrás de outra. Frameset nunca tem <body> — transformTopic
+    // lançaria — mas deixar isso virar dezenas de linhas em `erros` esconderia falhas reais
+    // no meio do ruído. Detecção por conteúdo, com contador próprio.
     if (/<frameset/i.test(antes)) { framesets++; continue; }
+
+    // Arquivo de conteúdo sem rotina dona registrada (órfão, sem `_content_dyn.html` de
+    // projeto algum) ainda recebe shell, com identidade neutra: Pagefind indexa esses
+    // tópicos de qualquer forma, e sem cabeçalho/busca eles ficam sem caminho de volta ao
+    // portal para quem chega por busca. `semDona` continua contando, agora como
+    // informação — não mais como descarte.
+    const própria = donaDe(nome);
+    if (!própria) semDona++;
+    const dona = própria ?? {
+      codigo: nome.replace(/\.html?$/i, '').split('_')[0].toUpperCase(),
+      modulo: 'Outros',
+      tipo: 'Outros',
+    };
 
     const depois = transformTopic(antes, { rotina: dona.codigo.toLowerCase(), modulo: dona.modulo, tipo: dona.tipo });
     if (depois === antes) { pulados++; continue; }
