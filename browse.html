@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Todas as rotinas — Help Protheus</title>
+<link rel="stylesheet" href="portal.css" />
+</head>
+<body class="portal">
+<div class="portal-wrap">
+
+  <p><a href="index.html">← Início</a></p>
+  <h1>Todas as rotinas</h1>
+
+  <p>
+    <input id="filtro" class="busca-grande" type="search" autocomplete="off"
+           placeholder="Filtrar por código ou título…" />
+  </p>
+  <p>
+    <label>Módulo <select id="f-modulo"><option value="">todos</option></select></label>
+    <label>Tipo <select id="f-tipo"><option value="">todos</option></select></label>
+    <span id="contagem"></span>
+  </p>
+
+  <table class="rotinas"><tbody id="lista"></tbody></table>
+  <p><button id="mais" hidden>Mostrar mais</button></p>
+
+</div>
+<script src="portal.js" data-pagina="browse"></script>
+</body>
+</html>

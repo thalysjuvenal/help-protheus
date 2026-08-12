@@ -1,0 +1,48 @@
+:root {
+  --fg: #1a1a1a; --fg-fraco: #5a595a; --bg: #ffffff; --bg-alt: #f4f4f5;
+  --borda: #d8d8dc; --acento: #0b5fff; --aviso-bg: #fff8e1; --aviso-borda: #e0b400;
+  --largura: 68rem;
+}
+* { box-sizing: border-box; }
+body.portal { margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--fg); background: var(--bg); }
+.portal-wrap { max-width: var(--largura); margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+
+/* Cabeçalho fixo injetado pelo portal.js nos tópicos do acervo */
+#portal-header { position: sticky; top: 0; z-index: 999; display: flex; gap: .75rem;
+  align-items: center; flex-wrap: wrap; padding: .5rem .75rem;
+  background: var(--bg-alt); border-bottom: 1px solid var(--borda);
+  font: 14px/1.4 system-ui, sans-serif; }
+#portal-header a { color: var(--acento); text-decoration: none; }
+#portal-header .crumb { color: var(--fg-fraco); }
+#portal-busca { flex: 1 1 14rem; min-width: 10rem; padding: .35rem .5rem;
+  border: 1px solid var(--borda); border-radius: 4px; font: inherit; }
+#portal-toc-btn { padding: .35rem .6rem; border: 1px solid var(--borda);
+  background: var(--bg); border-radius: 4px; cursor: pointer; font: inherit; }
+#portal-toc { position: fixed; top: 0; left: 0; bottom: 0; width: min(20rem, 85vw);
+  overflow: auto; background: var(--bg); border-right: 1px solid var(--borda);
+  padding: 3rem 1rem 1rem; transform: translateX(-100%); transition: transform .18s; z-index: 1000; }
+#portal-toc[open] { transform: none; }
+#portal-toc ul { list-style: none; margin: 0; padding-left: .9rem; }
+#portal-toc a { display: block; padding: .2rem 0; color: var(--fg); text-decoration: none; }
+#portal-toc a:hover { color: var(--acento); }
+
+.aviso { background: var(--aviso-bg); border-left: 4px solid var(--aviso-borda);
+  padding: .9rem 1rem; margin: 1rem 0 2rem; border-radius: 0 4px 4px 0; }
+.busca-grande { width: 100%; padding: .8rem 1rem; font-size: 1.1rem;
+  border: 2px solid var(--borda); border-radius: 6px; }
+.grade { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.cartao { border: 1px solid var(--borda); border-radius: 6px; padding: .8rem;
+  text-decoration: none; color: inherit; display: block; }
+.cartao:hover { border-color: var(--acento); }
+.cartao b { display: block; }
+.cartao span { color: var(--fg-fraco); font-size: .9rem; }
+table.rotinas { width: 100%; border-collapse: collapse; }
+table.rotinas td { border-bottom: 1px solid var(--borda); padding: .45rem .5rem; vertical-align: top; }
+table.rotinas td:first-child { white-space: nowrap; font-family: ui-monospace, monospace; }
+#resultados mark { background: #ffe98a; }
+
+@media (max-width: 40rem) {
+  .portal-wrap { padding: 1rem .75rem 3rem; }
+  #portal-header { font-size: 13px; }
+}
