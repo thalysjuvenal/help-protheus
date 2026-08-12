@@ -7,7 +7,7 @@
 // uma atribuição JS e leva junto o que vier depois. Cada um vira uma linha de "arquivo
 // inexistente" no relatório, e 1.877 falsos positivos num gate de publicação corroem a
 // confiança nele até ninguém mais ler a saída.
-const REF = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
+const REF = /\b(?:href|src|background)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
 
 /** Coleta todos os href/src de um HTML. */
 export function extrairRefs(html) {

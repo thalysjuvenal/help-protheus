@@ -11,6 +11,10 @@ test('aceita aspas simples', () => {
   assert.deepEqual(extrairRefs("<img src='a.gif'>"), ['a.gif']);
 });
 
+test('extrai background — mesmo tipo de atributo de link que href/src', () => {
+  assert.deepEqual(extrairRefs('<table background="images/topo_fundo.gif">'), ['images/topo_fundo.gif']);
+});
+
 test('IGNORA atributo sem aspas — no acervo é só fragmento de JavaScript', () => {
   // Medido no acervo inteiro: 1.877 casamentos sem aspas, ZERO parecendo arquivo web.
   // O que o ramo sem aspas pegava era `src = x.oSrc;` e afins, virando falso positivo.
