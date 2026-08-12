@@ -1,0 +1,47 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Anexo 9 (Santa Catarina)</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Anexo 9 (Santa Catarina)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Atendendo às exigências do Anexo 9 do Regime ICMS 01 (2001) de Santa Catarina, o ambiente Controle de Lojas trata as funcionalidades descritas nos seguintes incisos:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">XVI – c) O ECF a ser utilizado deverá ser configurado em arquivo auxiliar, inacessível ao usuário contendo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">o número de fabricação do ECF em caracteres criptografados, cuja decodificação ou meio de decodificação, de responsabilidade da empresa desenvolvedora do aplicativo, não poderá ser fornecido ao usuário, sob pena de aplicação do disposto no art. 126 (tratamento já existente);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">o valor da Venda Bruta diária, atualizado a cada emissão de Cupom Fiscal, em caracteres criptografados, cuja decodificação ou meio de decodificação, de responsabilidade da empresa desenvolvedora do aplicativo, não poderá ser fornecido ao usuário, sob pena de aplicação do disposto no art. 113 (novo tratamento).</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">XVIII – Emitir automaticamente a Leitura de Memória Fiscal, imediatamente após a emissão da primeira Redução Z do mês, referente ao período integral do mês imediatamente anterior (novo tratamento).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Criação do arquivo criptografado com a Venda Bruta</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Conforme determinado pela legislação, no Estado de Santa Catarina, foi implementada a geração do arquivo criptografado com o valor da venda bruta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para essa verificação, o Microsiga Protheus® avalia se o estado informado no cadastramento da empresa obriga a criptografia da venda; caso seja, o arquivo sempre será gerado criptografado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para os demais estados, se houver a necessidade da geração, deve ser implementado o parâmetro <a href="sigaloja_l.htm" class="weblink">MV_LJGRVVB</a> que permite definir a obrigatoriedade da criação do arquivo criptografado de venda bruta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A criptografia é executada antes do primeiro cupom do dia, atualizada a cada cupom emitido e validada antes de abrir cada cupom.  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Os arquivos de instalação da pasta Remote (padrão </span><span class="f_FontedaTabela" style="font-weight: bold;">../protheus8/bin/remote</span><span class="f_FontedaTabela">) não devem ser apagados em hipótese alguma. A exclusão desses arquivos provocará o travamento do caixa, um efeito similar à Redução Z.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Esse tratamento somente será possível com a versão do SIGALOJA.dll 0.2.87.29, a partir de 13/09/2006. Essa DLL foi atualizada para o retorno dos valores da Venda Bruta e do GT ao Microsiga Protheus®.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Impressão da leitura de memória fiscal após a primeira Redução Z</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para atender à legislação do Estado de Santa Catarina, também foi implementada, após a primeira Redução Z, a emissão da leitura de memória fiscal do mês imediatamente anterior.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para impressão da leitura, o Microsiga Protheus® avalia se o estado informado no cadastramento da empresa (MO_ESTCOB) é igual a </span><span class="f_CorpodoTexto" style="font-weight: bold;">SC</span><span class="f_CorpodoTexto">.  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa emissão contempla o mês imediatamente anterior, integralmente. Esse controle é realizado pela função ChkDataMov() do programa LOJXECF.PRX, que tem o objetivo de procurar na tabela de orçamentos (SL1), a data do último movimento e comparar com a data do Sistema, caso a data do Sistema seja a primeira do mês, o Sistema imprimirá a leitura com o intervalo já determinado.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Arquivo auxiliar criptografado com o número de série do ECF</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar a implementação do arquivo auxiliar criptografado, é necessário solicitar um analista da TOTVS®.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

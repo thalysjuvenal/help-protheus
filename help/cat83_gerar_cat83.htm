@@ -1,0 +1,109 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Gerar a CAT 83</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Gerar a CAT 83</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Pré requisitos </span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para gerar a CAT 83 é necessário realizar alguns cadastros nas seguintes rotinas:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Código de Lançamento Cat83:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Efetue a inclusão do códigos de lançamentos Cat83 por meio da rotina </span><span class="f_Topicos" style="font-weight: bold;">Código de Lançamento Cat83</span><span class="f_Topicos">. Estes códigos de lançamento referem-se aos códigos da tabela 6.1 - Tabela de Codificação dos Lançamentos do Manual de Formação do Arquivo Digital do Sistema de Apuração do ICMS relativo ao custo das saídas de mercadorias e prestações de Serviços.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">Através dos códigos de lançamentos é possível identificar os movimentos que devem compor cada ficha desta Portaria.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom42.gif" width="25" height="20" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Não foi desenvolvida uma rotina de importação desta tabela, pois a Sefaz, até o momento, não disponibilizou nenhuma tabela para ser importada.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Amarração Ficha x Código de Lançamento Cat83 </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Efetue o cadastro de amarração Ficha x Código de Lançamento por meio da rotina </span><span class="f_Topicos" style="font-weight: bold;">Amarração Ficha x Cód. Lcto</span><span class="f_Topicos"> que tem o objetivo de &nbsp;relacionar os códigos de lançamento com suas respectivas fichas.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">Este cadastro permite informar quais códigos irão compor cada ficha.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">Para o preenchimento correto, verifique no Manual do Sistema de Apuração do ICMS Relativo ao Custo das Saídas de Mercadorias e Prestações de Serviços.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Saldos de Crédito do ICMS Cat83 </span></p>
+<p class="p_Topicos"><span class="f_Topicos">Este cadastro tem por objetivo informar os saldos de crédito de ICMS de uma ficha/produto em um período.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Para realizar o primeiro processamento da </span><span class="f_Topicos" style="font-weight: bold;">CAT83</span><span class="f_Topicos"> é necessário, informar o saldo final do período anterior ao de processamento, para que o Sistema considere este saldo como o saldo inicial do período. Caso não seja informado, o Sistema considera zero. Nas próximas gerações do arquivo magnético </span><span class="f_Topicos" style="font-weight: bold;">CAT83</span><span class="f_Topicos">, não é necessária a digitação dos saldos, pois o Sistema considera o saldo gravado neste cadastro pela </span><span class="f_Topicos" style="font-weight: bold;">CAT83</span><span class="f_Topicos"> gerada no período anterior. </span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">O processamento da rotina </span><span class="f_Topicos" style="font-weight: bold;">CAT83</span><span class="f_Topicos"> preenche automaticamente este cadastro.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Caso seja o primeiro processamento, acesse a rotina <a href="mata016.htm" target="_top" class="weblink">Sld Cred Icms Cat83</a> e informe no período anterior o saldo final das fichas/produtos, para que ele seja considerado como saldo inicial neste processamento.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Apuração Cat83 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A apuração dos movimentos é feita de forma</span><span class="f_CorpodoTexto" style="font-style: italic;"> off-line</span><span class="f_CorpodoTexto">, ou seja, após o término das movimentações, no qual deve ser gerada uma apuração por produto/ficha na tabela CDW com base no tipo de produto e nos códigos de lançamentos CAT83, informados nos documentos de entrada/saída.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O processamento da rotina </span><span class="f_CorpodoTexto" style="font-weight: bold;">Apuração Cat83</span><span class="f_CorpodoTexto"> preenche automaticamente o arquivo de Saldos Crédito do ICMS CAT83.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 16px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Apuração Cat83</span><span class="f_Topicos"> informe os parâmetros da rotina, conforme orientações a seguir:</span></td></tr></table></div><p style="text-align: justify; text-indent: -19px; margin: 0px 0px 0px 19px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Mês Apuração ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o mês da apuração. Exemplo: 04.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Ano Apuração ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o ano da apuração. Exemplo: 2010.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Considera Filiais ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Caso o processamento for realizado para mais de uma filial, informe </span><span class="f_Conttopicos" style="font-weight: bold;">Sim.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Filial De ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a filial inicial para o processamento centralizado. Caso o processamento não seja centralizado, deixe esta pergunta em branco</span><span style="font-family: 'Univers';">.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Filial Até ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a filial final para o processamento centralizado. Caso o processamento não seja centralizado, deixe esta pergunta em branco.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Seleciona Filiais ? </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe se deseja selecionar as filias a serem processadas. Ao informar </span><span class="f_Conttopicos" style="font-weight: bold;">Não</span><span class="f_Conttopicos">, apenas a filial corrente é considerada; ao informar </span><span class="f_Conttopicos" style="font-weight: bold;">Sim</span><span class="f_Conttopicos">, o será apresentada uma tela para seleção das filiais a serem consideradas.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para gerar a CAT 83:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">CAT83</span><span class="f_Topicos"> é apresentada a tela descritiva da rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Preencha-os de acordo com as orientações a seguir:</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Mês/Ano de referencia (AAAAMM) ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o mês e o ano da para geração do arquivo. Exemplo: 201004.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Versão Layout ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Código da versão do layout, conforme tabela 3.1 (vide Manual de Orientação). Exemplo: 01.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Código da Finalidade do Arquivo ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Código da finalidade do arquivo conforme tabela 3.2 (vide Manual de Orientação). Exemplo: 00.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Livro?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o número do livro a ser considerado na geração da CAT83. Informe o caractere * (asterisco) para que sejam considerados todos os livros.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Diretório do Arquivo Destino ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do diretório em que será gravado o arquivo texto gerado. Exemplo: C:\.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Nome do Arquivo Destino ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o nome do arquivo texto a ser gerado. Exemplo: </span><span class="f_Conttopicos" style="font-weight: bold;">CAT83.txt</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Opção Crd. Outorgado ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a opção de crédito outorgado, conforme artigo 11 do anexo III do RICMS/00, por prestador de serviço de transporte rodoviário.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">IE Gerador Crd. Acum. por Intimação Especifica ?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a inscrição estadual do estabelecimento paulista gerador de crédito notificado, por intimação especifica, a entregar arquivo.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Filial de?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a filial inicial a ser considerada na geração do arquivo.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Filial até?</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a filial Final a ser considerada na geração do arquivo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os parâmetros e clique em</span><span class="f_Topicos" style="font-weight: bold;"> Avançar</span><span class="f_Topicos">.</span></td></tr></table></div><p style="text-align: justify; text-indent: -1px; margin: 16px 0px 4px 36px;"><span class="f_CorpodoTexto">Após as configurações dos parâmetros gerais da rotina, é apresentada a tela para configuração das informações específicas para geração do registro</span><span class="f_CorpodoTexto" style="font-weight: bold;"> 0300 da CAT83</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 16px 0px 4px 43px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos"> Preencha os campos conforme orientações a seguir:</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Código enquadramento Legal</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o código do enquadramento Legal.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Descrição</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Selecione o código relativo à hipótese de geração, conforme o inciso do artigo 71 do RICMS/00.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Anexo do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o anexo do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Artigo do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o artigo do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Inciso do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o inciso do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Alínea do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a alínea do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS. </span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Parágrafo do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o parágrafo do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Item do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe o item do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">Letra do RICMS</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Informe a letra do RICMS referente ao enquadramento legal da operação ou prestação geradora do crédito acumulado do ICMS.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informe o código no campo F4_CODLEG para que, na geração do arquivo magnético CAT83, sejam gerados os registros 5325, 5380 ou 5425.</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 6px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Preencher os campos B1_CODLAN &nbsp;no Cadastro de Produtos, C6_CODLAN no Pedido de Vendas, D1_CODLAN na Nota de Entrada, D2_CODLAN na Nota de Saída e &nbsp;F4_CODLAN no Cadastro de TES &nbsp;com o código de lançamento CAT83 ao gerar documentos de entrada, documentos de saídas e movimentações Internas.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 16px 0px 4px 41px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos"> Confira os dados e clique em </span><span class="f_Topicos" style="font-weight: bold;">Finalizar</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="mata016_cadastrosaldocredicms.htm" class="weblink">Cadastro de Saldos de Crédito de ICMS CAT83</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Uso dos campos fórmula</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Particularidades no uso dos campos Fórmula</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todos os campos fórmula do cadastro de amarrações de grupos de rateio possuem as seguintes características em comum que devem ser observadas na utilização dos mesmos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso seja informado diretamente um código de entidade, o que é considerado um “texto simples”, este deverá estar escrito entre aspas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estão disponíveis para uso nas fórmulas, os campos da tabela CTQ (Cadastro de Rateios Off-line), desde que os mesmos sejam referenciados através do alias “M-&gt;”</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Podem ser utilizadas funções padrões ou definidas por usuários utilizando a chamada direta da mesma, inclusive com passagem de parâmetros.</span></p>
+<p class="p_Exemplo" style="margin: 10px 0px 11px 38px;"><span class="f_Exemplo">Exemplos de utilização de fórmulas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="575" bgcolor="#ebf0ff" style="width:575px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Expressão para definir a descrição concatenando com o código do cadastro de rateios a ser gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição (CW2_DESCRI)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Expressão</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“RATEIO “+M-&gt;CTQ_RATEIO</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="575" bgcolor="#ebf0ff" style="width:575px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Expressão para definir a conta partida dependendo da conta origem</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conta Partida (CW2_CT1PAR)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Expressão</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IIF(M-&gt;CTQ_CT1ORI == “31”,”91”,”92”)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="575" bgcolor="#ebf0ff" style="width:575px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Definição de função de usuário para a fórmula do fator</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Campo</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fórmula Fator (CW2_FORMUL)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54" bgcolor="#ebf0ff" style="width:54px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Expressão</span></p>
+</td>
+<td valign="middle" width="483" style="width:483px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">U_XCTFATOR( M-&gt;CTQ_CT1CPAR,M-&gt;CTQ_CTTCPAR,M-&gt;CTQ_CTDCPAR,;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp;M-&gt;CTQ_CTHPAR)</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

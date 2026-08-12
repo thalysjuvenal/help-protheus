@@ -1,0 +1,30 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Intercâmbio</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Intercâmbio</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Usuário de outra operadora atendido na operadora local</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as regras apresentadas nos tópicos anteriores não ocorrem para tratamento de intercâmbio eventual batch. Para estes casos o sistema inicialmente checa o conteúdo do campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Blq.Atd.Int.</span><span class="f_CorpodoTexto"> da rotina <a href="plsa010.htm" target="_top" class="weblink">Operadora de Saúde</a>, o qual indica se o atendimento à usuários de outras operadoras deve ser bloqueado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Posteriormente, o sistema verifica a periodicidade. Para casos de intercâmbio, as regras de periodicidade são cadastradas em <a href="plsa276.htm" target="_top" class="weblink">Grupo de Operadora</a>. Caso não exista nenhuma regra de periodicidade cadastrada, o sistema busca o conteúdo do parâmetro <a href="sigapls_parametros_p.htm">MV_PLSPEIN</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após realizar a checagem das regras de periodicidade, o sistema verifica as <a href="sigapls_regraaut_checagens_solicitacao_execucao.htm">regras de solicitação e execução</a>. Por fim, o sistema verifica a regra dos 300 CH’s, contida no manual de intercâmbio nacional, e definida no parâmetro <a href="sigapls_parametros_p.htm">MV_PLSLMCH</a>, sendo possível também cadastrar esta regra no campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Limite Aut.</span><span class="f_CorpodoTexto"> da rotina <a href="plsa010.htm" target="_top" class="weblink">Operadora de Saúde</a> e no campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Limite Aut. </span><span class="f_CorpodoTexto">da opção</span><span class="f_CorpodoTexto"> Vigências da rotina <a href="plsa276.htm" target="_top" class="weblink">Grupo de Operadora</a>. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Usuário local atendido em outra operadora</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Inicialmente o sistema verifica a regra dos 300 CH’s. Posteriormente a de periodicidade e em seguida a abrangência do plano do beneficiário, cadastrada no campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Abrang.Relac</span><span class="f_CorpodoTexto"> da rotina <a href="plsa280.htm" target="_top" class="weblink">Abrangência</a>. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

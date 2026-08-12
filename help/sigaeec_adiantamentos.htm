@@ -1,0 +1,30 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Rotina de Adiantamentos</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Rotina de Adiantamentos (Fase Cliente e Pedido de Exportação)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O SigaEEC possui os tratamentos para inclusão de Adiantamentos em três fases distintas: Fase de Cliente (cadastro de clientes), fase de Pedido de Exportação e fase de Embarque de mercadorias. A geração de títulos será realizada apenas para as duas primeiras.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tanto em fase de cliente como em fase de pedido de exportação, o sistema SigaEEC gerará títulos no SigaFIN do tipo RA (Recebimento Antecipado) para todos os adiantamentos já liquidados e disponíveis para utilização e futuras compensações.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As contabilizações no ambiente SigaCTB serão realizadas a partir do SigaFIN conforme lançamentos padrões.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Procedimentos Operacionais</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nas duas fases necessárias (Cliente e Pedido de Exportação) serão gerados títulos no SigaFIN, para isso, o sistema deverá disparar uma função padrão de gravação que realiza a geração automaticamente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A chamada da função ocorrerá somente na liquidação (fechamento de câmbio) da parcela de adiantamento, somente após esta operação é possível gerar o título de RA dentro do SigaFIN. Vale ressaltar que a numeração do título será apurada e enviada como parâmetro para a função automática. Na apuração desta numeração são consideradas as validações e tratamentos para atender os critérios de chave única da tabela.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"> Na fase de embarque de mercadorias, o sistema não enviará títulos para o SigaFIN em nenhum dos passos das vinculações de adiantamentos.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

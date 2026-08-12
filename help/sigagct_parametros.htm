@@ -1,0 +1,515 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Parâmetros</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Parâmetros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Sistema Protheus pode utilizar em suas rotinas configurações padronizadas ou específicas, chamadas de parâmetros.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Um parâmetro é uma variável que atua como elemento chave na execução de determinados processamentos. De acordo com seu conteúdo é possível obter diferentes resultados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as variáveis são iniciadas pelo prefixo </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_</span><span class="f_CorpodoTexto">, e agem sobre diversas operações no Sistema, como por exemplo, a variável </span><span class="f_CorpodoTexto" style="font-weight: bold;">MV_ESTADO </span><span class="f_CorpodoTexto">que identifica a sigla do Estado da empresa usuária do Sistema, para efeito de cálculo do ICMS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O módulo Gestão de Contratos utiliza alguns parâmetros que são comuns a outros ambientes do Sistema. Caso estes sejam alterados, o novo conteúdo será considerado para os demais ambientes. Alguns parâmetros são apenas configurações genéricas, como: configuração de periféricos (impressoras), datas de abertura, nomenclaturas de moedas, etc.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Veja a seguir a relação dos parâmetros específicos do ambiente Gestão de Contratos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#ebf0ff" style="width:17%; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Nome</span></p>
+</td>
+<td valign="top" width="63%" bgcolor="#ebf0ff" style="width:63%; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Descrição</span></p>
+</td>
+<td valign="top" width="16%" bgcolor="#ebf0ff" style="width:16%; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Conteúdo Padrão</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left; text-indent: -27px; margin: 4px 8px 4px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_ATUGCT</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-indent: -1px; margin: 4px 8px 4px 9px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica a data da última atualização do Sistema de Gestão de Contratos, a qual será utilizada pela rotina </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">M-Messenger</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> ao acionar os eventos para o controle dos avisos de contratos.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center; text-indent: -27px; margin: 4px 8px 4px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">20060101</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left; text-indent: -27px; margin: 4px 8px 4px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_ATVTABB</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-indent: -1px; margin: 4px 8px 4px 9px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Controla se o agendamento da vistoria técnica é feito pela grade de alocação.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center; text-indent: -27px; margin: 4px 8px 4px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CAUCNAT</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica a natureza dos títulos de pagamento antecipado das cauções.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">(branco)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CAUCPRF</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica o prefixo dos títulos de pagamento antecipado da cauções.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CPX</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNADIA</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Permite o rateio e abatimento dos valores de adiantamento na geração do pedido de compra ou venda.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNADITC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa o tipo de título a pagar gerado no ambiente Financeiro, por meio do Adiantamento do Contrato de Compra.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NDF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNADITV</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa o tipo do título a pagar gerado no ambiente Financeiro, por meio do Adiantamento do Contrato de Venda.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NCC</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNBTEXC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se permite o faturamento de excedentes na medição do contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNCOMCP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Dias de Competência da Condição de Pagamento do Cronograma.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">30</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNCPCMP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Condição de Pagamento por Competência? (S/N)</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se for configurado como Sim, o parâmetro define que o valor das parcelas será distribuído conforme definição no cadastro da Condição</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">de Pagamento (MATA360), número de dias da competência definido e a data máxima da vigência informada no parâmetro MV_CNVIGCP</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">se o contrato for de vigência determinada.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se for configurado como Não, o valor das parcelas será distribuído somente conforme definição do cadastro da Condição de Pagamento.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNDOCBC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se valida documentos do SIGAGCT, na alteração da situação do contrato, considerando o banco de conhecimento.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNDPCAL</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Desativa o Controle de Alçada para o Pedido de Compras gerado pelas medições de contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; height:49px; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNEDMED</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; height:49px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Permite ou não a Edição do Campo </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Quantidade Medida</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">, durante a inclusão ou alteração do Cronograma Físico de Contrato.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1) S - Permite a Alteração do Campo</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2) N - Não Permite a Alteração do Campo</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; height:49px; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNEXPMS</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se o ambiente Gestão de Contratos gera lançamentos de despesas de projeto integrado ao ambiente Gestão de Projetos durante as movimentações financeiras das cauções.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNFCOMP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Define se considera somente as competências do mês vigente.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F. (False/Falso)</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.T. (True/Verdadeiro)</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNFI350</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se deve ser contabilizada a var. monetária de títulos provisórios gerados pelo módulo de Gestão de Contratos pela rotina FINA350.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">T</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNFVIGE</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se permite a configuração de parcelas e medições fora do período.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNINTFS</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se está ativa a Integração entre os módulos Gestão de Contratos e Gestão de Serviços.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNMDALC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se o controle de alçada é ativo para as medições de contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNNAT</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Natureza financeira utilizada pelos títulos gerados pelo ambiente Gestão de Contratos.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">(branco)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNPRECO</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se o preço dos produtos no cadastro de planilha será sugerido pelo preço de compra &nbsp;ou pelo custo standard (padrão).</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O parâmetro pode ser configurado com:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">T - utiliza o último preço de compra do produto (B1_UPRC);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">F - utiliza o custo padrão do produto (B1_CUSTD).</span></td></tr></table></div></td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">T</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNPREF</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Prefixo dos títulos gerados pelo ambiente Gestão de contratos.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">(branco)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNPROCP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se aplica a condição de pagamento na geração dos títulos provisórios.  </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">(S = Sim, N = Não).</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRATE</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Permite configurar o tipo de rateio de descontos na medição.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">As opções disponíveis são:</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1 - ratear os valores e subtrair do valor unitário dos itens, na geração do Pedido de Compra ou Venda.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2 - ratear os valores e somar no valor de desconto dos itens, na geração do Pedido de Compra ou Venda.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNREAJM</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se as medições são reajustadas junto com o contrato, de acordo com o período informado na revisão.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNREALM</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se as medições são realinhadas junto com o contrato, de acordo com a data-base informada na revisão.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNREDUP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se habilita ou não a redução de parcelas do cronograma financeiro de contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">T</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRESID</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Permite a Eliminação de Resíduos no SIGAGCT</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRETNA</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa a natureza a ser utilizada na geração de títulos a pagar no momento da baixa de valores retidos por caução.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">(branco)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRETNF</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se utiliza o controle de retenção de cauções dos contratos e atualiza os títulos a pagar com o valor retido na entrada dos documentos fiscais.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRETPR</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa o prefixo a ser utilizado na geração de títulos a pagar no momento da baixa de valores retidos por caução.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CRE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; height:31px; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRETTC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; height:31px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa o tipo de título a pagar gerado no Ambiente Financeiro, por meio da baixa da retenção do contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; height:31px; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NDF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNRETTV</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa o tipo de título a receber gerado no Ambiente Financeiro, por meio da baixa da retenção do contrato de venda.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NCC</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNREVMD </span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se devem ser geradas revisões para as medições já encerradas quando um contrato sofrer revisão. (T=Sim; F=Não)</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">T</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNSITAL</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Informa se a rotina de avaliação do fornecedor é executada para todas as situações ou apenas para as situações finais do contrato.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNSUGME</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se deve sugerir ou não a quantidade que será recebida, ao se registrar a medição do contrato, com base no valor da parcela do cronograma. </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Podendo ser configurado com:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1=Sim (sugere a quantidade a ser utilizada na medição do contrato).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2=Não (não sugere).</span></td></tr></table></div></td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNTTEMP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Determina o intervalo de tempo, em minutos, para atualização dos registro na consulta </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Rastreador de Contratos</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> (</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">refresh</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">).</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_CNVCAUC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Permite validar os campos financeiros do Tipo da Caução(S/N)?</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">S</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">MV_CNVERNF</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">Verifica se existe Medição em aberto ou Medição sem NF vinculada na Finalização ou Cancelamento do Contrato.&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">S=Verifica Medição.&nbsp;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">N=Não verifica Medição.</span></td></tr></table></div></td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">MV_CNVGFIN</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Finaliza contrato sem a necessidade de passar pelo status Sol. Finalização.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F. (False/Falso)</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.T. (True/Verdadeiro)</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.F.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">MV_CNVIGCP</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">Data de vigência das parcelas para Contrato com vigência indeterminada.&nbsp;</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">31/12/2049</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">MV_CNVLAMR</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79; background-color: #ffffff;">Informa se valida os itens de planilha de acordo com a amarração Produto x Fornecedor ou Grupo x Fornecedor.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_MEDDIAS</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica a quantidade de dias para pesquisa das medições pendentes na execução da tarefa (</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">JOB</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">) de verificação das medições automáticas.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">Exemplo:</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_MEDDIAS = 2, pesquisa as medições dos últimos dois dias.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">0</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_MEDPEND</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Determina, caso exista erro na criação das medições automáticas, se o Sistema deve pesquisá-las e encerrá-las automaticamente.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Este parâmetro é verificado após a execução do </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">JOB</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> de criação das medições automáticas (quando existente), podendo ser configurado com:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1 (Sim)</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">&nbsp;</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se existirem medições em aberto, elas serão encerradas. Caso contrário, o Sistema criará e encerrará as medições automaticamente.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2 (Não)</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">&nbsp;</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se existirem medições em aberto, elas continuarão pendentes. Caso contrário, o Sistema criará e encerrará as medições automaticamente.</span></td></tr></table></div></td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_NUMPARC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Número máximo de parcelas na Condição de Pagamento TIPO 9.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">4</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_OCORROS</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Código da ocorrência para geração de Ordem de Serviço automaticamente na integração entre os módulos Gestão de Contratos e Gestão de Serviços.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_PCOINTE</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Indica se a integração dos processos do Planejamento e Controle Orçamentário com os processos de Lançamentos/Bloqueios está ativa (1=Sim / 2=Não)</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_USAAEC</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Valida o processo de inclusão de avaliação de contrato</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_USAITM</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Considera a Avaliação de Execução de Contratos para todos os itens da planilha (SIGAGCT)? </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1=SIM ou </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2=Não</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_RELACNT</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Conta a ser utilizada no envio de e-mail para os relatórios.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_RELAUTH</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Servidor de e-mail necessita de Autenticação?</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">.F.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_RELFROM</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">E-mail utilizado no campo </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">FROM</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> no envio de relatórios por e-mail.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_RELPSW</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Senha da conta de e-mail para envio de relatórios.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_RELSERV</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Nome do servidor de envio de e-mail utilizado nos relatórios.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_USRREL</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Define os usuários que poderão emitir o relatório de avaliação de contratos.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" style="width:17%; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: left;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MV_VISTDOT</span></p>
+</td>
+<td valign="top" width="63%" style="width:63%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Documento Word contendo todas as macros das vistorias usadas na impressão do modelo.</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CRM-Exec_Macro_Vistoria.dot</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 13px 13px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

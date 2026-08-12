@@ -1,0 +1,167 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Pauta de Frete</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Pauta de Frete</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite o cadastro dos valores de referência do frete para tratar o conceito de Pauta de Frete.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Conforme Art.112 § 19 do RICMS/RN, a base de cálculo do ICMS deverá corresponder, no mínimo, à soma dos valores individuais de referência (pauta) do produto e do frete. Isso significa que, caso a soma do valor do produto e do frete informados seja inferior à soma de referência, o que será considerado para a base de cálculo do ICMS é a soma de referência, ou seja, a maior soma.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo da base de cálculo do ICMS é realizado baseando-se no valor de referência do produto e no valor de referência do frete.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Também são consideradas situações que tenham carga especial, redução de base de ICMS ou crédito presumido, de acordo com a PORTARIA N° 101/09-GS/SET, de 21 de dezembro de 2009.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas envolvidas no conceito de Pauta de Frete</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Deve ser preenchido o Cadastro de Pauta de Frete.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No <a href="mata410.htm" target="_top" class="weblink">Pedido de Venda</a>, deve ser informado o peso bruto do produto, campo </span><span class="f_Topicos" style="font-weight: bold;">Peso Bruto</span><span class="f_Topicos"> da área </span><span class="f_Topicos" style="font-weight: bold;">Cabeçalho</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Ainda no Pedido de Venda, deve ser informada a distância de entrega, no campo </span><span class="f_Topicos" style="font-weight: bold;">Dist. Entrega</span><span class="f_Topicos">, área Cabeçalho. Automaticamente, o sistema calcula o valor de referência do frete, de acordo com as informações do Cadastro de Pauta de Frete. O valor será armazenado no campo </span><span class="f_Topicos" style="font-weight: bold;">Frete Pauta</span><span class="f_Topicos">, na área Cabeçalho.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Verificar, através da Planilha Financeira ou da Emissão da Nota Fiscal de Saída, que o sistema considerou o maior valor para o cálculo da base de cálculo de ICMS.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Parâmetros</span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="sigafat_i.htm" target="_top" class="weblink">MV_ICPAUTA</a></span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Este parâmetro indica ao sistema se o frete, seguro e despesa devem ser incorporados à base do ICMS, podendo ser configurado com:</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">1 - Não incorpora o frete, seguro e despesa;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">2 - Incorpora o frete, seguro e despesa.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Exemplos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para os exemplos apresentados a seguir, considere esse parâmetro configurado </span><span class="f_CorpodoTexto" style="font-weight: bold;">2</span><span class="f_CorpodoTexto">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Supondo que o sistema considere o valor de referência do produto e do frete, observe:</span></td></tr></table></div><div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table align="center" width="78%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Peso bruto do pedido</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5.000,00 kg</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Distância de entrega</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">323 km</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Tarifa até 350 km</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor: R$ 28,36</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo Valor: 1 – Tonelada</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Frete de pauta</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> (5.000,00 / 1.000) x 28,36 -&gt; R$ 141,80</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do frete</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 100,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Pauta do produto</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.500,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do produto</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="middle" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Base de cálculo do ICMS</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do produto + frete</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.000,00 + 100,00 -&gt; R$ 1.100,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor de referência do produto + frete de referência</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.500,00 + 141,80 -&gt; R$ 1.641,80</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Seguindo esse exemplo, na Planilha Financeira do Pedido de Venda o sistema assume o segundo cálculo: R$ 1.641,80.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No segundo exemplo, o sistema também considera o valor do produto e do frete, verifique:</span></td></tr></table></div><div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table align="center" width="78%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Peso bruto do pedido</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5.000,00 kg</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Distância de entrega</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">323 km</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Tarifa até 350 km</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor: R$ 28,36</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo Valor: 1 – Tonelada</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Frete de pauta</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> (5.000,00 / 1.000) x 28,36 -&gt; R$ 141,80</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do frete</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 100,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Pauta do produto</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.500,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do produto</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 2.000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="middle" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Base de cálculo do ICMS</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor do produto + frete</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 2.000,00 + 100,00 -&gt; R$ 2.100,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="43%" bgcolor="#efeff8" style="width:43%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Valor de referência do produto + frete de referência</span></p>
+</td>
+<td valign="middle" width="57%" style="width:57%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.500,00 + 141,80 -&gt; R$ 1.641,80</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Neste caso, na Planilha Financeira do Pedido de Venda, o sistema assume o primeiro cálculo: R$ 2.100,00. Para a base de cálculo, o sistema considerou o valor do produto da venda + o frete, e não o valor de referência do produto e do frete, ou seja, considera o maior valor.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cadastrar a pauta de frete:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Pauta de Frete</span><span class="f_Topicos">, selecione </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">É apresentada a janela de cadastro de Pauta de Frete.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Observe, no entanto, os seguintes dados:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Tarifa: </span><span class="f_Conttopicos2">Código da tarifa da pauta de frete. Esse código é obtido da tabela do valor de referência de frete.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Dist.Entrega: </span><span class="f_Conttopicos2">Distância de entrega, em quilômetros.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Valor Frete: </span><span class="f_Conttopicos2">Valor do frete de pauta.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Tipo Valor: Determina como será calculado o frete de pauta, com as seguintes opções de preenchimento:</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2">1 – Tonelada: O valor será o resultado da multiplicação do peso bruto do pedido (convertido em tonelada) pelo valor informado no campo </span><span class="f_Conttopicos2" style="font-weight: bold;">Valor Frete</span><span class="f_Conttopicos2">.</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">2 – Peso: O valor do frete de pauta será o resultado da multiplicação do peso bruto do pedido pelo valor informado no campo </span><span class="f_Conttopicos2" style="font-weight: bold;">Valor Frete</span><span class="f_Conttopicos2">.</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">3 – Valor Fixo: Corresponde ao valor do frete de pauta informado no campo </span><span class="f_Conttopicos2" style="font-weight: bold;">Valor Frete</span><span class="f_Conttopicos2">, independente do peso bruto do pedido.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 62px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">ICM Red/Pres: Campo que define se o valor do frete de pauta é utilizado para situação de operações com ICMS Reduzido ou Crédito Presumido. Quando preenchido com Sim, o sistema busca a informação correspondente no TES.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 62px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Perc ICMS: Valor de redução da base do ICMS. Deve ser o mesmo informado no TES da operação, pois assim será identificada a situação.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 62px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Carga Esp?: Campo que indica se trata de carga especial, que pode ocorrer quando há crédito presumido. Essa informação é confrontada quando for utilizado um TES com crédito presumido e um produto com o campo carga especial igual a </span><span class="f_Topicos" style="font-weight: bold;">Sim</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

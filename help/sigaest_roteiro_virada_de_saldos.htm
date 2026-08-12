@@ -1,0 +1,71 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Roteiro para realização da virada de saldos no estoque</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Roteiro para a realização da virada de saldos no estoque</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">1º. Passo - Verifique o conteúdo do parâmetro <a href="sigaest_u.htm" class="weblink">MV_ULMES</a> .</span></p>
+<p class="p_Subtitulo2"><span class="f_CorpodoTexto">Verifique o conteúdo do parâmetro <a href="sigaest_u.htm" class="weblink">MV_ULMES</a> que informa a data do último fechamento de estoque realizado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse parâmetro bloqueia a inclusão de movimentos nas tabelas </span><span class="f_CorpodoTexto" style="font-weight: bold;">SD1 – Itens do documento de entrada</span><span class="f_CorpodoTexto">, </span><span class="f_CorpodoTexto" style="font-weight: bold;">SD2 – Itens do documento de saída</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">SD3 – Movimentos internos</span><span class="f_CorpodoTexto"> com datas iguais ou anteriores à data gravada em seu conteúdo. </span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto"><a href="sigaest_u.htm" class="weblink">MV_ULMES</a> = 20070101</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Nesse exemplo, o último fechamento de estoque foi efetuado na data de 01/01/2007. Dessa forma, o Sistema não permite que sejam realizadas movimentações no estoque com data igual, ou anterior à 01/01/2007.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Veja também o tópico <a href="sigaest_parametros.htm">Parâmetros</a>.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">2º. Passo - Recálculo Custo de Entrada das mercadorias (verificar a necessidade)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Verifique a necessidade de executar a rotina Custo de Entrada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina tem a finalidade de recalcular o custo de entrada das mercadorias registradas no recebimento de materiais. Execute-a sempre que algum parâmetro influencie na alteração do custo do produto. Como por exemplo, a alteração do TES, alíquotas, cálculo de tributos, crédito de impostos etc.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cadastro de TES (Tipos de Entrada e Saída) é responsável pela correta classificação dos documentos fiscais de entrada e saída registrados no Sistema. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Assim, se durante o período de fechamento do estoque ocorrer alguma alteração no cadastro de TES, efetue o processamento de cálculo da rotina <a href="mata190.htm" target="_top" class="weblink">Custo de Entrada</a>. Caso contrário, não é necessária a execução desse passo.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">3º. Passo - Inventário dos Produtos (verificar necessidade)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A forma adequada de corrigir diferenças nos saldos em estoque é por meio do inventário. Nessa forma de controle, é utilizada uma recontagem física de materiais, confrontando os resultados com os saldos fornecidos pelo Sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando existir a necessidade de efetuar o ajuste de inventário, deve-se digitar o valor da contagem que é divergente no<a href="mata270.htm" target="_top" class="weblink"> Inventário</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Invent. em</span><span class="f_CorpodoTexto"> armazena a data de digitação do inventário, utilizada nas rotinas <a href="mata340.htm" target="_top" class="weblink">Acerto de Inventário </a>e Cálculo do Custo Médio.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em seguida, para efetuar o ajuste do saldo em estoque, execute a rotina Acerto de Inventário.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para o devido acerto de inventário, a data de seleção solicitada nos parâmetros da rotina, é sempre a mesma que a informada na digitação do inventário.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">4º. Passo - Execute a rotina Saldo Atual (verificar necessidade)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A rotina <a href="mata300.htm" target="_top" class="weblink">Saldo Atual</a> tem o objetivo principal de calcular e fornecer a posição do estoque mediante os movimentos do Sistema (notas fiscais de entrada e saída e movimentos internos no estoque).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cada item do estoque, o Sistema recalcula, em quantidade e valor, os saldos em estoque e os saldos iniciais.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">5º. Passo - Recálculo do Custo Médio (procedimento obrigatório)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O objetivo da rotina <a href="mata330.htm" target="_top" class="weblink">Custo Médio</a> é efetuar recálculo do custo médio ou contábil a cada valorização dos estoques dos produtos, com base nas novas entradas de matérias-primas somadas aos saldos existentes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para tanto, execute a rotina Custo Médio, que permite recalcular o custo médio dos itens movimentados no estoque, em que a data limite final solicitada na configuração dos parâmetros é a mesma data da digitação do inventário ou a data utilizada no parâmetro da rotina Acerto de Inventário. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O custo médio pode ser recalculado de três formas diferentes:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Sequencial – na ordem em que os movimentos aconteceram.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Diária – pelos movimentos de cada dia.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Mensal – pelos movimentos do mês.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No reprocessamento do custo médio, são eliminados todos os lançamentos contábeis já realizados e gerados novamente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No custo diário/mensal, o Sistema considera primeiro as entradas (compras) e depois as saídas do período.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">6º. Passo - Procedimento de conferência dos resultados</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Antes de efetivar o fechamento do estoque no período e executar a Virada dos Saldos, é necessário emitir todos os relatórios de conferência do estoque, que possibilitam analisar a posição de estoque, verificar a movimentação diária dos produtos por meio do kardex, visualizar por tipo de material todas as entradas e saídas do estoque, entre outros.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo: Impressão do relatório de posição de estoque.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">7º. Passo - Execute a rotina Virada dos Saldos (procedimento obrigatório)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar o fechamento do estoque no final do período, execute a rotina <a href="mata280.htm" target="_top" class="weblink">Virada dos Saldos</a>. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina faz com que os saldos finais, calculados pela rotina Recálculo do Custo Médio, sejam transferidos como saldo inicial da data informada no parâmetro </span><span class="f_CorpodoTexto" style="font-weight: bold;">Data-base para executar o fechamento</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao realizar a Virada dos Saldos, o Sistema atualiza os registros do arquivo </span><span class="f_CorpodoTexto" style="font-weight: bold;">SB9 – Saldos Iniciais</span><span class="f_CorpodoTexto">, que compõem os saldos iniciais do próximo período, com o saldo final obtido no Recálculo do Custo Médio.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Além disso, atualiza o parâmetro <a href="sigaest_u.htm" class="weblink">MV_ULMES</a> com a data informada para fechamento. Assim, não permitirá que sejam efetuadas movimentações no estoque com data menor ou igual à data do fechamento.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:81px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">É recomendável guardar uma cópia de segurança da base e do dicionário de dados (arquivos SXs), antes de iniciar o processo de fechamento do estoque.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">A data-base para o fechamento, solicitada no parâmetro da rotina, é a mesma do inventário e do custo médio gravado no parâmetro <a href="sigaest_u.htm" class="weblink">MV_ULMES</a>.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela" style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';"></span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Relatório Saldo a Distribuir</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Sempre se executa o relatório </span><span class="f_CorpodoTexto" style="font-weight: bold;">Saldo a Distribuir</span><span class="f_CorpodoTexto"> nessa rotina para verificar se na base de dados existe saldo pendente de distribuição. Para que não seja executado, o parâmetro <a href="sigaest_a.htm">MV_A280SDA</a> deve ser configurado com o conteúdo F (False).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este relatório somente verifica o saldo pendente de distribuição dentro do período de fechamento de estoque.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Reavaliação do Custo Médio</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Reavaliação do Custo Médio</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem a finalidade de reavaliar o custo de fechamento de estoque baseado no custo unitário fixo do produto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para utilização deste processo, é necessário verificar se o ramo de atividade/legislação permite a execução. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Antes do processamento do <a href="mata330.htm" target="_blank" class="weblink">Recálculo do Custo Médio</a>, certifique-se que a Reavaliação do Custo Médio já foi executada.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de Cálculo- Reavaliação CM</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">QTDE</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">UNITÁRIO</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C.MOVIMENTO</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">QTDE. TOTAL</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CUSTO TOTAL</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CUSTO MÈDIO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Saldo Inicial</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Documento de Entrada</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20,00</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2000,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">200,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3000,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mov. Interno Requisição</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">150,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">190,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2850,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mov. Interno Requisição</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">150,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">180,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2700,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; height:18px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Documento Saída</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">300,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">160,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; height:18px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2400,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; height:18px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Reavaliação de Custos</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">800,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">160,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">3200,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; height:26px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">20,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="146" bgcolor="#efeff8" style="width:146px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SALDO FINAL</span></p>
+</td>
+<td valign="top" width="70" bgcolor="#efeff8" style="width:70px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">160,00</span></p>
+</td>
+<td valign="top" width="85" bgcolor="#efeff8" style="width:85px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#efeff8" style="width:96px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3200,00</span></p>
+</td>
+<td valign="top" width="67" bgcolor="#efeff8" style="width:67px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">160,00</span></p>
+</td>
+<td valign="top" width="74" bgcolor="#efeff8" style="width:74px; height:26px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3200,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; height:26px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste exemplo, o movimento da reavaliação de custos foi valorizado em R$ 800,00 para que o saldo final fosse ajustado.</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><span class="f_CorpodoTexto" style="font-weight: bold;">$ 2400,00/160 Peças = Custo Médio de $15,00</span></p>
+<p class="p_CorpodoTexto" style="text-align: center;"><span class="f_CorpodoTexto" style="font-weight: bold;">$ 3200,00/160 Peças = Custo Médio de $20,00</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Rotinas Prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="mata010_produtos.htm" target="_top" class="weblink">Produtos</a> / <a href="mata220_informar_lote.htm" target="_top" class="weblink">Saldos Iniciais</a> / <a href="mata020_fornecedores.htm" target="_top" class="weblink">Fornecedores/</a> <a href="mata080_tipos_entrada_saida.htm" class="weblink">Tipos de Entrada e Saída/</a> <a href="mata103_documento_entrada_bra.htm" class="weblink">Documento de Entrada/</a> <a href="mata230_tipo_de_movimentacao.htm" target="_top" class="weblink">Tipos de Movimentação/</a> <a href="mata240_internos.htm" target="_top" class="weblink">Internos/</a> <a href="mata030_clientes.htm" target="_top" class="weblink">Clientes/</a> <a href="mata360_condicao_de_pgto.htm" target="_top" class="weblink">Condição de Pagamento/</a> <a href="mata410_tabelas.htm" target="_top" class="weblink">Pedidos de Vendas/</a> <a href="mata460a_documento_saida.htm" class="weblink">Documento de Saída</a></span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para efetuar a reavaliação do custo médio:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em "Reavaliação CM", clique em "Incluir".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os campos de acordo com o help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="matr900.htm" target="_top" class="weblink">Kardex</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata330.htm" target="_top" class="weblink">Recálculo do Custo Médio</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

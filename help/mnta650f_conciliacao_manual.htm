@@ -1,0 +1,45 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Conciliação Manual</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Conciliação Manual</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A rotina Conciliação Manual permite comparar os abastecimentos realizados nos postos que não são conveniados, com as notas fiscais referentes aos abastecimentos efetuados durante a viagem. O valor informado na tela dos parâmetros, será cruzado com o valor total dos abastecimentos que serão conciliados. Esta rotina é utilizada em situações, em que devido à necessidade, o motorista se obrigue a abastecer em postos que não sejam conveniados, ou nos casos em que a empresa não mantenha convênio com os postos. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nela serão apresentadas as informações por meio de uma tela de parâmetros em que devem ser informados os campos de/até data, código do posto, loja, CNPJ, quantidade de litros, valor total, quantidade de notas fiscais, todas as filiais. Após confirmação dos parâmetros, o Sistema apresenta as informações dos abastecimentos com o número da nota fiscal, valor abastecido, valor unitário, valor negociado, litros, placa, data do abastecimento, hora do abastecimento, quilometragem.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">MV_NGMNTFI</span><span class="f_FontedaTabela">: Este parâmetro indica integração do </span><span class="f_FontedaTabela" style="font-weight: bold;">Manutanção de ativos e Gestão de Frotas (SIGAMNT) </span><span class="f_FontedaTabela">com </span><span class="f_FontedaTabela" style="font-weight: bold;">Financeiro (SIGAFIN)</span><span class="f_FontedaTabela">. Se este parâmetro estiver habilitado será aberto uma pergunta para ser informado o código do produto no qual será gerado o pedido de compra (</span><span class="f_FontedaTabela" style="font-weight: bold;">Produto do Pedido?</span><span class="f_FontedaTabela">). Este pedido de compra é gerado para que se tenha o controle do pedido com a nota fiscal de entrada. Informe o conteúdo do parâmetro: </span><span class="f_FontedaTabela" style="font-weight: bold;">S</span><span class="f_FontedaTabela"> (Sim) e </span><span class="f_FontedaTabela" style="font-weight: bold;">N</span><span class="f_FontedaTabela">”(Não).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">MV_NGTOLVL</span><span class="f_FontedaTabela">: Este parâmetro indica o valor de tolerância para o fechamento da Nota Fiscal, ou seja, se houver alguma diferença entre o valor da nota e o que foi calculado no Sistema, aplicando a tolerância se estiver dentro do que é permitida, a conciliação será concluída com sucesso sem apresentar inconsistência. O valor default do parâmetro é 0.10. </span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Informado no parâmetro: 578,37</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Calculado: 575,50</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">MV_NGTOTVL = 1.00</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Informado +1 = 579,37</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -1 = 577,37</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o valor calculado que é 575,50 estiver entre o intervalo de 577,37 a 579,37 vai deixar conciliar com a aplicação da tolerância.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para incluir uma conciliação manual:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de parâmetros da Conciliação Manual, preencha os campos conforme orientação do help de pergunta.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Confira os dados e confirme a operação no botão "Ok".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta a tela de conciliação de notas fiscais manuais.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Selecione as notas e confirme a operação no botão " Conciliar".</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

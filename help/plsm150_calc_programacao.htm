@@ -1,0 +1,84 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Cálc. Programação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Cálc. Programação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem por objetivo gerar uma programação de cálculo de comissão, com base nas regras de cálculo, para cada beneficiário comercializado, conforme a venda efetuada por vendedor; Ou seja, trata-se de uma previsão, em que o sistema calcula a comissão a ser paga aos vendedores e/ou equipe de vendas, referente a uma determinada venda.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As regras para o cálculo das comissões são definidas por operadora nas rotinas <a href="mata040.htm" target="_top" class="weblink">Vendedores</a>, <a href="plsa903.htm" target="_top" class="weblink">Equipes de Venda</a>, <a href="plsa907.htm" target="_top" class="weblink">Metas de Venda</a> e <a href="plsa904.htm" target="_top" class="weblink">Regras Vendedor</a>. Ao definir o cálculo da programação, o sistema grava um histórico com as regras identificadas para cada beneficiário comercializado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo das comissões será realizado pela rotina <a href="plsm151.htm" target="_top" class="weblink">Calc. Comissão</a> e a pagamento das comissões é gerado pela rotina <a href="plsm152.htm" target="_top" class="weblink">Ger. Pgto. Comis.</a></span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para gerar o cálculo da programação é necessário parametrizar as informações por operadora, empresa, mês e ano base considerados no cálculo, contratos, vendedores e/ou equipes, sinistralidade, etc.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de uma programação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Grupo Empresa</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Usuário</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Qtd/Parcela De</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Qtd/Parcela Até</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Comissão</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100 %</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Qtd/Parcela De</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Qtd/Parcela Até</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="158" bgcolor="#efeff8" style="width:158px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% Comissão</span></p>
+</td>
+<td valign="top" width="123" style="width:123px; height:25px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">30 %</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Rotinas Prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="plsa010.htm" target="_top" class="weblink">Operadora de Saúde</a>/ <a href="plsa660.htm" target="_top" class="weblink">Grupo/Empresa</a>/ <a href="mata040.htm" target="_top" class="weblink">Vendedores</a>/ <a href="plsa903.htm" target="_top" class="weblink">Equipes de Venda</a></span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para gerar o cálculo de programação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Cálculo de Programação</span><span class="f_Topicos"> clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Preencha-os conforme orientações do </span><span class="f_Topicos" style="font-style: italic;">help</span><span class="f_Topicos"> de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Veja a definição dos seguintes parâmetros:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Mês Base Movimento? </span><span class="f_Conttopicos2">Indica o mês base para cálculo da programação</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Ano Base Movimento? </span><span class="f_Conttopicos2">Indica o ano base para cálculo da programação</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Processamento? </span><span class="f_Conttopicos2">Indica o tipo de processamento realizado, sendo: </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2" style="font-weight: bold;">Novo cálculo</span><span class="f_Conttopicos2"> - Para que seja efetuado o cálculo da programação;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2" style="font-weight: bold;">Desfazer cálculo </span><span class="f_Conttopicos2">- Para cancelamento de um cálculo já efetuado;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2" style="font-weight: bold;">Reprocessa</span><span class="f_Conttopicos2"> - Para que o cálculo seja reprocessado.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Mês Sinistralidade? </span><span class="f_Conttopicos2">Indica o mês que será considerado a sinistralidade.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">% Sinistralidade? </span><span class="f_Conttopicos2">Indica meta de sinistralidade, caso a operadora utilize este conceito, para que o percentual de comissão seja aplicado</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Inclusão De?</span><span class="f_Topicos2"> </span><span class="f_Conttopicos2">Informe a data de inclusão das vendas realizadas.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2" style="font-weight: bold;">Inclusão Até? </span><span class="f_Conttopicos2">Informe a data final de inclusão das vendas realizadas</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Confirme novamente a geração do cálculo.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema realiza os cálculos das programações, conforme parametrizado, para visualizar as informações geradas consulte a rotina <a href="plsa908.htm" target="_top" class="weblink">Cons. Programação</a>.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

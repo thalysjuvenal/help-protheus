@@ -1,0 +1,79 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Ativando o Workflow</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Ativando o Workflow</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Como o Workflow é uma ferramenta embutida dentro do Microsiga Protheus, bastam algumas configurações no "</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">appserver.ini"</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> para ativá-lo. Inicialmente, devemos colocar na seção ONSTART deste arquivo de configurações a função WFONSTART, para iniciar o agendamento das funções para o Workflow.</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Esta função inicia um </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Job</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> que fica verificando se existem agendamentos a serem executados.</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Acrescente no</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;"> "appserver.ini"</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> as seguintes linhas:</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">[ONSTART]</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">jobs=SchedulerWF</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">[SchedulerWF]</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Main=WFONSTART</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Environment=</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #515151;"> EnvTop11</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">  </span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">  </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">&lt;- Coloque aqui o seu Environment</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> (ambiente).</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">nParms=4</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">parm1=</span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #515151;">01</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> &lt;- Coloque aqui o código da empresa onde será iniciado o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">job</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">parm2=</span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #515151;">01</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> &lt;- Coloque aqui o código da filial onde será iniciado o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">job</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">parm3=</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;"> </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #515151;">EnvTop11</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">  </span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">  </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">&lt;- Coloque aqui o seu Environment</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> (ambiente).</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">parm4=</span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #515151;">T &lt;- </span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Indica se inicia ou não os processos parados automaticamente. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Dica: Deixe como T e não como F.</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">As linhas acima indicam que sempre que o servidor do Microsiga Protheus® for iniciado, ele irá executar as funções contidas em cada job. Você poderá iniciar várias funções ao mesmo tempo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Crie no diretório system um arquivo chamado </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">scheduler.wf</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">. Este arquivo deverá conter a seguinte estrutura: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">aa,bb,env,T,mod</span></td></tr></table></div><p class="p_Conttopicos"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">onde:</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">aa</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> = Indica o código da empresa onde será iniciado o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">job</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">bb</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> = Indica o código da filial onde será iniciado o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">job</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">env</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> = nome do </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">environment</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> (ambiente) onde será iniciado o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">job</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">T</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> = Indica se inicia ou não os processos parados automaticamente. </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Dica: Deixe como T e não como F.</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">mod</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> = Sigla do módulo do qual o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Scheduler</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> irá pegar uma licença, caso exista. Por padrão, ele procura por uma licença do Faturamento.</span></p>
+<p style="text-align: justify; margin: 15px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo1:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">01,01,EnvTopP11,T,PCP</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Caso seja necessário iniciar o agendamento para mais de uma empresa/filial, crie duas ou mais seções de schedule de acordo com o número de empresas cadastradas no sistema como no exemplo:</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">[ONSTART] </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">jobs=SchedWF,SchedWF2</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">&nbsp;</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">[SchedWF]</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Main=WFONSTART</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Environment=EnvTop11</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">nParms=4</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm1=01</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm2=01 </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm3=EnvTop11 </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm4=T</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;"> </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">[SchedWF2]</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Main=WFONSTART</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">Environment=EnvTop11</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">nParms=4</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm1=01</span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm2=02 </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm3=EnvTop11 </span></p>
+<p class="p_Topicos2"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">parm4=T </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Pare e reinicie o serviço do Workflow para as alterações acima terem efeito.</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Faça o agendamento da função WFRETURN (empresa, filial) para que o Workflow possa responder aos e-mails. Para saber como fazer o agendamento, consulte o </span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #515151;">help</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> do configurador. Todo processo do Workflow deve ser agendado como Processos Especiais. </span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo:</span></p>
+<p style="text-align: justify; margin: 11px 0px 0px 56px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">WFReturn("01", "01")</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">O Agendamento , iniciado pela função WFOnStart , requisita uma licença do Microsiga Protheus® caso esteja disponível. Os processos agendados também necessitarão de uma licença por processo, a qual é liberada após a finalização do processo</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

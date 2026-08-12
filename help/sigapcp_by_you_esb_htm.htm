@@ -1,0 +1,177 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>By You ESB</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">ByYou ESB</span></p>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. A versão ESB deve ser igual ou superior à 12.2. Disponível para Download no Portal do Cliente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Configure a licença do ByYou ESB conforme explicado no Guia de Instalação existente no pacote de instalação do ByYouESB (pasta docs-esb localizada dentro do diretório de instalação do ESB).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Para configurar os diagramas do ESB é necessário baixar o TOTVS Developer Studio versão 11 (TDS), também disponível para Download no Portal do Cliente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Instale o plugin que adiciona a perspectiva TOTVS ESB ao TDS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Copie os arquivos com os diagramas de integração, localizados na mídia de instalação do APS, na pasta Integrator/APS-ESB12. Caso necessário consultar o arquivo “TOTVS ESB - Manual de Importacão e Exportação de Diagramas.pdf” disponível ou na instalação do TDS ou na instação do ESB ou no site https://www.byyou.com</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6. Altere os diagramas de integração, contemplando as parametrizações do EAI (servidor e porta) e dos WebServices Protheus (endereço do WebService):</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.1. Para cada filial será necessário replicar um diagrama de ordem de compra e 1 diagrama de ordem de</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">produção:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Obs: É obrigatório a criação do usuário sysprogress no EMS Datasul. O parâmetro Host: deve ser configurado informando o servidor e porta Broker SQL) em que o serviço do EAI está rodando. A mesma configuração deverá ser feita no último componente do diagrama (Datasul Sender).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.3. Os componentes Transformers já vem parametrizados e a princípio não precisam de alteração. Devem estar configurados da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Name: TransformerOC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Transformation Type: XSL</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"> File Name será informado com o caminho onde está localizado o .xsl do transformer.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.4. Os componentes Eachs já vem parametrizados e a princípio não precisam de alteração.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para Ordens de produção o Node Path será parametrizado com: ListaOPs/PUTPRODUCTIONORDER e para operações com: ListaOperacoes/PUTPOOPERATIONS.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.5. Para cada Filial existente no Microsiga Protheus, deveremos configurar um componente When</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O identificador SITE será o responsável para fazer a tratativa. E deverá ser configurado da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Name: SITEOC1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Identifier value: 01</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Operation: Equals (=)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Data Type: String</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Case Insensitive: marcado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Name: SITEOC2</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Identifier value: 02</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Operation: Equals (=)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Data Type: String</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Case Insensitive: marcado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Lembrando que esse é um exemplo no caso de duas filiais, se houver a necessidade de outras filiais, deverá ser criado 1 identifier para cada filial, onde o identifier value irá ser parametrizado com o código da filial desejada – no exemplo acima, filial 01 e filial 02.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.6. O componente WS Sender (nesse caso será apresentado o componente WSOCSender) é o responsável por enviar a &nbsp;mensagem para o WebService interno (configurado em outro diagrama do ESB). Esse WS interno irá reenviar a mensagem para o WebService Protheus responsável pelo serviço de implantação do registro no Microsiga Protheus. Os componentes WS Sender já vem parametrizados e a princípio não precisam de alteração. Devem estar configurados da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Name: WSEMSOCSender</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Error Interval: 10</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tries: 3</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Persist: Marcado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">WSDL Type: URL</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">WSDL Path: http://localhost:8182/ws/integrator/wsd|11/literal|rpc?wsdl &nbsp; &nbsp; &nbsp; &nbsp; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Operation: sendMessagesSync</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="191" bgcolor="#ebf0ff" style="width:191px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Name</span></p>
+</td>
+<td valign="middle" width="230" bgcolor="#ebf0ff" style="width:230px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Data Type</span></p>
+</td>
+<td valign="middle" width="327" bgcolor="#ebf0ff" style="width:327px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Value</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="191" style="width:191px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">msg</span></p>
+</td>
+<td valign="middle" width="230" style="width:230px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">IntegratorMessage</span></p>
+</td>
+<td valign="middle" width="327" style="width:327px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">#</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="191" style="width:191px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">rec</span></p>
+</td>
+<td valign="top" width="230" style="width:230px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Text</span></p>
+</td>
+<td valign="top" width="327" style="width:327px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">WSEMSOC</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Return Type: Original Message</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É importante observar que o número da porta em WSDL Path será o número da porta parametrizado nos properties do ByYou ESB na opção HTTP Server: Port 8182</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Outra observação importante é que o valor do parâmetro name do objeto </span><span class="f_CorpodoTexto" style="font-weight: bold;">rec</span><span class="f_CorpodoTexto"> deverá ser exatamente igual ao nome do diagrama responsável pelo envio das informações ao Microsiga Protheus, neste caso o WSEMSOC.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.7. Nos componentes </span><span class="f_CorpodoTexto" style="font-weight: bold;">WS Sender</span><span class="f_CorpodoTexto"> deve ser informando o WSDL Path, que indica o caminho do WebService responsável pelo serviço desejado (nesse caso o serviço de ordens de compra : http://vmint237.sp01.local:8010/ws/MTPURCHASESREQUEST.apw?WSDL).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.8. Os componentes </span><span class="f_CorpodoTexto" style="font-weight: bold;">WS Sync Sender</span><span class="f_CorpodoTexto"> já vem parametrizados e a princípio não precisam de alteração. Devem estar configurados da seguinte forma:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Name: WSSyncSender112</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Error Interval: 5</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tries: 3</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.9. Os componentes </span><span class="f_CorpodoTexto" style="font-weight: bold;">On Error</span><span class="f_CorpodoTexto"> já vem parametrizados e a princípio não precisam de alteração.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.10. Utilize as ferramentas e logs do ESB para verificar eventuais erros na configuração e execução:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Log do ESB: disponível na pasta em que o ESB está instalado (exemplo: C:\Totvs\ESB\data\esb.log) e que pode ser visualizado através do link &lt;host&gt;/log/webtail.jsp na versão 12.2.3 do ESB (ex: moitas:8085/log/webtail.jsp)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Logs dos Diagramas: os diagramas possuem alguns logs para verificar como as mensagens estão vindo do APS e retornando do Microsiga Protheus (C:\Totvs\ESB\output\aps);</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">• Monitor ESB: disponível no servidor em que o ESB está instalado através do link &lt;host&gt;/monitor/monitor.jsf (exemplo: http://moitas:8085/monitor/monitor.jsf)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6.11. Lista dos erros mais comuns no By You ESB:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="72" bgcolor="#ebf0ff" style="width:72px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Erro</span></p>
+</td>
+<td valign="middle" width="223" bgcolor="#ebf0ff" style="width:223px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Mensagem</span></p>
+</td>
+<td valign="middle" width="391" bgcolor="#ebf0ff" style="width:391px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Solução</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="72" style="width:72px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="223" style="width:223px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">java.io.FileNotFoundException:</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">'integrator.certs' not found in</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">classpa</span></p>
+</td>
+<td valign="top" width="391" style="width:391px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Verifique se o certificado está presente no diretório raiz</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">do produto ByYou ESB. Caso não esteja, solicite-o.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="72" style="width:72px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="223" style="width:223px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">[Bootstrap] Arquivo de</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Configuração não encontrado.</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">(C:\ByYou\ESB\totvsesbconfig.</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">xml)</span></p>
+</td>
+<td valign="top" width="391" style="width:391px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Verifique se no diretório raiz do produto ByYou ESB</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">consta o arquivo de diagramas do produto, chamado de</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">totvsesb-config.xml.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="72" style="width:72px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="223" style="width:223px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Exitting application</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">java.lang.Exception: Number of</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Integrations exceeded limit.</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Allowed: 0 - Found: 2</span></p>
+</td>
+<td valign="top" width="391" style="width:391px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Essa mensagem indica que o número de integrações</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">contratado foi ultrapassado. Deve ser solicitado um novo</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">certificado ou revisados os diagramas, fazendo um</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">saneamento deles.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="72" style="width:72px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="top" width="223" style="width:223px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Proxy configurations not found</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">on integrator-config.xml!</span></p>
+</td>
+<td valign="top" width="391" style="width:391px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">As propriedades não foram configuradas no produto</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">ByYou ESB. Acesse o produto, clique em Config – Edit</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">Properties e insira as informações necessárias, de acordo</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">com seu ambiente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="72" style="width:72px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+</td>
+<td valign="middle" width="223" style="width:223px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">[LS Error -20] Excedeu numero</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">de licencas..</span></p>
+</td>
+<td valign="middle" width="391" style="width:391px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">A licença do ESB está inválida. Entre em contato com o</span></p>
+<p class="p_CorpodoTexto" style="text-align: left; margin: 0px 0px 0px 38px;"><span class="f_CorpodoTexto">suporte ESB para obter uma licença válida</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

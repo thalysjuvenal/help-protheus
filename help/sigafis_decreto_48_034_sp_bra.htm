@@ -1,0 +1,31 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Decreto 48.034 -SP</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Decreto 48.034 de 19 de Agosto 2003 de São Paulo</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O ambiente Livros Fiscais atende ao Decreto 48.034 de 19 de Agosto de 2003 do Estado de São Paulo. Esse decreto estabelece que fica isento o ICMS e o valor que seria cobrado na operação, deverá ser descontado do total da nota fiscal, nas seguintes operações:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Operações e prestações internas com órgãos da Administração Pública Estadual Direta e suas Fundações e Autarquias;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Saída com destino ao Estado de Roraima de insumos agropecuários para contribuintes abrangidos pelo Projeto Integrado de Exploração Agropecuária e Agroindustrial.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O objetivo deste tratamento é efetuar o cálculo do desconto do valor do ICMS que seria cobrado na operação se não houvesse a isenção.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos para implementação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que este tratamento seja efetuado, é necessário efetuar os seguintes procedimentos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No Cadastro de Tipos de Entrada e Saída (TES), observar o preenchimento do campo "Agrega Valor" (F4_AGREG), indicando ao sistema como será tratado o valor do item, no valor total do documento. Para esse tratamento, deve ser selecionada a opção "D" (deduz o valor do ICMS do valor da duplicata).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Nos itens de venda da Nota Fiscal, observar o preenchimento do campo &nbsp;"Desc. ICMS" (D2_DESCICM), que trata o desconto no valor do ICMS de acordo com o Decreto 48.034.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Para que seja possível ao sistema efetuar o cálculo no faturamento e gravar esse valor para posterior utilização na impressão da nota fiscal, é necessário utilizar o campo "Desc. ICMS" (D2_DESCICM) e configurar o TES de acordo com a indicação acima. Com essa configuração do TES, o valor do ICMS que seria cobrado na operação, será deduzido da duplicata, e o campo D2_DESCICM será gravado automaticamente com o valor da dedução calculada.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Em um faturamento de R$ 1.000,00 para um órgão público de São Paulo, o valor do ICMS (isento, conforme o decreto) seria de R$ 180,00. Portanto, o total da nota fiscal e duplicatas ficarão com o valor de R$ 820,00.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

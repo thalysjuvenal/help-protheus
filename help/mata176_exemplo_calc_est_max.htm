@@ -1,0 +1,77 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Exemplo - Cálculo Estoque Máximo</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Exemplo do Cálculo do Estoque Máximo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Configurando os parâmetros, conforme exemplo abaixo, o resultado será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Data-base: 03/05/2007</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Produto de:" LIVRO ABC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Produto até:" LIVRO ABC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Grupo de:" (deixar em branco)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Grupo até:" ZZ</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Período de vendas:" 2</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Tipo de período:" Meses</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"% estoque máximo:" 70</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"% ponto de pedido:" 30</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Filial de:" (deixar em branco)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Filial até:" ZZ</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">"Produto sem movimentação:" Sim"</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este parâmetro deve ser utilizado para listar ou não, os produtos que não tiveram movimentação no período de venda selecionado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Produto</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Vendas Fev/2007</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Vendas &nbsp;Jan/2007</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Média </span></p>
+<p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">de Vendas</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Estoque Máximo Calculado</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Ponto de Pedido Calculado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">LIVRO ABC</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">100</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">50</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">75</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">75 * 70% </span></p>
+<p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">-&gt; 53</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">53 * 30%</span></p>
+<p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">-&gt; 15</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="margin: 0px 0px 0px 57px;">&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estoque Máximo calculado: 75 * 70 / 100 = 52,5 &gt;&gt; 53</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ponto de Pedido calculado: 53 * 30 / 100 = 15,9 &gt;&gt;15</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

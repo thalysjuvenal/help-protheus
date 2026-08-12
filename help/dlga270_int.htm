@@ -1,0 +1,40 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Código Cliente x Código Operador Logístico</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Código Cliente,Código Cliente x Código Operador Logístico,Código Operador Logístico" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Código Cliente x Código Operador Logístico</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando se utiliza os ambientes de Distribuição e Logística em modo de "Operador Logístico" todo cadastramento de Clientes deverá ser submetido a aprovação da Filial do Operador Logístico.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Através do cadastro de Cliente, um usuário logado em uma filial diferente da Filial do Operador Logístico, efetua o cadastro de um cliente.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O cadastro efetuado é registrado no arquivo de "Código Cliente x Operador Logístico", e só poderá ser utilizado depois de aprovado pelo Operador Logístico.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O operador logístico pode inclusive alterar o código digitado, sugerindo um novo código para impedir que existam códigos repetidos entre as diversas filiais do Sistema. Com este cadastro evita-se que existam vários cadastros repetidos para o mesmo cliente na base de dados.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina só poderá ser acessada quando o Sistema estiver com a seguinte parametrização:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"><a href="dlga270_parametros_da_rotina.htm">MV_INTDL</a></span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">A "Integração com os ambientes de Distribuição &amp; Logística" deve estar ativada.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"><a href="dlga270_parametros_da_rotina.htm">MV_APDLOPE</a></span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">A utilização dos ambientes de Distribuição &amp; Logística em modo de "Operador Logístico" deve estar ativada.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"><a href="dlga270_parametros_da_rotina.htm">MV_APDLFOP</a></span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">A filial em uso deve ser a mesma da definida no parâmetro de "Filial do operador Logístico".</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A inclusão de um Código de Operador Logístico é efetuada por meio da rotina de cadastramento de Clientes quando o parâmetro de Operador Logístico estiver ativado. Assim esta rotina permite somente a alteração e visualização.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para alterar um código cliente x código do operador logístico:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em "Código Cliente x Código Operador Logístico", posicione o cursor no registro desejado e selecione a opção "Alterar".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta a tela para alteração.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Altere os dados desejados conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para consultar o cadastro de clientes veja o tópico "<a href="finc010.htm" target="_top" class="weblink">Posição Cliente</a>".</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

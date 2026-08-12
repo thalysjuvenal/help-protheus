@@ -1,0 +1,45 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>02 - Importação de Variáveis - Brasil</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">02 - Importação de Variáveis</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este parâmetro contempla a importação de valores de diversos arquivos, tais como <a href="javascript:void(0);" onclick="return hmshowPopup(event, popid_609477170X, true);" class="popuplink">PIS</a> Empresa, Farmácia dentre outros. Para tanto, basta configurar o leiaute do arquivo a ser importado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Cada leiaute terá um Código, Descrição, Alias do arquivo destino e Condição de gravação do registro.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O </span><span class="f_CorpodoTexto" style="font-weight: bold;">Alias do arquivo destino</span><span class="f_CorpodoTexto"> poderá ser escolhido entre </span><span class="f_CorpodoTexto" style="font-weight: bold;">SRC</span><span class="f_CorpodoTexto"> (Lançamentos mensais), </span><span class="f_CorpodoTexto" style="font-weight: bold;">SRI</span><span class="f_CorpodoTexto"> (13º salário) e </span><span class="f_CorpodoTexto" style="font-weight: bold;">SR1</span><span class="f_CorpodoTexto"> (Lançamento de valores extras).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A </span><span class="f_CorpodoTexto" style="font-weight: bold;">Condição de Gravação do registro</span><span class="f_CorpodoTexto"> servirá para identificação (filtro), dos registros do arquivo texto que deverão ser lidos. A condição deverá ter um retorno lógico.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">No arquivo do PIS, conforme leiaute da Caixa, a posição </span><span class="f_ExemploTexto" style="font-weight: bold;">1</span><span class="f_ExemploTexto"> identifica o tipo do registro, sendo que o tipo </span><span class="f_ExemploTexto" style="font-weight: bold;">3</span><span class="f_ExemploTexto"> refere-se aos trabalhadores e na posição 124 do registro 3 indica a situação de pagamento do trabalhador sendo </span><span class="f_ExemploTexto" style="font-weight: bold;">P</span><span class="f_ExemploTexto"> = Pagar, </span><span class="f_ExemploTexto" style="font-weight: bold;">N</span><span class="f_ExemploTexto">= Não Pagar e </span><span class="f_ExemploTexto" style="font-weight: bold;">R</span><span class="f_ExemploTexto">= Retido na caixa. Desta maneira a condição de gravação ficaria:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Subs(txt,1,1)==</span><span class="f_ExemploTexto" style="font-weight: bold;">3</span><span class="f_ExemploTexto">.and.Subs(txt,124,1)="P"</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Para importar os campos </span><span class="f_ExemploTexto" style="font-weight: bold;">Filial</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Matrícula</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Centro de custo</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Verba</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Tipo</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Horas</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Valor</span><span class="f_ExemploTexto">, </span><span class="f_ExemploTexto" style="font-weight: bold;">Semana</span><span class="f_ExemploTexto"> e </span><span class="f_ExemploTexto" style="font-weight: bold;">Parcela</span><span class="f_ExemploTexto">, informe nas colunas </span><span class="f_ExemploTexto" style="font-weight: bold;">P.Início</span><span class="f_ExemploTexto"> e </span><span class="f_ExemploTexto" style="font-weight: bold;">P.Final</span><span class="f_ExemploTexto">, a posição que estes campos possuem no arquivo a ser importado, ou digite uma regra para resgate dos mesmos na coluna </span><span class="f_ExemploTexto" style="font-weight: bold;">Fórmula</span><span class="f_ExemploTexto">.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Quando a informação a ser gravada não estiver no arquivo texto, poderá ser digitado uma:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Função: Subs(Txt,1,5)+Subs(txt,9,2)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Campo do Cadastro: SRA-&gt;RA_CC</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">UserFunction: &nbsp;Execblock("xxxxx")</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Fica disponibilizada a variável TXT, &nbsp;que corresponde a cada linha do arquivo texto que está sendo importado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">No caso do arquivo não possuir a identificação da filial, deverá ser executada a importação para cada filial existente na empresa.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este parâmetro é utilizado em <a href="gpea210.htm" target="_top" class="weblink">Importação de Lançamentos Mensais</a>.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 56px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

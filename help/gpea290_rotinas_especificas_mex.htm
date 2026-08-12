@@ -1,0 +1,81 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Rotinas Específicas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Rotinas Específicas</span></p>
+<p class="p_CorpodoTexto"><img src="mex.jpg" width="27" height="18" border="0" alt="mex"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O operador </span><span class="f_CorpodoTexto" style="font-weight: bold;">PUNTO_ENT</span><span class="f_CorpodoTexto"> pemite a execução de rotinas especificas utilizando </span><span class="f_CorpodoTexto" style="font-style: italic;">User Function </span><span class="f_CorpodoTexto">e possibilita a utilização de parâmetros para a função criada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essas funções podem ser utilizadas nas fórmulas, desde que estejam compiladas no repositório. Seu retorno é armazenado em um <a href="gpea300.htm" target="_top" class="weblink">Mnemônico</a>, possibilitando utilizar o resultado na fórmula.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É importante ressaltar que o operador </span><span class="f_CorpodoTexto" style="font-weight: bold;">PUNTO_ENT</span><span class="f_CorpodoTexto"> não fica cadastrado na tabela de <a href="gpea300.htm" target="_top" class="weblink">Mnemônico</a> (RCA), portanto não é apresentado na consulta padrão (F3).</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para alterar os operadores para que seja executado um cálculo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Inclua ou altere fórmulas. </span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O operador </span><span class="f_Conttopicos" style="font-weight: bold;">PUNTO_ENT</span><span class="f_Conttopicos"> deve ser utilizado para executar funções </span><span class="f_Conttopicos" style="font-style: italic;">RDMAKES</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Crie uma função específica utilizando </span><span class="f_Topicos" style="font-style: italic;">User Function</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Preencha os campos conforme abaixo:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">1º Expressão: informe a função criada utilizando “U_” antes do nome da função ou somente o nome da função;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Op.1: informe o operador </span><span class="f_Topicos2" style="font-weight: bold;">PUNTO_ENT</span><span class="f_Topicos2">;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">2º expressão: informe os parâmetros da função criada. (preenchimento opcional);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Resultado: informe um Mnemônico para armazenar o resultado da função.</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1ª Expressão</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Op. 1</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2ª Expressão</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MediaSal</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PUNTO_ENT</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SRA-&gt;FILIAL,SRA-&gt;MAT</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">NAUX01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Neste exemplo foi criada uma função que retorna a média salarial do funcionário, passado com os parâmetros: filial e matrícula. O resultado da função será armazenado no Mnemônico NAUX01.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Se o retorno da função criada for do tipo caracter, seu resultado deve ser armazenado em mnemônico do tipo caracter, portanto o mnemônico informado no campo resultado deve ser do mesmo tipo do retorno da função. &nbsp; </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Também é possível utilizar o operador </span><span class="f_Topicos" style="font-weight: bold;">PUNTO_ENT</span><span class="f_Topicos"> sem parâmetros, para tanto crie uma função específica utilizando User Function, e preencha os campos da seguinte forma:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">1º Expressão: informe a função criada; </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Op.1: informe o operador </span><span class="f_Topicos2" style="font-weight: bold;">PUNTO_ENT</span><span class="f_Topicos2">;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">2º expressão: não preencha este campo, ou seja, deixe-o em branco;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Resultado: informe um Mnemônico do mesmo tipo do retorno da função.</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1ª Expressão</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Op. 1</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2ª Expressão</span></p>
+</td>
+<td valign="middle" width="30" bgcolor="#ebf0ff" style="width:30px; height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">hrAtual</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PUNTO_ENT</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="30" style="width:30px; height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">cAux01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">No exemplo acima foi criada uma função que não recebe nenhum parâmetro e informa à hora atual armazenada em um Mnemônico do tipo “c - caracter”.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Após o preenchimento dos dados, confira-os e confirme.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Calcula IRRF / Porc. IRRF</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Calcula IRRF / Porc. IRRF</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo "Calcula IRRF" define se haverá cálculo de IRRF (Imposto de Renda Retido na Fonte) para as rotinas que utilizam as naturezas cadastradas, e o campo "Porc. IRRF" determina o percentual do imposto a ser aplicado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na inclusão de títulos a pagar e a receber, quando este campo é informado com "Sim", o sistema calcula os respectivos valores de IRRF sobre o valor do título, de acordo com os percentuais definidos no campo "Porc. IRRF".</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para compor o cálculo do IRRF é utilizado o parâmetro "MV_ALIQIRF", que define a alíquota do imposto, porém o sistema considera primeiro o percentual informado no campo "Porc. IRRF". Caso este campo não seja informado, o sistema irá considerar o percentual do parâmetro.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo 1 - Aplicação do campo "Calcula IRRF" no Contas a Receber:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Considerando que o campo "Calcula IRRF" esteja preenchido com "Sim" e que no campo "Porc. IRRF" tenha sido definida a alíquota de 3%, ao cadastrar um título a receber no valor de R$ 1.000,00, o sistema calcula o valor do IRRF sobre o título de R$ 30,00.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Pode ser verificado que o sistema gera um título a receber do tipo IR- com características de abatimento, não alterando seu valor original. O sistema gera a natureza "IRF" para classificar esta taxa.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo 2 - Aplicação do campo "Calcula IRRF" no Contas a Pagar:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Para os títulos a pagar, o sistema utiliza os campos "Calcula IRRF" e "Porc. IRRF" somente quando o fornecedor é pessoa jurídica, pois quando é pessoa física, considera a Tabela de IRRF.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Supondo que o fornecedor seja pessoa jurídica, que o campo "Calcula IRRF" esteja preenchido com "Sim" e que o percentual aplicado no campo "Porc. IRRF" seja de 3%, na inclusão de um título a pagar de R$ 1.000,00, o &nbsp;sistema calcula o valor do IRRF sobre o título de R$ 30,00.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para o controle financeiro, quando a informação do percentual de IRRF existir nos cadastros de naturezas, clientes e parâmetros (ambiente Configurador), durante o cálculo do imposto o sistema adota a seguinte prioridade para obter o percentual do IRRF:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Cadastro de Naturezas</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Cadastro de Clientes</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Parâmetro "MV_ALIQIRF</span><span style="font-size: 8pt; font-family: 'Verdana';">"</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Considerando os dados especificados abaixo, observe o valor do IRRF calculado.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="80%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="3" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cadastro de Naturezas</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="54%" bgcolor="#efeff8" style="width:54%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Natureza</span></p>
+</td>
+<td valign="top" width="25%" bgcolor="#efeff8" style="width:25%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcula IRRF</span></p>
+</td>
+<td valign="top" width="21%" bgcolor="#efeff8" style="width:21%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Porc. IRRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54%" bgcolor="#ffffff" style="width:54%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001 - Serviços de Mão de Obra</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="54%" bgcolor="#ffffff" style="width:54%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002 - Serviços de Transporte</span></p>
+</td>
+<td valign="middle" width="25%" style="width:25%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sim</span></p>
+</td>
+<td valign="middle" width="21%" style="width:21%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0 %</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="80%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cadastro de Clientes</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="62%" bgcolor="#efeff8" style="width:62%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cliente</span></p>
+</td>
+<td valign="top" width="38%" bgcolor="#efeff8" style="width:38%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Aliq. IRRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="62%" bgcolor="#ffffff" style="width:62%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001 - Prestadora de Serviços Gerais</span></p>
+</td>
+<td valign="middle" width="38%" style="width:38%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="62%" bgcolor="#ffffff" style="width:62%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000002 - RC Logística Ltda.</span></p>
+</td>
+<td valign="middle" width="38%" style="width:38%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">0 %</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="color: #000000;"> </span><span class="f_CorpodoTexto">Com o conteúdo do parâmetro "MV_ALIQIRF" preenchido com "15", observe os títulos a seguir:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="5" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cálculo do Imposto de Renda Retido na Fonte</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="17%" bgcolor="#efeff8" style="width:17%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Titulo a Receber</span></p>
+</td>
+<td valign="top" width="12%" bgcolor="#efeff8" style="width:12%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Natureza</span></p>
+</td>
+<td valign="top" width="9%" bgcolor="#efeff8" style="width:9%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cliente</span></p>
+</td>
+<td valign="top" width="16%" bgcolor="#efeff8" style="width:16%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor Calculado</span></p>
+</td>
+<td valign="top" width="20%" bgcolor="#efeff8" style="width:20%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">% IRRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" bgcolor="#ffffff" style="width:17%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">10% (Cadastro de Naturezas)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" bgcolor="#ffffff" style="width:17%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000002</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000001</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">500</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(Cadastro de Clientes)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="17%" bgcolor="#ffffff" style="width:17%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000003</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">003</span></p>
+</td>
+<td valign="middle" width="9%" style="width:9%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000002</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">100</span></p>
+</td>
+<td valign="middle" width="20%" style="width:20%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(Cadastro de</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetros MV_ALIQIRF)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-size: 8pt; font-family: 'Verdana';">  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao incluir três títulos, todos de R$ 1.000 ,00, pode-se verificar os valores de IRRF:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"> Título "000001" com natureza "001" para o cliente "00001". O IRRF será de R$ 100. (% IRRF do cadastro de naturezas);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"> Título "000002" com natureza "002" para o cliente "00001". O IRRF será de R$ 50. (% IRRF do cadastro de clientes);</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"> Título</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;"> "000003</span><span class="f_CorpodoTexto">" com natureza "002" para o cliente "00002". O IRRF será de R$ 150. (% IRRF do cadastro de parâmetros).</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

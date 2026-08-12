@@ -1,0 +1,356 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Relatório &quot;3er documento&quot; - MEXICO</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 10px 0px 38px 38px;"><span class="f_Heading1">Relatório "3er documento" - Atualização de saldos com base no INPC na demonstração do resultado</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 0px 19px 38px 38px;"><img src="mex.jpg" width="27" height="18" border="0" alt="mex"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite que sejam visualizado os saldos atualizados das contas, com base no INPC - Índice Nacional de Preços ao Consumidor, na Demonstração de Resultados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A apresentação dos dados de cada conta no relatório é feita em colunas, exibindo uma para cada mês com o respectivo valor da atualização.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Particularidades do relatório:</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. Para obter os saldos das contas contábeis atualizados pelo INPC é necessário criar uma </span><span class="f_Topicos" style="font-style: italic;">userfunction. </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos" style="font-style: italic;">V</span><span class="f_Conttopicos">eja exemplo a seguir.</span></p>
+<p class="p_CorpodoTexto" style="margin: 19px 0px 11px 62px;"><span style="font-family: 'Univers'; color: #808080;">Exemplo de </span><span style="font-family: 'Univers'; font-style: italic; color: #808080;">userfunction</span><span style="font-family: 'Univers'; color: #808080;"> para atualização dos valores da Demonstração de Resultado.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">Local aArea:={}</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">Local nx:=1</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">Local aAreaAt:=GetArea()</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">aArea:= cArqTmp-&gt;(GetArea())</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">DbSelectArea(cArqTmp)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">DbSeek(Conta) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// Informe aqui a conta a ser atualizada.</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">For nX:= 1 to Len(aFatorAtu)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span style="width:10px">&nbsp;</span><span class="f_CorpodoTexto">cCampo:= "COLUNA"+Alltrim(str(nX))</span></p>
+<p class="p_CorpodoTexto" style="text-indent: 22px; margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">cCampo := cCampo * aFatorAtu[nx][2]</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">Next </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">cArqTmp-&gt;(RestArea(aArea))</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">RestArea(aAreaAt)</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 86px;"><span class="f_CorpodoTexto">Return()</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O </span><span class="f_Conttopicos" style="font-style: italic;">array aFatorAtu</span><span class="f_Conttopicos"> (fatores de atualização) dessa </span><span class="f_Conttopicos" style="font-style: italic;">userfunction</span><span class="f_Conttopicos"> contém, no primeiro elemento, a taxa do INPC do mês e no segundo, a taxa do INPC do mês dividida pela do mês anterior, o que resulta na média do INPC de cada mês.</span></p>
+<p class="p_Topicos" style="margin: 19px 0px 4px 57px;"><span class="f_Topicos">2. Crie também uma <a href="ctba161.htm" target="_top" class="weblink">Visão gerencial</a> para atualizar mensalmente os valores.</span></p>
+<p class="p_Conttopicos" style="margin: 14px 0px 4px 33px;"><span style="width:56px">&nbsp;</span><span class="f_CorpodoTexto">No campo "Fórmula" da entidade gerencial informe o nome da </span><span class="f_CorpodoTexto" style="font-style: italic;">userfunction</span><span class="f_CorpodoTexto"> criada.</span></p>
+<p class="p_Topicos" style="margin: 19px 0px 4px 57px;"><span class="f_Topicos">3. Ao processar o relatório “3er documento”, serão atualizados os saldos das contas contábeis na Demonstração de Resultado, aplicando-se os índices do INPC retornados pela </span><span class="f_Topicos" style="font-style: italic;">userfunction.</span><span class="f_Topicos"> </span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela" style="text-decoration: underline;">Considerando que o exercício contábil compreende do 1º ao 12º mês do ano.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">No relatório “3er documento” com a atualização dos saldos pelo INPC na Demonstração de Resultado, os meses são apresentados considerando a database e também o exercício contábil em aberto.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Se a database do sistema for superior à data final do exercício contábil, serão apresentadas as colunas de todos os meses desse exercício. Porém, se esta for inferior à data final do exercício contábil, serão apresentadas no relatório, as colunas até o mês da database.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Pelo exposto, considerando-se que a database seja o 2º mês do ano, ao se imprimir este relatório, serão apresentadas todas as colunas de resultado até o 12º mês (data final do exercício contábil). </span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Entretanto, se considerarmos que todos os lançamentos, referentes ao exercício contábil de 2006, já foram efetuados, se a database for o 8º mês do ano, ao se emitir o relatório, serão visualizadas apenas as colunas até o mês da database.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de visão gerencial:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 62px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" bgcolor="#ebf0ff" style="width:68px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Ordem</span></p>
+</td>
+<td valign="top" width="32" bgcolor="#ebf0ff" style="width:32px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Linha</span></p>
+</td>
+<td valign="top" width="60" bgcolor="#ebf0ff" style="width:60px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Entidade gerencial</span></p>
+</td>
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Entidade superior</span></p>
+</td>
+<td valign="top" width="65" bgcolor="#ebf0ff" style="width:65px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Normal</span></p>
+</td>
+<td valign="top" width="31" bgcolor="#ebf0ff" style="width:31px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Classe</span></p>
+</td>
+<td valign="top" width="51" bgcolor="#ebf0ff" style="width:51px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Conta inicial</span></p>
+</td>
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Conta final</span></p>
+</td>
+<td valign="top" width="61" bgcolor="#ebf0ff" style="width:61px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Identific.</span></p>
+</td>
+<td valign="top" width="89" bgcolor="#ebf0ff" style="width:89px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fórmula</span></p>
+</td>
+<td valign="top" width="138" bgcolor="#ebf0ff" style="width:138px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">RdMake</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000010</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">ING</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLHIST</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">RECEITA</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Débito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21001</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21001</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Adição</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000020</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">GASTOS</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLHIST</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">GASTOS</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Crédito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21101</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21101</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Subtração</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000030</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">REP</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLHIST</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">REPOMO</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Crédito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">10001</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">10001</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Subtração</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000040</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLHIST</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">EFMES</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VALOR HISTÓRICO</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Débito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">S</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Subtração</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000050</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">LINEA</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Separador</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000060</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">INGA</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLACT</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">RECEITAS ATUALIZADAS</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Débito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21001</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21001</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Soma</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Texto=U_F272ATU("ING")</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Function para atualizar os valores (informe a conta de origem)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000070</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">GASTOSA</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLACT</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">GASTOS ATUALIZADOS</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Crédito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21101</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">21101</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Subtração</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">TEXTO=U_F272ATU ("GASTOS")</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Function para atualizar os valores (informe a conta de origem)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000080</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">REPA</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLACT</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">REPOMO ATUALIZADO</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Crédito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">A</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">10001</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">1001</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Subtração</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">TEXTO=U_F272ATU ("REP")</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Function para atualizar os valores (informe a conta de origem)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000090</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">VLACT</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">EFMES</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Valor atualizado</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Débito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">S</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Total geral</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">TEXTO=U_F272ATU ("VLHIST")</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Function para atualizar os valores (informe a conta de origem)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">0000000100</span></p>
+</td>
+<td valign="top" width="32" style="width:32px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">001</span></p>
+</td>
+<td valign="top" width="60" style="width:60px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">EFMES</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">EFET. DO MÊS</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Débito</span></p>
+</td>
+<td valign="top" width="31" style="width:31px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">S</span></p>
+</td>
+<td valign="top" width="51" style="width:51px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="61" style="width:61px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">Total geral</span></p>
+</td>
+<td valign="top" width="89" style="width:89px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 6pt;">TEXTO=U_F272ATU ("VLHIST", "VLACT")</span></p>
+</td>
+<td valign="top" width="138" style="width:138px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Para imprimir o relatório, em 3er Documento, clique em </span><span class="f_Topicos" style="font-weight: bold;">"Parâmetros"</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Configure-os de acordo com orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira as configurações e confirme a impressão do relatório.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_Topicos"><span class="f_CorpodoTexto"><a href="padrao_de_operacao_configuracao_de_relatorio.htm" class="weblink">Configuração padrão de relatórios</a></span></p>
+<p class="p_Topicos"><span class="f_CorpodoTexto"><a href="padrao_de_operacao_configuracao_relatorio_personalizado.htm" class="weblink">Configuração de relatórios personalizados</a></span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

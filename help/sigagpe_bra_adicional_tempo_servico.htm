@@ -1,0 +1,28 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Adicional por Tempo de Serviço</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Adicional por tempo de serviço</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Inicialmente, o ambiente calcula o tempo de serviço do funcionário, a partir da sua data de admissão (campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Data Admis.</span><span class="f_CorpodoTexto">- Cadastro de Funcionários) ou a partir da data-base do adicional (</span><span class="f_CorpodoTexto" style="font-weight: bold;">Dt. Base Anue.</span><span class="f_CorpodoTexto"> etc. - parâmetro 20 </span><span class="f_CorpodoTexto" style="font-weight: bold;">Adicional por Tempo de Serviço</span><span class="f_CorpodoTexto">), se a mesma estiver preenchida e for posterior à data de admissão do funcionário.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após esta operação, a quantidade do adicional será calculada, dividindo-se o tempo de serviço pelo referencial do adicional estabelecido para o funcionário, ou seja: 1 para anuênio, 2 para biênio e assim sucessivamente (campos </span><span class="f_CorpodoTexto" style="font-weight: bold;">Car. Anuênio</span><span class="f_CorpodoTexto"> etc. no parâmetro).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste ponto, dois procedimentos podem ser adotados:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Se o campo referente ao valor do adicional no parâmetro (</span><span class="f_Topicos" style="font-weight: bold;">$ Anuênio</span><span class="f_Topicos"> etc.) estiver preenchido, o mesmo será multiplicado pela quantidade do adicional, resultando no valor a ser pago;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Se o campo referente ao percentual do adicional no parâmetro (</span><span class="f_Topicos" style="font-weight: bold;">% Anuênio</span><span class="f_Topicos"> etc.) estiver preenchido, o mesmo será multiplicado pela quantidade do adicional, e o resultado, aplicado sobre o valor do campo </span><span class="f_Topicos" style="font-weight: bold;">Salário Mês</span><span class="f_Topicos"> do cadastro do Funcionário.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O resultado será comparado com o valor limite estabelecido para o adicional no parâmetro (</span><span class="f_CorpodoTexto" style="font-weight: bold;">Lim. Anuênio</span><span class="f_CorpodoTexto"> etc.), caso o resultado do valor do adicional seja maior, será pago o valor limite.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="gpea010.htm" target="_top" class="weblink">Cadastro de Funcionários</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

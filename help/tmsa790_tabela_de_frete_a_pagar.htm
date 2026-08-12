@@ -1,0 +1,213 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Tabela de Frete a Pagar</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tabela de Frete a Pagar</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta rotina, são cadastradas as tabelas para o cálculo do valor do frete a pagar, em que são informados os valores a serem pagos aos serviços prestados pelos carreteiros, podendo sofrer variações.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As tabelas de frete a pagar são geradas a partir de uma configuração específica (por meio da <a href="tmsa130.htm" target="_top" class="weblink">Configuração da Tabela de Frete</a>), em que estão definidos os <a href="tmsa030.htm" target="_top" class="weblink">Componentes de frete</a> a pagar que formam a tabela de preço (componentes com tipo maior que "50"). A partir dessa configuração, podem ser definidas faixas para cada componente, com intervalos e valores a serem pagos para cada faixa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para agilizar o cadastramento de uma tabela de frete a pagar, é possível associá-la a uma <a href="tmsa080.htm" target="_top" class="weblink">tabela de tarifas</a>, em que os valores e faixas a serem cobrados estão previamente definidos, o que facilita o controle de alterações e a criação de “n” tabelas de frete com origens e destinos diferentes, porém com taxas idênticas. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">É possível também determinar os valores dos componentes que não foram previamente cadastrados na tabela de tarifas. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom42.gif" width="25" height="20" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o parâmetro <a href="sigatms_c.htm" class="weblink">MV_CONTHIS</a> estiver preenchido com "T", indica que o sistema controla a alteração da tabela de frete ou tabela de ajustes, não permitindo efetuar alterações nas tabelas de frete a pagar se utilizadas na geração de documentos, no ajuste de tabelas ou nas cotações de frete</span><span class="f_Importante">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo - Tabela de frete rodoviário a pagar</span></p>
+<p style="text-align: justify; margin: 11px 0px 0px 56px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#efeff8" style="width:26%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tabela de Frete</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="top" width="23%" bgcolor="#efeff8" style="width:23%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Reg. Origem</span></p>
+</td>
+<td valign="top" width="22%" bgcolor="#efeff8" style="width:22%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Reg. Destino</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CF001</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01 - Rodoviário</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01001 - São Paulo</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01001 - São Paulo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="99%" bgcolor="#ffffff" style="width:99%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Componente: Peso Transportado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#efeff8" style="width:26%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Até ( Peso Transportado)</span></p>
+</td>
+<td valign="top" width="23%" bgcolor="#efeff8" style="width:23%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="22%" bgcolor="#efeff8" style="width:22%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fração</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">500,0000</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100,0000</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.000,0000</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 200,0000</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">03</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5.000,0000</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 400,0000</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">04</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">15.000,0000</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 900,0000</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">05</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999,9999</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1.100,0000</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="99%" bgcolor="#ffffff" style="width:99%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Componente: Quantidade de Entregas</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#efeff8" style="width:26%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Até ( Qtde. Entregas)</span></p>
+</td>
+<td valign="top" width="23%" bgcolor="#efeff8" style="width:23%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="22%" bgcolor="#efeff8" style="width:22%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fração</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999,9999</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10,00</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="99%" bgcolor="#ffffff" style="width:99%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Componente: Diárias</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#efeff8" style="width:26%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Até (Qtde. Diárias)</span></p>
+</td>
+<td valign="top" width="23%" bgcolor="#efeff8" style="width:23%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="22%" bgcolor="#efeff8" style="width:22%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fração</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999,9999</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12,00</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,0000</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="99%" bgcolor="#ffffff" style="width:99%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Componente: Pernoites</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#efeff8" style="width:26%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#efeff8" style="width:29%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Até (Qtde. Pernoites)</span></p>
+</td>
+<td valign="top" width="23%" bgcolor="#efeff8" style="width:23%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+<td valign="top" width="22%" bgcolor="#efeff8" style="width:22%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fração</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="26%" bgcolor="#ffffff" style="width:26%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="top" width="29%" bgcolor="#ffffff" style="width:29%; background-color:#ffffff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999,9999</span></p>
+</td>
+<td valign="top" width="23%" style="width:23%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 14,00</span></p>
+</td>
+<td valign="top" width="22%" style="width:22%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,0000</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para cadastrar tabelas de frete a pagar:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Tabela de Frete a Pagar</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta uma janela para a "Escolha da Configuração da Tabela de Frete".</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Os itens exibidos nesta janela foram configurados anteriormente na Configuração da Tabela de Frete.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Selecione a Tabela de Frete, clicando sobre o item desejado e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será apresentada a janela </span><span class="f_Conttopicos" style="font-weight: bold;">Tabela de Frete a Pagar - Incluir</span><span class="f_Conttopicos">, dividida em áreas:</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Cabeçalho</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Nesta área, são informados os dados utilizados para o cálculo do valor do frete. </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">São exibidos os campos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Código da Região Origem e Código da Região Destino - devem ser definidos com o mesmo código da região onde está localizada a transportadora, pois o ponto de saída e retorno do terceiro é o mesmo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">É obrigatório que esta região seja previamente definida como região de origem/destino no cadastro de complemento de regiões.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Produto - utilizado para cadastrar uma tabela específica para este produto. Caso não seja informado, indica que os valores desta tabela é aplicado para todos os produtos.</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Itens</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Pode estar subdividida em pastas (componentes), conforme definido na Configuração da Tabela de Frete.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: Quilômetros, Pernoite, Diárias, etc.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Preencha os dados do </span><span class="f_Topicos" style="font-weight: bold;">Cabeçalho</span><span class="f_Topicos"> conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Na área "Itens", configure as pastas (componentes), definindo as faixas, valores e/ou intervalos para o cálculo do frete de cada componente.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Para isto, posicione o cursor sobre o pasta (componente) desejada e preencha os dados conforme orientação do help de campo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Observe, porém, o preenchimento dos campos:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Até</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Fator Peso</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Valor</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Fração</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Componente Tarifa</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Se necessário configurar outros itens/componentes de frete, repita os passos 5 e 6.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">8.</span></td><td><span class="f_Topicos">Para cadastrar outras tabelas de frete a pagar de forma automática, veja o tópico <a href="tmsa790_copia.htm">Copiar</a>.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Ações Relacionadas</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Complemento Tabela de Frete</span><span class="f_Topicos"> &lt;F4&gt;</span></td></tr></table></div><p style="text-align: justify; margin: 11px 0px 0px 56px;"><span class="f_Conttopicos">Informa os dados complementares a tabela de frete a pagar (Excesso Máximo e Valor Mínimo).</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Ao selecioná-lo, o sistema apresenta a janela </span><span class="f_Conttopicos" style="font-weight: bold;">Complemento Tabela de Frete </span><span class="f_Conttopicos">e seus componentes.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Pode ser configurado, para cada componente, o "Excesso Máximo" para o cálculo da composição do frete e </span><span class="f_Conttopicos" style="font-weight: bold;">Valor Mínimo</span><span class="f_Conttopicos"> a ser pago por componente pelo serviço realizado.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa120.htm" target="_top" class="weblink">Estrutura de Regiões</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa380.htm" target="_top" class="weblink">Complemento de Regiões</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa030.htm" target="_top" class="weblink">Componentes de Frete</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa130.htm" target="_top" class="weblink">Configuração da Tabela de Frete</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

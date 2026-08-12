@@ -1,0 +1,316 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="sigafis.htm?mata978_procedimentos_para_implementacao.htm"; }
+else { parent.lazysync('mata978_procedimentos_para_implementacao.htm'); }
+//-->
+</script>
+   <title>Procedimentos para implementa&#231;&#227;o</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Procedimentos para implementa&ccedil;&atilde;o</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que a DCTF seja gerada corretamente, &eacute; necess&aacute;rio efetuar os seguintes procedimentos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na Tabela SE2 - Contas a Pagar, observe a configura&ccedil;&atilde;o dos campos a seguir: </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tabela SE2 - Contas a Pagar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">E2_VARIAC (Varia&ccedil;&atilde;o DCTF)</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Identifica a varia&ccedil;&atilde;o para o c&oacute;digo de receita conforme Tabela de C&oacute;digos na DCTF. Exemplo: 4.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este exemplo se baseia na varia&ccedil;&atilde;o do c&oacute;digo de receita 5960 da DCTF Mensal, conforme pode ser observado no pr&oacute;prio aplicativo da DCTF Mensal / Ferramentas / Manuten&ccedil;&atilde;o da Tabela de C&oacute;digos / CRSF. Podemos observar que, dependendo da situa&ccedil;&atilde;o, tamb&eacute;m poderia ser atribu&iacute;do o c&oacute;digo (5), portanto, atrav&eacute;s da configura&ccedil;&atilde;o disponibilizada pelos campos a serem criados, pode haver um determinado t&iacute;tulo TX com a varia&ccedil;&atilde;o 4 e outro com a varia&ccedil;&atilde;o 5 (para este c&oacute;digo de receita nesta vers&atilde;o da DCTF citada como exemplo).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">E2_PERIOD (Periodicidade do c&oacute;digo de receita DCTF)</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Identifica a periodicidade do c&oacute;digo de receita utilizado na DCTF, sendo:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">D: para periodicidade Di&aacute;ria;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">S: para periodicidade Semanal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">X: para periodicidade Decendial;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Q: para periodicidade Quinzenal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">M: para periodicidade Mensal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">B: para periodicidade Bimestral</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T: para periodicidade Trimestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">U: para periodicidade Quadrimestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">E: para periodicidade Semestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A: para periodicidade Anual.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A periodicidade deve ser amarrada ao c&oacute;digo de receita/varia&ccedil;&atilde;o conforme podemos observar no pr&oacute;prio aplicativo da DCTF Mensal / Ferramentas / Manuten&ccedil;&atilde;o da Tabela de C&oacute;digos / CRSF.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No ambiente Configurador, op&ccedil;&atilde;o &quot;Ambiente/Cadastros/Par&acirc;metros&quot;, observe a configura&ccedil;&atilde;o dos par&acirc;metros a seguir:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_DCTF000</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Relacionamento entre c&oacute;digos da receita para DCTF. Seu conte&uacute;do deve ser WWWW=XXXXYZ;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">onde:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">WWWW</span><span class="f_FontedaTabela">: C&oacute;digo de receita utilizado no sistema Protheus.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">XXXX</span><span class="f_FontedaTabela">: C&oacute;digo de receita na DCTF com a mesma caracter&iacute;stica do c&oacute;digo do sistema.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Y</span><span class="f_FontedaTabela">: Varia&ccedil;&atilde;o de acordo com a DCTF.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Z</span><span class="f_FontedaTabela">: Periodicidade de acordo com o c&oacute;digo da receita na DCTF. Dever&aacute; ser informado:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">D: para periodicidade Di&aacute;ria;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">S: para periodicidade Semanal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">X: para periodicidade Decendial;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Q: para periodicidade Quinzenal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">M: para periodicidade Mensal;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">B: para periodicidade Bimestral</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T: para periodicidade Trimestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">U: para periodicidade Quadrimestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">E: para periodicidade Semestral;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A: para periodicidade Anual.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para separar grupos de relacionamento, utilize sempre o ponto e v&iacute;rgula (“;”).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo:5960=59601S;5987=59871S;5979=59791S;0561=05611S;5952=59522Q;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_TPTITU</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica os tipos de t&iacute;tulos que ser&atilde;o considerados para gera&ccedil;&atilde;o da DCTF.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 13px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #000000;">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Este par&acirc;metro deve existir para relacionar os c&oacute;digos de receita utilizados pelo sistema ao c&oacute;digo de receita com varia&ccedil;&atilde;o, adotado pela DCTF com sua respectiva periodicidade. O final do nome do par&acirc;metro (no exemplo acima 000) pode ser substitu&iacute;do por n&uacute;meros de 000 a 999, permitindo a cria&ccedil;&atilde;o de diversos par&acirc;metros para suprir a necessidade de v&aacute;rias configura&ccedil;&otilde;es.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">MV_DCTF000, MV_DCTF001, MV_DCTF002,...., MV_DCTF999.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Caso o espa&ccedil;o dispon&iacute;vel em cada par&acirc;metro n&atilde;o seja suficiente, dever&aacute; ser criado outro na seq&uuml;&ecirc;ncia e atribuir o conte&uacute;do restante. Crie a quantidade de par&acirc;metros necess&aacute;ria &agrave; configura&ccedil;&atilde;o.</span><span class="f_Conttopicos"> </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Quando houver mais de uma varia&ccedil;&atilde;o para o mesmo c&oacute;digo de receita:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Os campos</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela"> dever&atilde;o ser criados na tabela SE2 (Contas a Pagar) e alimentados por meio do ambiente Financeiro, op&ccedil;&atilde;o&nbsp; &quot;Contas a Pagar / Alterar&quot; no respectivo t&iacute;tulo TX antes de efetuada a baixa, pois ap&oacute;s a baixa &eacute; imposs&iacute;vel alterar as caracter&iacute;sticas do t&iacute;tulo. Vale ressaltar que &eacute; opcional a utiliza&ccedil;&atilde;o deste procedimento, somente &eacute; aconselhado caso exista a necessidade de mais de uma varia&ccedil;&atilde;o para o mesmo c&oacute;digo de receita, caso contr&aacute;rio, se estes campos n&atilde;o existirem no dicion&aacute;rio de dados ou se existirem mas n&atilde;o possu&iacute;rem conte&uacute;do, ser&aacute; automaticamente assumido como padr&atilde;o a regra do par&acirc;metro MV_DCTF???.&nbsp; Assim, como o tratamento da varia&ccedil;&atilde;o &eacute; por t&iacute;tulo/c&oacute;digo de receita, se os campos forem criados e alimentados em algumas situa&ccedil;&otilde;es seu conte&uacute;do ser&aacute; automaticamente transportado para a DCTF, nas outras situa&ccedil;&otilde;es (de n&atilde;o possu&iacute;rem conte&uacute;do), vale a regra do par&acirc;metro MV_DCTF???.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span class="f_FontedaTabela">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Pasta &quot;Informa&ccedil;&otilde;es&quot;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_USAFI9</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se a ficha R11 da DCTF deve ser gerada com base na tabela FI9 - Controle de DARF.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span class="f_FontedaTabela">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observa&ccedil;&atilde;o:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso seja utilizado controle de DARF no m&oacute;dulo financeiro, &eacute; poss&iacute;vel realizar a gera&ccedil;&atilde;o do registro R11 com base nas informa&ccedil;&otilde;es deste controle. Para isto deve-se preencher o par&acirc;metro com .T. </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Os par&acirc;metros a seguir somente devem ser criados caso o contribuinte necessite emitir impostos manuais, que dever&atilde;o compor a DCTF.</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 01 – IRPJ</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IRPJ</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do IRPJ, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: IRPJ1/IRPJ2/IRPJ3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 02 – IRRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IRF2</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do IRRF, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: IRF1/IRF2/IRF3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 03 – IPI</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IPI2</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do IPI, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: IPI1/IPI2/IPI3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 04 – IOF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IOF</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do IOF, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: IOF1/IOF2/IOF3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 05 – CSLL</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CSLL2</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual da CSLL, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: CSLL1/CSLL2/CSLL3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 06 – PIS/PASEP</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_PISNAT2</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do PIS/PASEP, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: PIS1/PIS2/PIS3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 07 – Cofins</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_COFINS2</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual da COFINS, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: COFINS1/COFINS2/COFINS3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 08 – CPMF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CPMF</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual da CPMF, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: CPMF1/CPMF2/CPMF3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 09 – CIDE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CIDE</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do CIDE, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: CIDE1/CIDE2/CIDE3</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 10 – RET/PATRIMONIO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_RETPAT</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe as naturezas utilizadas no Protheus para o lan&ccedil;amento manual do RET/PATRIMONIO, sempre separadas por barra (“/”) e com letras mai&uacute;sculas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 4153</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_M978RP</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digos de receita que devem ser considerados no Grupo 10 – RET/PATRIMONIO, da DCTF. Informe os c&oacute;digos de receita, separados por barra (“/”).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 4153</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Como &eacute; comum um imposto possuir muitos c&oacute;digos de receita determinando diversas situa&ccedil;&otilde;es, este par&acirc;metro serve para distinguir em que grupo deve ser considerado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: o imposto CSLL, possui o c&oacute;digo de receita 2469 para o grupo CSLL e 4153 para o grupo RET/PATRIM&Ocirc;NIO DE AFETA&Ccedil;&Atilde;O. Para que o c&oacute;digo de receita 4153 n&atilde;o entre no grupo CSLL e sim em RET/PATRIM&Ocirc;NIO DE AFETA&Ccedil;&Atilde;O, &eacute; necess&aacute;rio inform&aacute;-lo no par&acirc;metro MV_M978RP.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 11 – CSRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_M978CSR</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digos de receita que devem ser considerados no Grupo 11 – CSRF da DCTF. Informe os c&oacute;digos de receita, separados por barra (“/”).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 5987</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Como &eacute; comum um imposto possuir muitos c&oacute;digos de receita determinando diversas situa&ccedil;&otilde;es, este par&acirc;metro serve para distinguir em que grupo deve ser considerado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: o imposto CSLL, possui o c&oacute;digo de receita 2469 para o grupo CSLL e 5987 para o grupo CSRF. Para que o c&oacute;digo de receita 5987 n&atilde;o entre no grupo CSLL e sim em CSRF, &eacute; necess&aacute;rio inform&aacute;-lo no par&acirc;metro MV_M978CSR.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="100%" bgcolor="#efeff8" style="width:100%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Para a gera&ccedil;&atilde;o de Impostos Manuais do Grupo 12 – COSIRF</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_M978COS</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digos de receita que devem ser considerados no&nbsp; Grupo 12 – COSIRF da DCTF.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe os c&oacute;digos de receita, separados por barra (“/”).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 6228</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Como &eacute; comum um imposto possuir muitos c&oacute;digos de receita determinando diversas situa&ccedil;&otilde;es, este par&acirc;metro serve para distinguir em que grupo deve ser considerado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: o imposto CSLL, possui o c&oacute;digo de receita 2469 para o grupo CSLL e 6228 para o grupo COSIRF. Para que o c&oacute;digo de receita 6228 n&atilde;o entre no grupo CSLL e sim em COSIRF, &eacute; necess&aacute;rio inform&aacute;-lo no par&acirc;metro MV_M978COS.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Para filtrar os t&iacute;tulos em um determinado per&iacute;odo de apura&ccedil;&atilde;o, a gera&ccedil;&atilde;o desse meio magn&eacute;tico leva em considera&ccedil;&atilde;o os par&acirc;metros MV_VENCIRF (t&iacute;tulos de IR) e MV_BX10925 (t&iacute;tulos de PIS/Cofins/CSLL). Ambos impactam na identifica&ccedil;&atilde;o do fato gerador dos tributos de IR, PIS, Cofins e CSLL e s&atilde;o par&acirc;metros j&aacute; existentes nos dicion&aacute;rios atuais.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_BX10925</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Define o momento do tratamento da reten&ccedil;&atilde;o dos impostos PIS, Cofins e CSLL, em que: </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 = Na baixa;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 = Na emiss&atilde;o.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Quando o conte&uacute;do estiver preenchido com 1, indica que os tributos PIS, Cofins e CSLL devem ser retidos no pagamento do t&iacute;tulo original;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Quando o conte&uacute;do estiver preenchido com 2, indica que dever&atilde;o ser retidos logo na emiss&atilde;o do t&iacute;tulo original, independente de seu pagamento. Por padr&atilde;o, esse par&acirc;metro possui conte&uacute;do “1”.</span></td></tr></table></div></td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="15%" bgcolor="#efeff8" style="width:15%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VENCIRF</span></p>
+</td>
+<td valign="top" width="66%" style="width:66%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se o t&iacute;tulo de IRRF ser&aacute; gerado a partir da:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">E = Data de Emiss&atilde;o;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">V = Vencimento;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">C = Contabiliza&ccedil;&atilde;o.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Quando o conte&uacute;do estiver preenchido com V, indica que o t&iacute;tulo de IR deve ser calculado sobre o vencimento do t&iacute;tulo original; </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Quando o conte&uacute;do estiver preenchido com C, indica que o t&iacute;tulo de IR deve ser calculado sobre a data de contabiliza&ccedil;&atilde;o do t&iacute;tulo original;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Quando o conte&uacute;do estiver preenchido com E, indica que o t&iacute;tulo de IR deve ser calculado sobre a data de emiss&atilde;o do t&iacute;tulo original. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Por padr&atilde;o, este par&acirc;metro possui conte&uacute;do V.</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="81%" style="width:81%; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme as situa&ccedil;&otilde;es identificadas por meio dos par&acirc;metros MV_BX10925 e MV_VENCIRF, identifica-se que, para o IR, o fato gerador pode ser calculado sobre os seguintes campos do Contas a Pagar: “Vencimento” (E2_VENCREA), “Contabiliza&ccedil;&atilde;o” (E2_EMIS1) ou “Emiss&atilde;o” (E2_EMISSAO). Para os t&iacute;tulos de PIS, Cofins e CSLL, o par&acirc;metro indica que o fato gerador &eacute; a baixa ou a emiss&atilde;o.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p><span style="font-family: 'Univers'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

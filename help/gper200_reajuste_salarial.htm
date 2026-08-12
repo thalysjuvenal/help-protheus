@@ -1,0 +1,100 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Reajuste Salarial</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Reajuste Salarial</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina calcula aumentos reais, antecipações salariais, dissídios coletivos, pisos salariais e também permite efetuar projeções salariais para uso gerencial.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os reajustes devem ser aplicados por faixas salariais e podem ser tanto em percentuais, quanto em valores.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table align="center" width="337" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="29%" bgcolor="#ebf0ff" style="width:29%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Faixa De</span></p>
+</td>
+<td valign="middle" width="29%" bgcolor="#ebf0ff" style="width:29%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Faixa Até</span></p>
+</td>
+<td valign="middle" width="16%" bgcolor="#ebf0ff" style="width:16%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">%</span></p>
+</td>
+<td valign="middle" width="27%" bgcolor="#ebf0ff" style="width:27%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Valor</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">200,00</span></p>
+</td>
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">500,00</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">501,00</span></p>
+</td>
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1.000,00</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1001,00</span></p>
+</td>
+<td valign="middle" width="29%" style="width:29%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5.000,00</span></p>
+</td>
+<td valign="middle" width="16%" style="width:16%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="27%" style="width:27%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">100,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Neste caso, o aumento salarial concedido foi de:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_ExemploTexto">10% para os funcionários com faixa salarial entre R$ 200,00 e R$ 500,00;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_ExemploTexto">5% para os funcionários com faixa salarial entre R$ 501,00 e R$ 1.000,00;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_ExemploTexto">R$ 100,00 para os funcionários com faixa salarial entre R$ 1.001,00 e R$ 5.000,00.</span></td></tr></table></div><p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema gera inicialmente um relatório com os valores a serem considerados no cálculo, para posterior aprovação.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 58px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Antes de efetuar o reajuste salarial é recomendável efetuar uma cópia de segurança dos dados do <a href="gpea010.htm" target="_top" class="weblink">Cadastro de Funcionários</a> </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para efetuar o reajuste salarial:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Salarial</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Informe os dados conforme orientação dos </span><span class="f_Topicos" style="font-style: italic;">helps</span><span class="f_Topicos"> de campo, com atenção especial aos seguintes:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Faixa Salarial De/Até?</span></td></tr></table></div><p class="p_Conttopicos2" style="margin: 8px 0px 4px 69px;"><span class="f_Conttopicos2">Informe as faixas salariais a serem reajustadas. Para que o índice de reajuste seja aplicado em todas as faixas salariais, informe o intervalo de faixas de 0,01 a 99.999.999,99.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Atualiza Cadastro?</span></td></tr></table></div><p class="p_Conttopicos" style="margin: 8px 0px 4px 70px;"><span class="f_Conttopicos">Define se o cálculo a ser realizado será efetivo ou apenas uma simulação.</span></p>
+<p class="p_Conttopicos" style="margin: 8px 0px 4px 69px;"><span class="f_Conttopicos">Selecione </span><span class="f_Conttopicos" style="font-weight: bold;">Não</span><span class="f_Conttopicos">, para que o cálculo seja simulado ou </span><span class="f_Conttopicos" style="font-weight: bold;">Sim</span><span class="f_Conttopicos">, para reajustar os salários dos funcionários. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Qual Categoria?</span></td></tr></table></div><p class="p_Conttopicos" style="margin: 8px 0px 4px 69px;"><span class="f_Conttopicos">Define a categoria a qual deve ser aplicado o reajuste salarial, pois informa ao Sistema se o cálculo é sobre mês, horas ou dias. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 74px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para selecionar a categoria do funcionário, pressione </span><span class="f_FontedaTabela" style="font-weight: bold;">[Enter]</span><span class="f_FontedaTabela"> neste campo, em seguida com duplo clique selecione a categoria desejada.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É permitido selecionar ou informar apenas uma categoria.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Aplicar Aumento Para</span></td></tr></table></div><p class="p_Conttopicos" style="margin: 8px 0px 4px 70px;"><span class="f_Conttopicos">Selecione a aplicabilidade do reajuste salarial, que pode ser para calcular o reajuste de salário para: funcionários com salários reajustados, funcionários com salários não reajustados ou ambos.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Piso Salarial</span></td></tr></table></div><p class="p_Conttopicos" style="text-indent: -1px; margin: 8px 0px 4px 72px;"><span class="f_Conttopicos">Informe o valor do piso salarial a ser considerado por categoria. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta a janela <a href="gper200_calcular_salarios.htm">Calcular para Salários</a>.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Informe os dados e confirme.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="gpea010.htm" target="_top" class="weblink">Cadastro de Funcionários</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

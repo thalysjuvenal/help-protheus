@@ -1,0 +1,171 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Orçamento</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Relatório O" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Orçamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Essa rotina efetua orçamentos de atendimento para o paciente em relação a materiais/medicamentos, procedimentos/honorários, taxas/diárias que eventualmente serão utilizados por ele.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A partir desta rotina, é possível gerar um orçamento que determine previamente o valor das despesas que um paciente pode ter, dependendo dos procedimentos que deseja realizar. Este processo é necessário quando um paciente deseja realizar algum procedimento, mas não sabe o quanto gastará, desta forma, é possível fornecer este valor para que ele possa optar por fazer ou não o procedimento. O orçamento é realizado de acordo com os valores do convênio e o plano utilizado pelo paciente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após a inclusão deste orçamento, ele poderá ser utilizado para a realização de um atendimento. Para &nbsp;tornarem-se atendimentos, é necessário que estes estejam com o status "Aberto".</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Identificando o status do orçamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A legenda do sistema indica o status do orçamento: amarelo indica que o orçamento não foi finalizado, ainda poderá ser alterado; verde indica que o orçamento foi confirmado; ou seja, a partir do orçamento foi gerado um atendimento e vermelho indica que o orçamento não teve nenhuma finalidade e não prosseguiu na movimentação da rotina.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que a rotina seja efetuada corretamente, é necessário efetuar alguns cadastros, pois alguns dados são provenientes de outras rotinas como, por exemplo, Setor. Se faltar algum dado dos cadastros citados abaixo, o orçamento não terá um valor confiável.</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha12.htm" target="_top" class="weblink">Cadastro de Setor</a> /<a href="hspaha18.htm" target="_top" class="weblink"> Cadastro de Convênio</a> / <a href="hspaha28.htm" target="_top" class="weblink">Cadastro de Procedimento</a> / <a href="hspahaa1.htm" target="_top" class="weblink">Cadastro de Ato Médico</a> / <a href="hspahab9.htm" target="_top" class="weblink">Cadastro de Vias de Acesso</a> / <a href="hspaha21.htm" target="_top" class="weblink">Cadastro de Taxas e Diárias Hospitalares.</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas Subsequentes</span></p>
+<p class="p_Topicos"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspm24aa.htm" target="_top" class="weblink">Atendimento Ambulatorial</a>/<a href="hspahm30.htm" target="_top" class="weblink"> Posto de Enfermagem</a>/ <a href="hspahm35.htm" target="_top" class="weblink">Centro Cirúrgico.</a></span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de um Orçamento:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="84%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Num. Orçamen</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000005</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo Atendto.</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Internação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Setor</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A4</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Posto Enfermagem</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dt Prevista</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20/10/05</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Hr Prevista</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11:00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prontuário</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">009267</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nom. Paciente</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Letícia Soares Barbosa</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Plano</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000019</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Beneficência Portuguesa</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="84%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="100%" style="width:100%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pasta Procedimentos</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="84%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item Orcamen.</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Setor</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A4</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Posto Enfermagem</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Procedimento</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000000100</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cesariana</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ato</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cirurgião</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Via Acesso</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">000006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Incisão Cirúrgica</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar a inclusão de um orçamento:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de Manutenção Orçamento, selecione a opção "Incluir".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">O sistema apresenta uma janela dividida em duas áreas: superior e inferior.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Área superior: nesta área, são apresentados os dados do paciente, valores e dados referentes ao orçamento, como o código. Alguns campos são de preenchimento automático como: os campos que determinam os valores das despesas lançadas no orçamento.</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2">Consulte os principais campos desta movimentação no item <a href="hspahm19_principais_campos_controle.htm">Principais Campos/Controle</a>.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Área inferior: nesta área, são informados os dados referente aos procedimentos, materiais/medicamentos e taxas/diárias.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Na área inferior, existem algumas pastas, nas quais devem ser preenchidos alguns campos.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos"><a href="hspahm19_pasta_procedimentos.htm">Pasta Procedimentos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos"><a href="hspahm19_pasta_materiais_e_medicamentos.htm">Pasta Materiais e Medicamentos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos"><a href="hspahm19_pasta_taxas_e_diarias.htm">Pasta Taxas e Diárias</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Ao lado esquerdo do help, consulte as outras opções desta rotina.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Preencha os dados corretamente e confirme.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Será apresentada uma tela, onde poderá ser selecionado o relatório a ser emitido. Selecione e confirme.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="hspahrdm.htm" target="_top" class="weblink">Relatório Orçamento/Período</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="hspahra3.htm" target="_top" class="weblink">Relatório Capa Orçamento</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="hspahra8.htm" target="_top" class="weblink">Relatório Descrição Orçamento</a></span></td></tr></table></div><p><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p style="margin: 19px 0px 0px 12px;"><span style="font-size: 11pt; font-family: 'Verdana'; font-weight: bold; color: #0083ae;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,429 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>ICMS Substituição Tributária</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Cálculo de ICMS Substituição Tributária </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina permite o cálculo do ICMS Substituição Tributária nas operações de compra realizadas por contribuintes Atacadistas e Varejistas do Estado do Ceará, de acordo com o Decreto 29.560/2008 do Ceará. Observe:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="1" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A quem se destina</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Contribuintes Atacadistas e Varejistas do estado do Ceará – nos termos do Decreto 29.560/2008</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Objetivo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cálculo de ICMS Substituição Tributária das operações de compras realizadas por Contribuintes Atacadistas e Varejistas do estado do Ceará</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Competência</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estadual – Ceará</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prazo de entrega</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não há.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicativo disponibilizado pelo fisco</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não há.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Versão do aplicativo contemplada pelo Microsiga Protheus®</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não há.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Legislação contemplada</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Decreto 29.560/2008 Ceará</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Onde encontrar</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">www.sefaz.ce.gov.br</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">LEGISLAÇÃO</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Art.1º Os estabelecimentos enquadrados nas atividades econômicas indicadas no Anexo I (Comércio Atacadista) e Anexo II (Comércio Varejista) deste Decreto ficam responsáveis, na condição de sujeito passivo por substituição tributária, pela retenção e recolhimento do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) devido nas operações subseqüentes, até o consumidor final, quando da entrada da mercadoria neste Estado ou no estabelecimento de contribuinte, conforme o caso.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Art.2º O imposto a ser retido e recolhido na forma do art.1º será o equivalente à carga tributária líquida resultante da aplicação dos percentuais constantes do Anexo III deste Decreto, sobre o valor do documento fiscal relativo às entradas de mercadorias, incluídos os valores do IPI, frete e carreto, seguro e outros encargos transferidos ao destinatário</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">§2º Nas entradas de mercadorias oriundas de estabelecimentos enquadrados no Simples Nacional, os percentuais constantes do Anexo III deste Decreto serão adicionados dos seguintes percentuais, conforme a origem do produto.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">I - 5% (cinco por cento), nas operações internas;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II - 7% (sete por cento), quando procedentes do Sul e Sudeste, exceto do Estado do Espírito Santo;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">III - 12% (doze por cento), quando procedente do Norte, Nordeste, Centro-oeste e do Estado do Espírito Santo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Art.6º O regime tributário de que trata este Decreto não se aplica às operações:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">III - sujeitas a Regime de Substituição Tributária específico, às quais se aplica a legislação pertinente, observado o disposto no inciso VIII deste artigo;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ANEXO I, A QUE SE REFERE O ART.1º DO DECRETO Nº 29.560, DE 27 DE NOVEMBRO DE 2008 &nbsp; </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="697" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item e Código</span></p>
+</td>
+<td valign="middle" width="479" bgcolor="#e6ecff" style="width:479px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição CNAE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">I &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4623108</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de matérias-primas agrícolas com atividade de fracionamento e acondicionamento associada.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">II &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4623199</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de matérias-primas agrícolas não especificadas anteriormente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">III &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4632001</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de cereais e leguminosas, beneficiados.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:6px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IV &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4637107</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:6px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de chocolates, confeitos, balas, bombons e semelhantes.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">V &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4639701</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de produtos alimentícios em geral.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:11px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VI &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4639702</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:11px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de produtos alimentícios em geral, com atividade de fracionamento e acondicionamento associada.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:7px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VII &nbsp; &nbsp; &nbsp; &nbsp; 4646002</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:7px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de produtos de higiene pessoal.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VIII &nbsp; &nbsp; &nbsp; &nbsp; 4647801</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de artigos de escritório e de papelaria.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IX &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4649408</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">X &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4635499</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de bebidas não especificadas anteriormente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XI &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4637102</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de açúcar.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XII &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4637199</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista especializado em outros produtos alimentícios não especificados anteriormente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XIII &nbsp; &nbsp; &nbsp; &nbsp; 4644301</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de medicamentos e drogas de uso humano.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XIV &nbsp; &nbsp; &nbsp;4632003</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de cereais e leguminosas, beneficiados.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XV &nbsp; &nbsp; 4691500</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XVI &nbsp; &nbsp; &nbsp; 4693100</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuário.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ANEXO II, A QUE SE REFERE O ART.1º DO DECRETO Nº 29.560, DE 27 DE NOVEMBRO DE 2008. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="697" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Item e Código</span></p>
+</td>
+<td valign="top" width="479" bgcolor="#e6ecff" style="width:479px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição CNAE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">I &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4711301</span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – hipermercados.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">II &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4711302 &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – supermercados.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">III &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4712100 &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – minimercados, mercearias e armazéns.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:6px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IV &nbsp; &nbsp; &nbsp; &nbsp; 4721103 &nbsp; &nbsp;  </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:6px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de laticínios e frios.  </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">V &nbsp; &nbsp; &nbsp; &nbsp; 4721104 &nbsp; &nbsp;  </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de doces, balas, bombons e semelhantes.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:11px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VI &nbsp; &nbsp; &nbsp; &nbsp; 4729699 &nbsp; &nbsp;  </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:11px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:7px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VII &nbsp; &nbsp; &nbsp; 4761003 &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:7px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de artigos de papelaria.  </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VIII &nbsp; &nbsp; &nbsp;4789005 &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de produtos saneantes domissanitários.  </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IX &nbsp; &nbsp; &nbsp; &nbsp;4771701 &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de produtos farmacêuticos sem manipulação de fórmula. &nbsp; </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">X &nbsp; &nbsp; &nbsp; &nbsp;4771702 &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de produtos farmacêuticos com manipulação de fórmulas.  </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="137" bgcolor="#e6ecff" style="width:137px; height:5px; background-color:#e6ecff; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XI &nbsp; &nbsp; &nbsp; &nbsp;4771703 &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+<td valign="middle" width="479" style="width:479px; height:5px; border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comércio varejista de produtos farmacêuticos homeopáticos.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ANEXO III</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="2" style="border-color : #d9d9e6 #666699 #666699 #d9d9e6; border-style: solid; border-width: 2px; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">CONTRIBUINTE</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">DESTINATÁRIO</span></p>
+</td>
+<td valign="top" width="149" bgcolor="#e6ecff" style="width:149px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MERCADORIA</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(carga tributária interna)</span></p>
+</td>
+<td valign="top" width="59" bgcolor="#e6ecff" style="width:59px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Do próprio Estado</span></p>
+</td>
+<td valign="top" width="114" bgcolor="#e6ecff" style="width:114px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Regiões Norte, Nordeste, Centro Oeste e Espírito Santo</span></p>
+</td>
+<td valign="top" width="100" bgcolor="#e6ecff" style="width:100px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Região Sul e Sudeste, exceto o Espírito Santo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ATACADISTA</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(Anexo I)</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7% - Cesta Básica</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2,70%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4,70%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6,80%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">12% - Cesta Básica</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">4,60%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8,10%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11,60%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">17%</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6,50%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">11,50%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">16,50%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:6px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:6px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25% - (vinhos, sidras e bebidas quentes, exceto aguardentes)</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:6px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7,26%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:6px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25,85%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:6px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">33,00%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">VAREJISTA</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(Anexo II)</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7% - Cesta Básica</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,05%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3,46%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5,52%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:11px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:11px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">12% - Cesta Básica</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:11px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1,80%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:11px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">5,93%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:11px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">9,46%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:7px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:7px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">17%</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:7px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2,60%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:7px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">8,40%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:7px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">13,40%</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="108" bgcolor="#e6ecff" style="width:108px; height:5px; background-color:#e6ecff; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="149" style="width:149px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25% - (vinhos, sidras e bebidas quentes, exceto aguardentes)</span></p>
+</td>
+<td valign="middle" width="59" style="width:59px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">7,26%</span></p>
+</td>
+<td valign="middle" width="114" style="width:114px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">25,85%</span></p>
+</td>
+<td valign="middle" width="100" style="width:100px; height:5px; border-color : #666699 #d9d9e6 #d9d9e6 #666699; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">33,00%</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para tanto, está disponível o seguinte recurso:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Opção “ST Atac.Var</span><span class="f_CorpodoTexto">” no cadastro de TES para ativar o Cálculo de ICMS Substituição Tributária das operações de compras realizadas por Contribuintes Atacadistas e Varejistas do Estado do Ceará – nos termos do Decreto 29.560/2008</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos de Utilização</span></p>
+<p class="p_CorpodoTexto"><span class="f_Conttopicos">Informe o código de CNAE da Empresa Usuária do sistema no módulo Configurador, opção “Empresas/Criação de Empresa/Dados Cadastrais” na pasta "Complementos"</span><span class="f_CorpodoTexto"> informe no &nbsp;campo "Cod.CNAE" o código de CNAE da Empresa</span><span style="font-family: 'Univers';">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_CorpodoTexto">No módulo Compras, opção “Atualizações/Cadastros/Tipos de Entrada e Saída" (MATA080), cadastre uma TES de entrada configurando na pasta "Impostos" o campo “ST.Atac/Var” como SIM, para utilizar o cálculo de ICMS Substituição Tributária com Decreto 29560/2008 do Ceará, configure demais campos referente ao ICMS conforme a necessidade da operação que for realizada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_CorpodoTexto">Clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">“Ok”</span><span class="f_CorpodoTexto"> para confirmar.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom46.gif" width="27" height="22" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Em regra o Cálculo de ICMS Substituição Tributária utiliza o campo “Solidário na Entrada” do cadastro do produto. No caso do novo cálculo apresentado neste boletim para os movimentos de compras dos atacadistas e varejistas do estado do Ceará, mesmo se na TES o campo “ST.Atac/Var” estiver configurado como SIM o produto utilizado não pode ter uma margem informada neste campo, pois caso for encontrada uma margem informada realizará o cálculo padrão para ICMS-ST.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_CorpodoTexto">Informe, no cadastro de fornecedores, no </span><span class="f_CorpodoTexto" style="font-style: italic;">folder</span><span class="f_CorpodoTexto"> Outros, se o fornecedor é optante pelo Simples Nacional por meio do campo “Opt.Simp.Nac” caso o fornecedor for optante, a alíquota utilizada no cálculo sofrerá um acréscimo na alíquota do ANEXO III do decreto 29560/2008 conforme o Estado de origem do fornecedor e o tipo do produto adquirido, podendo variar entre 5% para o Estado do Ceará, 12% para os Estados do Norte, Nordeste, Centro Oeste e Espírito Santo e 7% para Estados do Sul, Sudeste com exceção do Estado do Espírito Santo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_CorpodoTexto">Inclua um documento de entrada utilizando a TES cadastrada e observe os cálculos por meio da pasta "Impostos" do documento de entrada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom46.gif" width="27" height="22" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme o decreto, o cálculo é disponível apenas para as operações de compra.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo"> &nbsp;Casos de Uso - Exemplos</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Primeiro Exemplo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A) Compra de um fornecedor de São Paulo de um produto com alíquota interna de ICMS de 7%</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quantidade: 10 peças </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Valor Unitário = R$100,00</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Total = R$1.000,00</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS próprio: (BC) 1.000,00 * 7% = 70,00 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS- ST: (BC) (1.000,00 * 6.80% ) = 68,00 (ICMS-ST) &nbsp;(conforme Tabela do ANEXO III do Decreto) </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o Fornecedor for optante do Simples Nacional será acrescido 7% na aliquota do ANEXO III</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS- ST: (BC) (1.000,00 * 13.80% ) = 138,00 (ICMS-ST)  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Segundo Exemplo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">B) Compra de um fornecedor de Goiás de um produto com alíquota interna de ICMS de 25%</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quantidade: 10 peças </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Valor Unitário = R$100,00</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Total = R$1.000,00</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS próprio: (BC) 1.000,00 * 12% = 120,00 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS- ST: (BC) (1.000,00 * 25.85%) = 258,50 (ICMS-ST) &nbsp;(conforme Tabela do ANEXO III do Decreto) </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o Fornecedor for optante do Simples Nacional será acrescido 12% na aliquota do ANEXO III</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ICMS- ST: (BC) (1.000,00 * 37.85% ) = 378,50 (ICMS-ST)  </span></p>
+<p style="text-align: justify; margin: 32px 0px 8px 0px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p style="text-align: justify; margin: 8px 0px 8px 19px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

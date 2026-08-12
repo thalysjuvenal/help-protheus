@@ -1,0 +1,581 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Parâmetros</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Parâmetros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Sistema Protheus utiliza em suas rotinas configurações padronizadas ou específicas, chamadas de parâmetros.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Um parâmetro é uma variável que atua como elemento chave na execução de determinados processamentos. De acordo com seu conteúdo é possível obter diferentes resultados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as variáveis são iniciadas pelo prefixo “MV_”, e agem sobre diversas operações no Sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O módulo Coletor de Dados utiliza vários parâmetros, sendo que alguns deles são comuns a outros módulos do Sistema. Caso estes sejam alterados, o novo conteúdo será considerado para os demais módulos. Alguns parâmetros são apenas configurações genéricas, como configuração de periféricos (impressoras), datas de abertura, nomenclaturas de moedas, etc.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Veja a seguir a relação dos parâmetros utilizados pelo Coletor de Dados:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="18%" bgcolor="#ebf0ff" style="width:18%; height:18px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Nome</span></p>
+</td>
+<td valign="top" width="62%" bgcolor="#ebf0ff" style="width:62%; height:18px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela" style="text-align: center;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Descrição</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ACDCB0</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa quais os campos que utilizam o código interno CB0 para controle de codificação.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ACDSERI</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa a série da Nota Fiscal de Saída a ser gerada. </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ALTENDI</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite fazer o ajuste das etiquetas dos produtos com os armazéns e endereços lidos na medida em que é feito o inventário.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: No momento está sendo inventariado o armazém 01, endereço A01 e o produto X foi estocado errado, a leitura de sua etiqueta aponta para o armazém 01, endereço B01. Caso o parâmetro esteja configurado para 1 - Sim, a etiqueta do produto será corrigida para o endereço correto, caso contrário será informado que o produto lido é inválido.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ANAINV</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite a análise do inventário pelo Coletor.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBAJUQE</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite ajustar a quantidade por embalagem no relatório Etiqueta Produto NF. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T – Habilita o ajuste da quantidade por embalagem</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F – Desabilita o ajuste da quantidade por embalagem</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBATUD4</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ajusta o empenho no início da produção.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Sim </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBCLABC</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa o controle de classificação ABC para análise de mestre de inventário.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBCQEND</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Endereço padrão para endereçamento automático dos produtos enviados para C.Q, por meio da rotina Conferência - Mod. 2.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBENDCQ</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valida os endereços de inspeção para C.Q. separados por “;”. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Caso este parâmetro esteja em branco o sistema não faz a validação. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 98INSPECAO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBEXCNF</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Define se a Nota Fiscal será excluída pelo Protheus ou pelo Coletor de Dados (via radiofreqüência).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Protheus;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – RF (radiofreqüência)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBFCQTD</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Destaca a quantidade inventariada, toda vez que um produto passar pelo processo de inventário. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Ativado</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Desativado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBINVMD</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Modelo do inventário. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Contagens batidas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Estoque</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBIXBNF</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ponto de Entrada para emissão da Nota Fiscal de Saída.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPAJIM</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite o ajuste dos impostos antes da geração da Nota Fiscal de Entrada, por meio da rotina Conferência - Mod. 2.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim: ajusta os impostos antes da geração da nota.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Não: não ajusta os impostos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE001</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template SF2520E.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE002</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template A140EXC.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE003</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template A175GRV.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T = Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F = Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE004</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template A250ENOK.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE009</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT100AGR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE010</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT175ATU.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE012</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT340D3.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE013</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT460EST.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE014</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT680GREST.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F -Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE015</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MT682GREST</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE016</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MTA265E.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE017</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MTA650E.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE018</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template SD3250I.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE019</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template SF1100E.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE020</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template A100DEL.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPE021</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Habilita o Ponto de Entrada Template MS520VLD.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">T - Habilita</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">F - Desabilita</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBPESO</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa o peso do produto no ato do recebimento, por meio da rotina Conferência - Mod.2.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBREQD3</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo do movimento, deve estar devidamente cadastrado na tabela &nbsp;de “Tipo Movimentação” – SF5.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBVLAPI</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valida a quantidade do apontamento com a quantidade informada no início da produção.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBVLPAJ</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor máximo permitido no ajuste dos impostos antes da geração da Nota Fiscal de Entrada pela rotina Conferência - Mod. 2.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CBVQEOP</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valida no início da operação a quantidade informada com o saldo a produzir.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CFEMBS</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite a conferência da Nota Fiscal de Saída através do Monitor de Embarque Simples do Protheus (1=Nao;2=Sim)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CFENDIG</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica a exigência da conferência no processo de expedição.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim: a cada conferência de produtos diferentes, é obrigatória a conferência do endereço, mesmo que o endereço do produto em questão seja o mesmo do produto que foi conferido anteriormente.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não: a conferência de endereço é requisitada uma única vez, caso o endereço seja o mesmo.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CHKQEMB</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Confere quantidade de produto granel na embalagem RF (radiofreqüência) para código interno.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CODCB0</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código seqüencial de identificação do código de barras.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este código é gerado na impressão das etiquetas que utilizam o código interno (CB0).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CODINV</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código seqüencial do Mestre de Inventário. Este código é gerado, automaticamente, no momento em que um novo Mestre de Inventário é cadastrado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CONFEND</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o tipo de exigência para o produto.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim: exige que o endereço seja conferido na expedição. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não: exige somente a leitura das etiquetas dos produtos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CONFFIS</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Ativa a conferência física.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">S - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">N - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_CQ</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Local (Armazém) do controle de qualidade.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: 98</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_DATAFIS</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica a última data de encerramento de operações fiscais.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_DIVERPV</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Este parâmetro é referenciado a um código cadastrado na tabela de divergências (tabela CB4) e é utilizado na rotina Separação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">No momento da separação dos itens, caso não queira que o item em questão seja separado, deverá apontar a divergência contida neste parâmetro para que a rotina Separação não solicite mais o item e o mesmo seja estornado do Pedido de Vendas. Permitindo liberar, posteriormente, o item deste pedido e gerar uma nova separação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Esse tipo de operação é válido quando não se deseja fazer o estorno da Ordem de Separação, pois a mesma já se encontra em andamento.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_EANP2</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite utilizar a segunda parte da etiqueta no caso em que o tamanho seja insuficiente. Ao configurar o parâmetro igual a F, a leitura da segunda parte da etiqueta passa a ser permitida. Desta forma o sistema entende que é necessária a abertura de uma segunda caixa para a leitura.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ESTNEG</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se permite que os saldos em estoque dos produtos fique negativo, através de movimentação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">S - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">N - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IACD01</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O parâmetro deverá conter o &nbsp;código do local &nbsp;de impressão utilizado no programa de expedição. Este código se refere à tabela CB5 do módulo ACD.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IACD02</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O parâmetro deve conter o código do local &nbsp;de impressão utilizado no Pedido de Compra e/ou no Recebimento de Materiais, para impressão das etiquetas de identificação dos produtos. Este código se refere à tabela CB5 do módulo ACD.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IACD03</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O parâmetro deve conter o código do local de impressão utilizado na &nbsp;rotina de Identificação de Produto. Este código se refere à tabela CB5 do módulo ACD.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">MV_IMPAUT&nbsp;</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">Permite definir se imprime etiqueta no Pedido de Compras /Autorização de Entrega, quando utilizada rotina automática.&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">0- Nunca Imprime</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">1- Pergunta</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">2- Sempre</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">Conteúdo Padrão: 1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_IMPIP</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">Indica o momento da &nbsp;impressão da etiqueta de identificação do produto.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">1 - Na confirmação do Pedido de Compra</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">2 - No recebimento de materiais, ou seja, na confirmação da Pré-Nota</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">3 - Não Imprime</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_INFQEIN</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa a quantidade no início da operação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Sim </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_INVAUT</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Executa o acerto automático do Inventário.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não faz acerto automático.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Faz acerto automático somente pelo rádio.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Faz acerto automático somente pelo monitor.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">3 - Faz acerto automático pelo rádio e monitor.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_OSEP2UN</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se deve utilizar a 1a. unidade de medida, caso a quantidade a separar for menor que a 2a. unidade de medida, pois na rotina Separação o Sistema utiliza a 2a. unidade de medida.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela"> 0 - Não utiliza</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela"> 1 - Utiliza</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_PDEVLOC</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica qual ação deve ser realizada quando ocorre um estorno de movimento com controle de localização.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Redistribuir</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Localização Original</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Perguntar</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_RASTRO</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Determina a utilização do conceito de rastreabilidade dos lotes de produção.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">S - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">N - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_REGVOL</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se o &nbsp;volume de entrada deve ser registrado no recebimento, por meio da leitura da etiqueta de volume.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - &nbsp;Não Registra: será solicitada a quantidade de volumes e o Sistema emitirá as etiquetas de volume.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - &nbsp;Registra: será solicitada a leitura de uma etiqueta temporária, para que seja habilitada na Tabela CB0.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_REMIEMB</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informa se a etiqueta do produto será reimpressa no processo de embalagem. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_RESTNFE</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica a restrição do uso de pedidos bloqueados no recebimento de materiais.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_ROTV170</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Define o roteiro de execução dos processos da expedição.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Onde: 00 ou 01 - Separação, 02 - Embalagem, 03 - Gera NFS, 04 - Imprime NFS, 05 - Imprime Etiquetas Oficiais de Volume, 06 - Embarque. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: “01*02*03*04*05*06*”. Sendo assim a rotina Expedição Ligada, além de respeitar a parametrização da ordem de separação, também respeitará este roteiro para sua execução.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_SELVAR</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite selecionar &nbsp;a opção para digitar uma quantidade variável. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 – Ativado: exibe a opção para alterar a quantidade;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 – Desativado: não exibe a opção para alterar a quantidade.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_SGQTDOP</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sugere inicialização do saldo da OP a ser apontada para a Operação, nas rotinas de Produção PCP - Mod 1 e Produção PCP - Mod 2 .</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_SOLOPEA</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite informar o código do operador.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Não</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_TMCBRP</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Contém o tipo de movimentação para requisição de processo.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_TMPAD</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo de movimentação padrão para produção.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_USUINV</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código interno serial por contagem de inventário, de uso interno do sistema.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este parâmetro não deve ser alterado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VLDOPER</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica se deve validar as operações no apontamento na rotina Produção PCP - &nbsp;Mod. 2</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VLDREQ</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verifica a validação da quantidade a ser produzida com a quantidade requisitada para a OP.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Valida na primeira operação</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2 - Valida na última operação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VLDTINV</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite bloquear o inventário por data.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não: o Sistema bloqueia o produto ou endereço no momento em que iniciar a contagem física e é desbloqueado automaticamente ao ser efetuado o acerto de inventário. Para este caso, o parâmetro MV_INVAUT deve, obrigatoriamente, estar configurado com ''1 - Sim".</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim: o Sistema bloqueia o produto ou endereço no momento em que iniciar a contagem física e é desbloqueado somente com a virada de saldo do dia.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="18%" style="width:18%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VQTDINV</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="middle" width="62%" style="width:62%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Permite a digitação da quantidade na rotina de Inventário, quando utilizado o código interno (CB0).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">0 - Não</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1 - Sim</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo" style="font-size: 8pt; font-family: 'Verdana'; color: #000000;"> </span><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para alterar o conteúdo dos parâmetros envolvidos no Módulo Coletor de Dados, veja o tópico <a href="cfgx017.htm" target="_top" class="weblink">Parâmetros</a> no Módulo Configurador.</span></p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

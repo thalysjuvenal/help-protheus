@@ -1,0 +1,54 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Indicadores - Fórmulas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Indicadores (Fórmulas)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem como objetivo criar indicadores, que são baseados em uma fórmula matemática. Será utilizado o banco de variáveis (funções) e valores constantes para montagem da fórmula.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cadastramento é através da rotina de Configuração - Indicadores, ao acessar a opção Indicadores (Fórmulas) será apresentado um browse contendo os Indicadores.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_Topicos"><span class="f_Topicos">Para incluir um Indicador (Fórmula):</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. Na janela de Indicador (Fórmula), selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a tela para realizar a inclusão.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Na inclusão de um indicador obrigatoriamente deve ser informado o código do indicador, o nome do indicador, a classificação do indicador e a fórmula do indicador que deverá conter variáveis e/ou valores constantes. Alem destas informações, pode ser informada uma descrição detalhada do indicador, unidade de medida e formato do resultado, a meta a ser atingida no cálculo da fórmula, e indicar quais parâmetros terão conteúdo fixo no indicador e quais deverão ser obrigatoriamente preenchidos na consulta. </span></p>
+<p class="p_Topicos"><span class="f_Topicos">2. A tela de inclusão de indicador é dividida em 4 pastas: Fórmula, Avaliação Resultado, Visualização dos Parâmetros e Conteúdo dos Parâmetros. </span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">A seguir será detalhada cada pasta separadamente.</span></p>
+<p class="p_Exemplo" style="margin: 0px 0px 11px 62px;"><span class="f_Exemplo">Fórmula</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A pasta Fórmula é a principal pasta, onde deve ser informada a fórmula do indicador. Para criar a fórmula basta ir adicionando as variáveis ou valores constantes, utilizando os operadores aritméticos e os parênteses.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">As variáveis adicionadas na fórmula são marcadas com o símbolo ‘@’ no início e no fim do código da variável. E os valores constantes ficam entre dois ‘#‘.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Todas as variáveis devem retornar um valor numérico para que seja adicionada corretamente na expressão.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo" style="margin: 0px 0px 11px 62px;"><span class="f_Exemplo">Avaliação Resultado</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A pasta Avaliação Resultado é onde deve ser informada a unidade de medida do resultado, o formato do resultado (tamanho e quantidade de casas decimais) e a meta a ser atingida pelo valor calculado.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O valor esperado no resultado (meta) pode ser cadastrado como: maior que, maior que ou igual a, menor que, menor que ou igual a, dentro do intervalo, fora do intervalo, igual ou diferente de.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Na consulta de Indicadores, o valor calculado é comparado com a meta, e se não estiver na condição definida aqui, o valor ficará na cor vermelho para que fique bem nítido ao usuário que opera o sistema.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo" style="margin: 0px 0px 11px 62px;"><span class="f_Exemplo">Visualização dos Parâmetros</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A pasta Visualização dos Parâmetros serve apenas para visualizar os parâmetros contidos nas variáveis utilizadas na fórmula do indicador. </span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">No quadro Parâmetros por Variável são exibidas todas as variáveis e seus respectivos parâmetros.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">No quadro Parâmetros comuns entre as variáveis são apresentados apenas os parâmetros que estão presentes em todas as variáveis envolvidas na fórmula e não em apenas uma variável. São apenas estes parâmetros que os usuários poderão preencher na consulta aos indicadores, pois qualquer filtro que o usuário deseja aplicar deve ser aplicado em todas as variáveis envolvidas.</span></p>
+<p style="margin: 0px 0px 11px 38px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Exemplo" style="margin: 0px 0px 11px 62px;"><span class="f_Exemplo">Conteúdo dos Parâmetros</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A pasta Conteúdo dos Parâmetros é utilizada para fixar conteúdo para determinados parâmetros e para definir os parâmetros com preenchimento obrigatório. </span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Na grade do lado esquerdo são definidos os parâmetros com conteúdo fixo no indicador em questão. Nesta parte é possível fixar conteúdo para aqueles parâmetros existentes em apenas uma ou outra variável, como é o caso dos parâmetros AREA_DE e AREA_ATE, que são utilizados em apenas uma das variáveis contidas na fórmula deste indicador.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Porém a grade de parâmetros obrigatórios apresenta apenas os parâmetros comuns a todas as variáveis. Neste caso os parâmetros AREA_DE e AREA_ATE não estarão disponíveis para serem selecionados.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Preencha os campos conforme orientação do help de campo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Confira os dados e confirme a inclusão.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

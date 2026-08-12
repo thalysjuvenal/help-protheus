@@ -1,0 +1,197 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Utilidade - Venezuela</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Utilidade</span></p>
+<p class="p_CorpodoTexto"><img src="ven.jpg" width="27" height="18" border="0" alt="ven"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Efetuar os cálculos de utilidades (benefício de final de ano) e eventual(ais) antecipação(ões) ao funcionário durante o ano de acordo com a <a href="sigagpe_ven_utilidade_base_legal.htm">legislação</a>, utilizando roteiros padrões específicos para tal e gravando as informações no arquivo de movimentos mensais (SRC) para posterior visualização e manutenção.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">De acordo com a legislação, a empresa deverá repartir com os trabalhadores ao menos 15% dos seus benefícios líquidos. Porém, o cálculo de utilidades não levará em conta o valor do lucro da empresa, mas sim os salários dos próprios colaboradores. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Sendo assim, a distribuição equivale à quantidade de dias que pode variar entre 15 e 120, não menos e nem mais, de acordo com convenção coletiva de trabalho.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo das utilidades será feito uma vez ao ano, através do roteiro padrão "UTF". A empresa tem o prazo de dezembro a fevereiro do ano posterior para realizar o pagamento. Porém, durante o ano em exercício pode haver antecipações, uma ou mais vezes, de dias de salário.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo de antecipação de utilidades é realizado pelo roteiro padrão "UTA", sendo que no momento do cálculo deve-se informar os dias ou o percentual a ser antecipado aos funcionários através dos parâmetros de configuração do roteiro de cálculo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No cálculo final, deve-se considerar os dias de utilidades e descontar os valores referentes às antecipações, buscando-os no arquivo de movimento acumulado (SRD).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os dias de pagamento e o tipo de antecipação devem ser devidamente informados na tabela auxiliar "S011 – Utilidades".</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Fórmula para cálculo – Antecipação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Antecipação em Dias:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">(Salários referentes aos meses trabalhados/360)*Dias de Antecipação informados pelo usuário</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Antecipação em %:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">((Salários referentes aos meses trabalhados/360)*Dias de Utilidades)*Percentual informado pelo usuário</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Fórmula para cálculo – Pagamento Final:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">((Salários referentes aos meses trabalhados/360)*Dias de Utilidades)–Valor de Antecipações</span></td></tr></table></div><p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo:</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">Antecipação realizada em abril:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2">Parâmetro de cálculo informado com 15 dias.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 77px;"><table align="center" width="90%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" bgcolor="#ebf0ff" style="width:75px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jan</span></p>
+</td>
+<td valign="middle" width="68" bgcolor="#ebf0ff" style="width:68px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fev</span></p>
+</td>
+<td valign="middle" width="74" bgcolor="#ebf0ff" style="width:74px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Mar</span></p>
+</td>
+<td valign="middle" width="71" bgcolor="#ebf0ff" style="width:71px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Abr</span></p>
+</td>
+<td valign="middle" width="181" bgcolor="#ebf0ff" style="width:181px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cálculo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" style="width:75px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="68" style="width:68px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="181" style="width:181px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">4000/360 * 15 = 166,66</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">Antecipação realizada em outubro:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2">Parâmetro de cálculo informado com 20 dias.</span></td></tr></table></div><div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 76px;"><table align="center" width="90%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" bgcolor="#ebf0ff" style="width:75px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jan</span></p>
+</td>
+<td valign="middle" width="74" bgcolor="#ebf0ff" style="width:74px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fev</span></p>
+</td>
+<td valign="middle" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Mar</span></p>
+</td>
+<td valign="middle" width="82" bgcolor="#ebf0ff" style="width:82px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Abr</span></p>
+</td>
+<td valign="middle" width="79" bgcolor="#ebf0ff" style="width:79px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Mai</span></p>
+</td>
+<td valign="middle" width="80" bgcolor="#ebf0ff" style="width:80px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jun</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" style="width:75px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="81" style="width:81px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="82" style="width:82px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="79" style="width:79px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="80" style="width:80px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" bgcolor="#ebf0ff" style="width:75px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jul</span></p>
+</td>
+<td valign="middle" width="74" bgcolor="#ebf0ff" style="width:74px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Ago</span></p>
+</td>
+<td valign="middle" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Set</span></p>
+</td>
+<td valign="middle" width="82" bgcolor="#ebf0ff" style="width:82px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Out</span></p>
+</td>
+<td colspan="2" valign="middle" width="153" bgcolor="#ebf0ff" style="width:153px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cálculo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="75" style="width:75px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="top" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="top" width="82" style="width:82px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td colspan="2" valign="top" width="153" style="width:153px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">10000/360 * 20 = 555,55</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">Pagamento final realizado em dezembro:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 76px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos2">90 dias.</span></td></tr></table></div><div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 76px;"><table align="center" width="90%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" bgcolor="#ebf0ff" style="width:75px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jan</span></p>
+</td>
+<td valign="middle" width="74" bgcolor="#ebf0ff" style="width:74px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Fev</span></p>
+</td>
+<td valign="middle" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Mar</span></p>
+</td>
+<td valign="middle" width="82" bgcolor="#ebf0ff" style="width:82px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Abr</span></p>
+</td>
+<td valign="middle" width="79" bgcolor="#ebf0ff" style="width:79px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Mai</span></p>
+</td>
+<td valign="middle" width="80" bgcolor="#ebf0ff" style="width:80px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jun</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" style="width:75px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="81" style="width:81px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="82" style="width:82px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="79" style="width:79px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="80" style="width:80px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" bgcolor="#ebf0ff" style="width:75px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Jul</span></p>
+</td>
+<td valign="middle" width="74" bgcolor="#ebf0ff" style="width:74px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Ago</span></p>
+</td>
+<td valign="middle" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Set</span></p>
+</td>
+<td valign="middle" width="82" bgcolor="#ebf0ff" style="width:82px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Out</span></p>
+</td>
+<td valign="middle" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Nov</span></p>
+</td>
+<td valign="middle" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Dez</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="75" style="width:75px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="74" style="width:74px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="81" style="width:81px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="82" style="width:82px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">1000,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td colspan="2" valign="middle" width="149" bgcolor="#ebf0ff" style="width:149px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Antecipações</span></p>
+</td>
+<td colspan="2" valign="middle" width="163" bgcolor="#ebf0ff" style="width:163px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Cálculo Final</span></p>
+</td>
+<td colspan="2" valign="middle" width="153" bgcolor="#ebf0ff" style="width:153px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="149" style="width:149px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">166,66+555,55=722,21</span></p>
+</td>
+<td colspan="2" valign="top" width="163" style="width:163px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">12000/360*90=3000</span></p>
+</td>
+<td colspan="2" valign="top" width="153" style="width:153px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: right;"><span class="f_FontedaTabela">3000-722,21=2277,79</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

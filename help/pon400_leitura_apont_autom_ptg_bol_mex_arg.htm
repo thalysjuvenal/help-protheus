@@ -1,0 +1,102 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Leitura/Apontamento automáticos</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Leitura/Apontamento automáticos</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 38px;"><img src="ptg.jpg" width="27" height="15" border="0" alt="ptg"><span class="f_Heading1"> </span><img src="bol.jpg" width="27" height="18" border="0" alt="bol"><span class="f_Heading1"> </span><img src="mex.jpg" width="27" height="18" border="0" alt="mex"><span class="f_Heading1"> </span><img src="arg.jpg" width="27" height="18" border="0" alt="arg"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Protheus, através da rotina "Schedule" disponível no ambiente Configurador, permite agendar a execução automática de rotinas e relatórios, em horários e datas preestabelecidos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A partir dessa ferramenta é possível criar um processo especial para agendar previamente a execução do programa PONJGERA.PRX, que efetua a geração física do calendário no ambiente Ponto Eletrônico.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Por ser um processo considerado "Técnico", em razão dos procedimentos e campos solicitados para o agendamento, recomenda-se que essa configuração seja acompanhada e/ou realizada por um profissional de informática da sua empresa.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Especificações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na instalação do sistema, o programa PONJGERA é disponibilizado no diretório "..protheus10/my projects/samples/source/ponto eletronico", e pode ser personalizado conforme a necessidade. Após <a href="pon400_compilado.htm">compilado</a> via Protheus IDE estará disponível no repositório para realização do agendamento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No campo "Ação" do <a href="pon400_schedule.htm">schedule</a>, deve ser informada a função e respectivos parâmetros para execução do agendamento, sendo a estrutura a seguinte:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">u_GeraScheduler ("EE","FF","PROCESSO","PERIODO","NUMPAGTO",”DEPARTAMENTO”,”CENTRODECUSTO”,LFILIAL) &nbsp; </span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">Onde cada parâmetro deve conter:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="83%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" bgcolor="#efeff8" style="width:24%; background-color:#efeff8; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetros</span></p>
+</td>
+<td valign="top" width="82%" bgcolor="#efeff8" style="width:82%; background-color:#efeff8; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição da Ação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"EE"  </span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código da empresa a ser processada, conforme informado no arquivo SIGAMAT.EMP.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: "01"</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"FF"</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código da filial da empresa a ser processada, conforme informado no arquivo SIGAMAT.EMP.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: "02"</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"PROCESSO"</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código &nbsp;do Processo (conteúdo obrigatório).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"PERIODO"</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código &nbsp;do Período (conteúdo obrigatório).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"NUMPAGTO" &nbsp; </span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código &nbsp;de Pagamento (conteúdo obrigatório).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"DEPARTAMENTO”</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código do Departamento (conteúdo opcional, se não informado, todos os departamentos serão considerados).realizar a leitura das marcações.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">"CENTRODECUSTO”</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Informe o código do Centro de Custo (conteúdo opcional, se não informado, todos os centro de custos serão considerados).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="24%" style="width:24%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">LFILIAL</span></p>
+</td>
+<td valign="top" width="82%" style="width:82%; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Defina:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">.T. (True - Verdadeiro) – para que a leitura/apontamento seja realizada somente para a filial especificada no "FF".</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">.F. (False - Falso) - serão processadas todas as filiais, uma a uma.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Consulte as orientações de help do <a href="msschedule.htm" target="_top" class="weblink">Schedule</a> para mais informações.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

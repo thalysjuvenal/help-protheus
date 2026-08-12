@@ -1,0 +1,61 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Cálculo do SLA</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Cálculo do SLA</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O SLA (Service Level Agreement), consiste em um acordo de nível de serviço para entrga de determinado ítem por prazo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na parte inferior da tela de Pendências, é possível visualizar as tarefas previstas para o recurso selecionado. Os led's identificam &nbsp;se estas tarefas já estão adiantadas, atrasadas ou em andamento. Os led's são apresentados de acordo com o cálculo do SLA. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Como ocorre o cálculo do SLA</span></p>
+<p class="p_ExemploTopico"><span class="f_ExemploTopico">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">- Data Início SLA: 10/05/10</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">- Data Fim do SLA: 20/05/10</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O Prazo é de 11 dias para conclusão da tarefa.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Total de horas: 11 dias x 7,5 hrs/dia = 82,5 horas totais para conclusão. </span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto" style="font-weight: bold;">Tarefa atrasada</span><span class="f_ExemploTexto">.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">O usuário entrou no sistema e começou a execução na data 12/05/10 - 09:22 hrs e sua porcentagem de execução da tarefa está menor que 28,92%</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Ao converter minutos em horas: 22 min/60min(1h) = 0,3667</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Retirando a diferença de horas considerando a hora padrão utilizada por um calendário genérico iniciando as 08:00h: </span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">09:00h – 08:00h (esta hora deve ser considerada a primeira da execução do usuário no dia. Caso não seja executada nenhuma tarefa naquele dia deve-se considerar 08:00h). &nbsp;= 1:00hr.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Sendo assim, ((3 dias x 7,5h/dia + 1,36666)/82,5)*100 = 28,92%.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Diferença de atraso = Porcentagem que deveria estar executada - porcentagem executada pelo usuário: Assim, temos que:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Diferença de atraso = 28,92 – 28,00(exemplo) = 0,92</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Em horas, temos que:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">100 % - 82,5 horas</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">0,92 % - y horas</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">y horas = 0,759 * 60min = 46 minutos (EM ATRASO!!!)</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto" style="font-weight: bold;">Tarefa em Andamento:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A porcentagem do usuário for exatamente igual a 28,92%.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto" style="font-weight: bold;">Tarefa Adiantada:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">A porcentagem for maior que 28,92% e/ou a tarefa ainda não começou a execução, ou ainda iniciou-se antes da data inicio da tarefa.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para que o cálculo de SLA seja considerado, é necessário que se preencha a Etapa x Habilidade de cada colaborador. Efetue o cadastro dos lideres e liderados em Call Center – pela rotina <a href="tmka530f.htm" target="_top" class="weblink">Responsáveis SLA</a> &nbsp;para que se tenha o relacionamento da equipe.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

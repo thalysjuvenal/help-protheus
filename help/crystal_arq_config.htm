@@ -1,0 +1,45 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Arquivos de Configurações</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Arquivos de Configurações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar a integração do </span><span class="f_CorpodoTexto" style="font-style: italic;">Crystal Reports</span><span class="f_CorpodoTexto">, são necessários que os seguintes arquivos de configurações, estejam localizados no diretório do remote do Microsiga Protheus®:</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">CRYSINI.INI</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este arquivo contém informações sobre o diretório do SYSTEM e do RootPath do Microsiga Protheus®. Ele é criado automaticamente pela integração com o </span><span class="f_CorpodoTexto" style="font-style: italic;">Crystal Reports</span><span class="f_CorpodoTexto">, no primeiro acesso à algum relatório. Pode apresentar o seguinte conteúdo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SXS=&lt;Diretório System do Protheus&gt;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">DATA=&lt;Diretório RootPath do Protheus&gt;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">EXPORT=[Diretório para exportação de relatórios]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">LOG=[Identifica se deve ser criado arquivo de LOG . Definir esta chave com o valor 1 ou 0]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">DLL=[Identifica se o acesso as SXS será realizado via DLL. Definir esta chave com o valor 1 ou 0]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PRINT=[Identifica se deve ser exibido a opção para impressão dos relatórios. Definir esta chave com o valor 1 ou 0]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">AUTO=[Identifica se será realizada a auto configuração do caminho do System do Protheus. Definir esta chave com o valor 1 ou 0]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">VERSION=[Caso seja necessário acessar arquivos do tipo Dbase nos relatórios, e alguma tabela contenha algum campo memo, será necessário utilizar o </span><span class="f_CorpodoTexto" style="font-style: italic;">driver</span><span class="f_CorpodoTexto"> ODBC para FOX PRO (ou Visual FOX PRO) e definir esta chave com o valor 4]</span></p>
+<p class="p_CorpodoTexto"><span style="width:10px">&nbsp;</span><span class="f_CorpodoTexto">Sendo:</span></p>
+<p class="p_CorpodoTexto"><span style="width:10px">&nbsp;</span><span class="f_CorpodoTexto">1 – Ativado </span></p>
+<p class="p_CorpodoTexto"><span style="width:10px">&nbsp;</span><span class="f_CorpodoTexto">0 - Desativado</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">CRWINI.INI</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este arquivo deve ser criado pelo usuário no caso de não ser necessário utilizar os arquivos SX1 e SX2 para a integração com os relatórios do Crystal Reports. Sem a utilização destes arquivos, a geração do relatório é mais rápida, porém, se perde a integração com o arquivo de perguntas (SX1), e com a troca automática de arquivos de acordo com a empresa utilizada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que isto aconteça, basta inserir dentro deste arquivo a seguinte entrada:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">[SXS]</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SX1=?</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">SX2=?</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso queira seguir o padrão da integração, (o procedimento padrão consiste em abrir e utilizar estar tabelas), basta retirar a referência das tabelas de dentro deste arquivo.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

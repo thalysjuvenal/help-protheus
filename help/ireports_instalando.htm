@@ -1,0 +1,54 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="ireports.htm?ireports_instalando.htm"; }
+else { parent.lazysync('ireports_instalando.htm'); }
+//-->
+</script>
+   <title>Instala&#231;&#227;o</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Instala&ccedil;&atilde;o</span></p>
+<p class="p_Subtitulo2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo2">Prepara&ccedil;&atilde;o do servidor:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ap&oacute;s a instala&ccedil;&atilde;o do Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">&reg;</span><span class="f_CorpodoTexto"> 10, deve ser utilizado o “wizard” para configura&ccedil;&atilde;o e ativa&ccedil;&atilde;o do servidor de “web-service”. Ap&oacute;s a instala&ccedil;&atilde;o, o iReport deve estar dispon&iacute;vel na lista de servi&ccedil;os.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A partir do “root” do Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">&reg;</span><span class="f_CorpodoTexto"> a seguinte estrutura deve estar dispon&iacute;vel.</span></p>
+<p class="p_CorpodoTexto"><img src="ireports_001.jpg" width="484" height="243" border="0" alt="ireports_001"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A pasta iReport deve conter os seguintes arquivos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">iReportRun.jar </span><span class="f_Topicos">–</span><span class="f_Topicos"> Biblioteca para execu&ccedil;&atilde;o do relat&oacute;rio a partir do Protheus.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">version.ctrl </span><span class="f_Topicos">–</span><span class="f_Topicos"> Arquivo de controle de vers&atilde;o.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na pasta lib, devem estar todas as bibliotecas (arquivos .jar) necess&aacute;rios para execu&ccedil;&atilde;o dos relat&oacute;rios, o conte&uacute;do desta pasta, deve ser o da pasta lib do iReports, junto com as bibliotecas da pasta “setup\commons” e os “drivers” jdbc para acesso ao banco de dados conforme necessidade.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na pasta reports, devem ser gravados os relat&oacute;rios que forem criados usando o iReports.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Os arquivos para instala&ccedil;&atilde;o podem ser encontrados na pasta &quot;</span><span class="f_CorpodoTexto" style="font-style: italic;">setup&quot;</span><span class="f_CorpodoTexto">.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os seguintes par&acirc;metros devem ser configurados no ambiente.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">MV_IRDB</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Nome do banco de dados usado pelo iReport.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: ERPDADOS</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">MV_IRDBPOR</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Porta de conex&atilde;o do banco de dados, pode ser deixado em branco para uso da porta padr&atilde;o. </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: </span><span class="f_Topicos">2040</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">MV_IRDBURL</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Endere&ccedil;o do bando de dados para uso do iReport.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: 127.0.0.1 </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">MV_IRWS </span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Topicos">URL do “web </span><span class="f_Conttopicos">service” que responder&aacute; as requisi&ccedil;&otilde;es.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: localhost/ws</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Subtitulo2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo2">Prepara&ccedil;&atilde;o do ambiente de desenvolvimento:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No ambiente de desenvolvimento, deve ser instalado o Java JDK 1.5 ou superior, iReports 1.3.0 ou superior e o Microsiga Protheus</span><span class="f_CorpodoTexto" style="font-size: 5pt; vertical-align: super;">&reg;</span><span class="f_CorpodoTexto"> 10.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para utiliza&ccedil;&atilde;o do </span><span class="f_CorpodoTexto" style="font-style: italic;">wizard</span><span class="f_CorpodoTexto">, &eacute; necess&aacute;rio copiar o arquivo “microsigaPlugin.xml” para a pasta </span><span class="f_CorpodoTexto" style="font-style: italic;">plugins</span><span class="f_CorpodoTexto"> e o arquivo &quot;microsigaPlugin.jar” para a pasta “lib” do iReports, nesta pasta deve ser copiado todos os arquivos da pasta </span><span class="f_CorpodoTexto" style="font-style: italic;">commons</span><span class="f_CorpodoTexto"> e os </span><span class="f_CorpodoTexto" style="font-style: italic;">drivers</span><span class="f_CorpodoTexto"> jdbc necess&aacute;rio para conex&atilde;o com o banco de dados.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Os arquivos para instala&ccedil;&atilde;o podem ser encontrados na pasta </span><span class="f_CorpodoTexto" style="font-style: italic;">Setup</span><span class="f_CorpodoTexto">.</span></td></tr></table></div><p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">&nbsp;</span></p>
+<p class="p_Subtitulo2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo2">Prepara&ccedil;&atilde;o do cliente:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nas esta&ccedil;&otilde;es que forem executar o iReports &eacute; necess&aacute;rio a instala&ccedil;&atilde;o do Java 1.5 ou superior (JRE), a vari&aacute;vel de ambiente “path”, deve ser configurada para permitir a execu&ccedil;&atilde;o do programa java.exe de qualquer pasta do sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na primeira execu&ccedil;&atilde;o de um relat&oacute;rio criado com o iReports, as bibliotecas necess&aacute;rias para execu&ccedil;&atilde;o ser&atilde;o instaladas automaticamente no cliente.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,457 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>IRRF-BRA</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">IRRF</span></p>
+<p class="p_CorpodoTexto"><img src="bra.jpg" width="27" height="15" border="0" alt="bra"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">IRRF</span><span class="f_CorpodoTexto"> (Imposto de Renda Retido na Fonte) é calculado automaticamente pelo sistema, obedecendo as seguintes prioridades:</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Quando o Fornecedor é Pessoa Física:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">O sistema considera a <a href="cfgx011.htm" target="_top" class="weblink">Tabela de IRRF</a></span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Quando o Fornecedor é Pessoa Jurídica:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Verifica o Cadastro de Naturezas, através da informação dos campos </span><span class="f_Topicos" style="font-weight: bold;">Calcula IRRF</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Porc. IRRF</span><span class="f_Topicos">;</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Parâmetro <a href="fina050_parametros.htm">MV_ALIQIRF</a>.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O sistema efetua o cálculo do IRRF de acordo com a Tabela Progressiva para Fornecedor Pessoa Jurídica, nos casos de representantes comerciais autônomos, que exerçam, exclusivamente, a mediação para a realização de negócios mercantis, quando praticada por conta de terceiros. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para que o cálculo seja efetuado, é necessário, ao incluir um título de contas a pagar, associar um Fornecedor (pessoa jurídica e com o campo<a href="mata020_irrf_prog.htm" class="weblink"> IRRF Prog.</a> preenchido com </span><span class="f_FontedaTabela" style="font-weight: bold;">Sim</span><span class="f_FontedaTabela">).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamentos comuns para pessoa física e jurídica:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O sistema também utiliza os seguintes parâmetros para compor o cálculo de IRRF no Contas a Pagar:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="fina050_parametros.htm">MV_VENCIRF</a> - Indica se o título de IR será gerado a partir da data de emissão, vencimento ou contabilização do título.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="fina050_parametros.htm">MV_VLRETIR</a> - Especifica o </span><span class="f_Topicos" style="font-weight: bold;">valor mínimo</span><span class="f_Topicos"> para dispensa de retenção de IRRF. Neste caso, o título com valor inferior a este parâmetro não será gerado e o IR será igual a zero.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="fina050_parametros.htm">MV_VCTIRPF</a> - Gera o IRPF de forma diferenciada por data, quando se tratar de um título a pagar sendo o fornecedor uma pessoa física.</span></td></tr></table></div><p style="text-align: justify; margin: 0px 0px 0px 34px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao informar </span><span class="f_CorpodoTexto" style="font-weight: bold;">E</span><span class="f_CorpodoTexto"> no conteúdo do parâmetro, o título referente ao IRRF é gerado a partir da data de emissão do título. Ao informar </span><span class="f_CorpodoTexto" style="font-weight: bold;">V</span><span class="f_CorpodoTexto"> é gerado a partir da data de vencimento do título. Se for </span><span class="f_CorpodoTexto" style="font-weight: bold;">C</span><span class="f_CorpodoTexto">, será gerado a partir da data de contabilização do título (aplicação prática abaixo).</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 39px;"><span class="f_Importante" style="color: #00468c;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se não for criado o parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_VCTIRPF</span><span class="f_FontedaTabela"> o sistema manterá o tratamento para gerar o imposto de IRRF de acordo com o parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_VENCIRF</span><span class="f_FontedaTabela">, tanto para pessoa física como para jurídica.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática 1 - Fornecedor Pessoa Física:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao considerar na inclusão de um título a pagar um fornecedor que seja </span><span class="f_CorpodoTexto" style="font-weight: bold;">Pessoa Física</span><span class="f_CorpodoTexto">, definir na Tabela de IRRF o percentual de 3% e utilizar uma natureza que calcule IRRF com o percentual de 8%, na informação do valor de um título de R$ 1.000,00, o sistema irá preencher automaticamente o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">IRRF</span><span class="f_CorpodoTexto"> com o valor de R$ 30,00 (considerando a tabela de IRRF e não o Cadastro de Natureza).</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 39px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Verifique que o sistema abate o valor do IRRF do valor original do título. Utilizando o exemplo acima, ao informar o valor de 1.000,00 para o título, o sistema o converte para 970,00 (abatendo os 30,00 referentes ao IRRF).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">No momento da inclusão, o sistema gera um título a pagar do tipo TX com o valor do IRRF calculado para a União.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática 2 - Fornecedor Pessoa Jurídica:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao definir a alíquota de 3% no parâmetro <a href="fina050_parametros.htm">MV_ALIQIRF</a> e uma natureza que calcule IRRF com percentual de 8%, na inclusão de um título de R$ 1.000,00, o sistema irá preencher o campo "IRRF" com o valor de R$ 80,00 (referente ao cadastro de naturezas).</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática 3 - Retenção de IRRF na geração de títulos a pagar com o parâmetro MV_VCTIRPF:</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo" style="font-style: normal;">Pela Emissão - E</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 7.300,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 2.700,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 2.700,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/09/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 12/10/2006</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 10/10/2006</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 60px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo" style="font-style: normal;">Pelo Vencimento - V</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 7.300,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 2.700,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 2.700,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/09/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 12/10/2006</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 10/11/2006</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 60px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo" style="font-style: normal;">Pela Contabilização - C</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 7.300,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 2.700,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 2.700,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/09/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 12/10/2006</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 10/10/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de contabilização - 01/09/2006</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática 4 - Retenção de IRRF na geração de títulos a pagar com o parâmetro MV_VENCIRF e MV_MP447, de acordo com a Medida Provisória 447/2008.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As datas de vencimento dos títulos de imposto gerados (IRRF e INSS) serão calculadas até o dia 20 do mês subseqüente.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="1" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Imposto</span></p>
+</td>
+<td valign="top" width="104" bgcolor="#ebf0ff" style="width:104px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conf. Parâmetro</span></p>
+</td>
+<td valign="top" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Emissão título original</span></p>
+</td>
+<td valign="top" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento título original</span></p>
+</td>
+<td valign="top" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vcto. Real título original</span></p>
+</td>
+<td valign="top" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de Vencimento</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF</span></p>
+</td>
+<td valign="middle" width="104" style="width:104px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Emissão (MV_VENCIRF)</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">21/11/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20/12/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">22/12/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">19/12/08</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF</span></p>
+</td>
+<td valign="middle" width="104" style="width:104px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento (MV_VENCIRF)</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">21/11/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20/12/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">22/12/08</span></p>
+</td>
+<td valign="middle" width="76" style="width:76px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">20/01/09</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Outro item a ser observado é que, o parâmetro <a href="fina050_parametros_2.htm">MV_MP447</a>, só será considerado para o cálculo do vencimento de IRRF e INSS, se o título tiver data de ocorrência (Emissão ou Vencimento) a partir de 01/11/08. No exemplo dado, tanto a data de emissão quanto a de vencimento serão contempladas neste parâmetro.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamento diferenciado na geração dos impostos de IRRF de acordo com o artigo 34 da lei nº 10.833, parâmetro MV_VENCCRC.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As entidades da administração pública federal, atendendo ao disposto no artigo 34 da lei n. 10.833 estão obrigadas a efetuar retenções na fonte, em títulos a pagar, para o Imposto de Renda, CSLL, COFINS e PIS/PASEP.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para atender a esta exigência da legislação é necessário configurar o parâmetro <a href="fina050_parametros_2.htm">MV_VENCCRC</a> conforme abaixo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetro</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_VENCCRC</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica os códigos de retenções de IRRF que terão o mesmo tratamento dos títulos de PIS, COFINS e CSLL quanto ao vencimento.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conteúdo Padrão</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">6147#6175#6188#8739#8767#6190</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="margin: 0px 0px 0px 4px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #00468c;">&nbsp;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação Prática 1 - Retenção de IRRF na geração de títulos a pagar com o parâmetro MV_VENCCRC:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 9.850,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 150,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 150,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/09/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 19/09/2006</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 13/10/2006</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 60px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 39px;"><span class="f_Importante" style="color: #00468c;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se não for criado o parâmetro <a href="fina050_parametros_2.htm">MV_VENCCRC</a> o sistema manterá o tratamento padrão do sistema, definido pelo parâmetro <a href="fina050_parametros_2.htm">MV_VENCIRF</a> e que atende ao disposto no artigo 70 da lei 11.196 de 21/11/2005. Pelo exemplo apresentado e, de acordo com o parâmetro MV_VENCIRF o vencimento do título de IRRF seria dia 10/10/06.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 60px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamento diferenciado na geração dos impostos de IRRF de acordo com o artigo 70 da lei nº 11.196 de 21/11/2006.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este tratamento visa gerar o título de IRRF com vencimento diferenciado quando se tratar de títulos a pagar gerados no mês de dezembro de 2006 ou dezembro de 2007.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo 1 - No mês de dezembro de 2006, os recolhimentos serão efetuados:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 19px 32px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">a.</span></td><td><span class="f_Topicos">Até o 3º (terceiro) dia útil do decênio subsequente, para os fatos geradores ocorridos no 1º e 2º decênios.:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 9.850,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 150,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 150,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/12/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 13/12/2006</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 13/12/2006</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 19px 33px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="18"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">b.</span></td><td><span class="f_Topicos">Até o último dia útil do 1º (primeiro) decênio do mês de janeiro de 2007, para os fatos geradores ocorridos no 3º (terceiro) decênio.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 9.850,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 150,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 150,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 22/12/2006</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 10/01/2007</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 10/01/2007</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo II - No mês de dezembro de &nbsp;2007, os recolhimentos serão efetuados:</span></p>
+<p class="p_Topicos"><span class="f_Topicos">a. Até o 3º (terceiro) dia útil do 2º (segundo) decênio, para os fatos geradores ocorridos no 1º (primeiro) decênio.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 9.850,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 150,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 150,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 01/12/2007</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 26/12/2007</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 26/12/2007</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Topicos"><span class="f_Topicos">b. Até o último dia útil do 1º (primeiro) decênio do mês de janeiro de 2008, para os fatos geradores ocorridos no 2º (segundo) e 3º (terceiro) decênio.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título principal R$ 9.850,00 ( R$ 10.000,00)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Dados do título "TX" de IRRF gerado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF &nbsp;- R$ 150,00</span></p>
+</td>
+<td rowspan="2" valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor principal do título R$ 150,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data emissão do título - 12/12/2007</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título - 10/01/2008</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vencimento do título 10/01/2008</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 60px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamento para cálculo e retenção de IR na fonte, para pessoas jurídicas, de acordo com o artigo 724, inciso II do RIR, aprovado pelo decreto nº 3.000/99</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por este tratamento somente se efetuará a retenção de imposto na fonte para os rendimentos que integrem a base de cálculo do imposto devido pelas pessoas jurídicas tributadas, com base no lucro real, presumido ou arbitrado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Entende-se que o fato gerador do IR-Fonte em relação a serviços prestados por pessoas jurídicas a outras pessoas jurídicas é diário, portanto notas fiscais do mesmo fornecedor e do mesmo dia devem ser somadas para efeito de limite e não devem ser somadas as notas fiscais cujos fatos geradores ocorram em dias diferentes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Assim sendo, se no mês ocorrer mais de um pagamento ou crédito de rendimentos à mesma pessoa jurídica, o imposto será calculado sobre o valor de cada um e se não alcançar o valor mínimo de R$ 10,00 ficará dispensado de retenção, ainda que o montante do imposto apurado no mês sobre o somatório desses rendimentos ultrapasse esse limite.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Aplicação prática</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nota fiscal nº 100</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 550,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Nota fiscal nº 120</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 650,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Total a pagar no dia 10/09/2006</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.200,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IRRF a ser retido (R$ 1.200,00 x 1,5%)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 18,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="59%" bgcolor="#ebf0ff" style="width:59%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Total líquido a pagar ao fornecedor (com retenção de IR)</span></p>
+</td>
+<td valign="middle" width="41%" style="width:41%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.182,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 17px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamento para cálculo do IRRF de pessoas físicas na emissão de títulos de contas a pagar, considerando o número de dependentes</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse tratamento visa gerar o título de contas a pagar, descontando no cálculo do IRRF de Pessoa Física, o valor por dependente, definido pela Receita Federal.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parâmetro</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_TMSVDEP</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Numérico</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor por dependente</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="26%" bgcolor="#ebf0ff" style="width:26%; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Conteúdo Padrão</span></p>
+</td>
+<td valign="middle" width="74%" style="width:74%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ (*)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 17px;"><span style="font-size: 8pt; font-family: 'Verdana';">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">(*) Deve informar-se como conteúdo padrão do parâmetro <a href="fina050_parametros_2.htm">MV_TMSVDEP</a>, o valor por dependente em vigor na data, conforme informação disponibilizada pela Receita Federal no site: http://www.receita.fazenda.gov.br.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 39px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

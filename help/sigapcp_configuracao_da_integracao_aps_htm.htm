@@ -1,0 +1,96 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Configuração da integração APS x Protheus</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Configuração da Integração APS x Microsiga Protheus</span></p>
+<p>&nbsp;</p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Existem 3 pontos de integração do APS com o Microsiga Protheus:</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. Atualização de Dados - Planejamento: responsável por buscar no ERP as informações que o APS necessita para realizar o Planejamento da Produção. Devido ao alto volume de dados, neste ponto o APS irá buscar as informações via acesso direto ao banco de dados do Microsiga Protheus;</span></p>
+<p class="p_Topicos"><span class="f_Topicos">2. Atualização de Dados - Pontos de Controle: o APS também irá acessar via banco de dados as informações do Microsiga Protheus necessárias para o controle de produção realizado pelo gerenciamento de pulmões (módulo Buffer Management);</span></p>
+<p class="p_Topicos"><span class="f_Topicos">3. Confirmação da Programação: o APS irá enviar ao Microsiga Protheus as informações necessárias para confirmação de ordens de produção e compras, via TOTVS EAI + ByYou ESB + Web Services Protheus.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A Confirmação de Programação realiza os seguintes passos:</span></p>
+<p class="p_Topicos"><span class="f_Topicos">1. A Confirmação gera a mensagem com as informações a serem enviadas ao Microsiga Protheus (Ordens de Compra, Produção e Operações) na base EAI (sender).</span></p>
+<p class="p_Topicos"><span class="f_Topicos">2. O ESB busca as mensagens no EAI.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">3. O ESB transforma e envia a mensagem para o Web Services Protheus.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">4. O WS Protheus tenta gravar as informações no Microsiga Protheus.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">5. O WS retorna o número dos documentos criados (OPs, operações e OCs) e / ou os erros encontrados ao tentar criá-los no Microsiga &nbsp;Protheus.  </span></p>
+<p class="p_Topicos"><span class="f_Topicos">6. O ESB transforma o retorno do WS Protheus e grava na base EAI.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">7. O Agente EAI (receiver) busca as mensagens de retorno criadas pelo ESB.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">8. O Agente EAI atualiza as informações no APS.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Como configurar o Microsiga Protheus:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Verifique se o Microsiga Protheus está atualizado na última versão disponível;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. O banco de dados do ERP Protheus deve ser Oracle ou MS-SQL.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. Crie uma fonte de dados (ODBC) da base de dados do Microsiga Protheus para que o APS possa acessá-lo;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Parâmetros: para acessar a tela de parâmetros, execute o Microsiga Protheus e informe na tela de Parâmetros Iniciais, o Programa Inicial SIGACFG. Configure os seguintes parâmetros:</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• Preencha parâmetro MV_APS com TOTVS;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• Caso deseje utilizar quantidades negativas no Microsiga Protheus, deverá habilitar o parâmetro MV_NEGESTRUT;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• As ordens que forem geradas pelo TOTVS APS não sofrerão efeito dos parâmetros <a href="sigapcp_g.htm">MV_GERAOPI</a> e <a href="sigapcp_g.htm">MV_GERASC</a> (utilizados no Microsiga Protheus para gerar Solicitações de Compras e Ordens de Produção dos semi-elaborados). Isso ocorre porque o TOTVS APS envia ao Microsiga Protheus tudo que deve ser criado de SC´s e OPs.As ordens de produção criadas no Microsiga Protheus continuam respeitando os parâmetros acima citados;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Obter licenças para Web services do Microsiga Protheus: para a utilização de web services no Microsiga Protheus são necessárias liberações de licenças do tipo TOTVS I;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">6. Executar o programa update para criação da tabela de operações da ordem SHY: na entrada do Microsiga Protheus digitar o programa U_UPDPCP16. O programa tem interface de Wizard. Basta avançar os passos selecionando as opções conforme vão aparecendo e concluir.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">7. Configurar Web Services Protheus:</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• Parametrizar um WebServices do Microsiga Protheus para cada filial envolvida na integração.</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">Exemplo: Filial 1 – http://servidor:8010/ws1; Filial 2 – http://servidor:8010/ws2;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• Cada WebService deve possuir pelo menos 1 agente ativo e disponível para integração com APS, pois são geradas chamadas simultâneas para ordem de compra, ordem de produção e operação. Para garantir um bom desempenho na integração é sugerido, no mínimo, a utilização de 5 JOBS (5 licenças) para cada filial que executará o planejamento APS x Microsiga Protheus;</span></p>
+<p class="p_Topicos2"><span class="f_Topicos2">• Configuração do .ini do Microsiga Protheus com web services, esse ponto é vital para o funcionamento da integração, os web services deverão estar parametrizados conforme o exemplo abaixo:</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">[HTTP]</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ENABLE=1</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">PATH=C:\p10\Protheus_Data\web\ws</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">PORT=8010</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ENVIRONMENT=ENVIRONMENT</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">UPLOADPATH=\Protheus_Data\web\ws</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">[JOB_WS_0101]</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">TYPE=WEBEX</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ENVIRONMENT=ENVIRONMENT</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">INSTANCES=5,5</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">SIGAWEB=WS</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">INSTANCENAME=WS</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ONSTART=__WSSTART</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ONCONNECT=__WSCONNECT</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">PREPAREIN=01,01</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">[localhost:8010/ws]</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ENABLE=1</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">PATH=C:\p10\Protheus_Data\web\ws</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">ENVIRONMENT=ENVIRONMENT</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">INSTANCENAME=WS</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">RESPONSEJOB=JOB_WS_0101</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">DEFAULTPAGE=wsindex.apw</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">[ONSTART]</span></p>
+<p class="p_Conttopicos2"><span class="f_Conttopicos2">JOBS= JOB_WS_0101</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os parâmetros que serão modificados são:</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">a. ENVIRONMENT: Colocar o ambiente. Exemplo: PRODUÇÃO, TESTE, DESENVOLVIMENTO;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">b. PORT: Endereço da porta que rodará o serviço (pode ser qualquer uma disponível); Manual de Integração APS e Microsiga Protheus 10</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">c. [JOB_WS_0101]: Nome do JOB Responsável pelo serviço (É sugerido utilizar algo pra identificar que o JOB é referente a uma determinada Empresa e Filial)</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: JOB_WS0101, JOB_WS0102;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">d. INSTANCES: O Primeiro valor antes da vírgula se refere à quantidade de JOBS que iram iniciar junto do serviço. O segundo valor é referente ao Número de JOBS para executar o serviço (sugerimos ao menos 5 para bom desempenho).</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: INSTANCES=3,5. Reservo 5 Jobs para o meu serviço, porem inicio apenas 3. Se for necessário usar os outros 2 Jobs, ele irá verificar se eles estão disponíveis, e daí utilizar o serviço. Sugerimos que a quantidade de Jobs reservada e iniciada sejam as mesmas, pois já é reservado o numero necessário para a integração, tendo um bom desempenho.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">e. PREPAREIN: O primeiro valor antes da virgula se refere ao código da empresa cadastrada no ambiente Microsiga Protheus. O segundo valor é referente ao código da filial. Exemplo: PREPAREIN=01,01;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">f. [localhost:8010/ws]: Deve-se colocar no formato &lt;Servidor&gt;:Port/&lt;Nome do WS dessa filial&gt; Exemplo: Server:Port/ws_01;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">g. RESPONSEJOB: Deve ser o nome do JOB parametrizado conforme o tópico ‘c’;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">h. JOBS: Deve ser parametrizado com os Jobs de todas as filiais separados por vírgula ex: JOB_WS0101, JOB_WS0102;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">i. Caso se tenha mais filiais, deve-se repetir dos passos C ao G para cada filial, e também colocar nos JOBS (tópico h), o nome do JOB responsável por cada filial adicionada.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">8. Atualizar clients dos WebServices que serão utilizados pela integração, que são: MTPurchasesRequest, MTProductionOrder e MTIntegrationAPS;</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

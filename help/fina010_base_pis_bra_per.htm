@@ -1,0 +1,71 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Base PIS/Cofins</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Base PIS / Base Cofins</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os campos </span><span class="f_CorpodoTexto" style="font-weight: bold;">Base PIS</span><span class="f_CorpodoTexto"> (ED_BASEPIS) e </span><span class="f_CorpodoTexto" style="font-weight: bold;">Base Cofins</span><span class="f_CorpodoTexto"> (ED_BASECOF) permitem adequar o ambiente SIGATMS - Gestão de Transportes ao crédito de PIS/Cofins, conforme legislação. Nesses campos serão definidas as bases a serem calculadas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No ambiente SIGATMS, os valores para apuração partem do Contrato de Carreteiro. Segundo a Lei em questão, a transportadora irá calcular a Cofins sobre 75% do valor total dos pagamentos referentes a esse serviço. Assim, o transportador utiliza para o cálculo apenas 75% do valor.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para mais detalhes sobre a legislação, consulte o site: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="http://www.portaltributario.com.br/legislacao/l10833.htm" target="_blank" class="weblink">http://www.portaltributario.com.br/legislacao/l10833.htm</a></span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:61px; border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom42.gif" width="25" height="20" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A Lei foi implementada para PIS e Cofins mas, em Transportes, cita apenas a Cofins.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Exemplo prático</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No ambiente SIGATMS, foi gerado um Contrato de Carreteiro no valor de R$ 1.500,00. Este valor é o que será pago ao Carreteiro pelo serviço prestado à transportadora.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">No Cadastro de Naturezas, foi preenchido o campo </span><span class="f_Topicos" style="font-weight: bold;">Base Cofins</span><span class="f_Topicos"> com 75, que será a base para o cálculo da Cofins.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">No ambiente SIGAFIS – Livros Fiscais, ao efetuar a Apuração PIS/Cofins (opção </span><span class="f_Topicos" style="font-weight: bold;">Miscelânea/Apurações/Apuração PIS/Cofins</span><span class="f_Topicos">), observe que o valor calculado para o Contrato de Carreteiro (R$ 22,50) é apresentado na pasta </span><span class="f_Topicos" style="font-weight: bold;">Dedução Cofins</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Veja o cálculo feito pelo sistema:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor do frete a pagar</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">R$ 1.500,00</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Taxa para cálculo da Cofins definida no parâmetro MV_TXCOFIN (em percentual)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base Cofins (em percentual)</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">75</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base para o cálculo</span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(1.500 * 75) / 100 = 1.125</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#efeff8" style="background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor da Cofins </span></p>
+</td>
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">(1.125 * 2) / 100 = 22,50</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa250.htm" target="_top" class="weblink">Contrato de Carreteiro</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata996.htm" target="_top" class="weblink">Apuração PIS/Cofins</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

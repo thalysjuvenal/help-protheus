@@ -1,0 +1,95 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Produtos</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Produtos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A definição de produto é genérica e abrange muitos conceitos que podem variar de acordo com o ramo de atuação da organização, bem como do módulo utilizado. No Gestão Hospitalar, os produtos são classificados pelo tipo, como: materiais, medicamentos, restaurante/ frigorífico, estoque ou kit.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Nesta rotina é feito o cadastro de Produtos, sendo medicamentos ou materiais para o hospital, propiciando o controle das suas movimentações entre os setores de atendimento. Após o cadastro ser realizado, deve-se relacionar o produto a uma tabela de preços para ser lançado nas solicitações.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Quando utilizar esta rotina</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina deve ser utilizada quando um novo produto precisa ser cadastrado, para manutenção em valores, componentes ou dados cadastrais do produto. Quando for necessário incluir informações para a prescrição do medicamento.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas prévias</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que seja possível cadastrar um produto, é necessário que já esteja preparado o seguinte cadastro:</span></p>
+<p class="p_CorpodoTexto"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_CorpodoTexto"><a href="hspaha09.htm" target="_top" class="weblink">Cadastro de Fármacos</a>/ <a href="hspaha10.htm" target="_top" class="weblink">Cadastro de Grupo de Fármaco</a>/ <a href="hspaha03.htm" target="_top" class="weblink">Cadastro de Grupo de Despesas.</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Rotinas relacionadas &nbsp; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As informações do cadastro de Produto, serão utilizadas pelas seguintes rotinas:</span></p>
+<p class="p_CorpodoTexto"><img src="pasta.gif" width="24" height="13" border="0" alt="pasta"><span class="f_Topicos"><a href="hspaha18.htm" target="_top" class="weblink">Cadastro de Convênios</a>/ <a href="hspaha81.htm" target="_top" class="weblink">Cadastro de Tabelas de Materiais e Medicamentos</a>/ <a href="hspaha38.htm" target="_top" class="weblink">Cadastro de Códigos Secundários de Produtos</a>/ <a href="hspaha31.htm" target="_top" class="weblink">Cadastro de Kit de Materiais e Medicamentos</a></span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tratamentos influenciados por parâmetros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O parâmetro "<a href="sigahsp_parametros_r.htm" class="weblink">MV_RASTRO</a>" é utilizado para determinar se o produto será controlado por rastreabilidade; ou seja, se será controlado por lote ou sublote. Se o conteúdo do parâmetro for "Sim", no lançamento de um produto será exigida a criação de um lote que controlará internamente a movimentação do produto no hospital, possibilitando que o hospital localize o produto; caso esteja vencido ou por qualquer outro problema. Esse parâmetro deve ser configurado no ambiente Configurador.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de cadastro de Produtos:</span></p>
+<p style="margin: 11px 0px 0px 12px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #00468c;"> </span><span style="font-size: 8pt; font-family: 'Verdana';"> </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="84%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="middle" width="100%" style="width:100%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pasta Dados Cadastrais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">02856</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cataflan</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Unidade:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cx</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Armazém Pad.:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="middle" width="100%" style="width:100%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Pasta Dados Complementares</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Grupo Fármaco:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição do Grupo Fármaco:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Anti-inflamatório</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="52%" bgcolor="#efeff8" style="width:52%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fármaco:</span></p>
+</td>
+<td valign="middle" width="48%" style="width:48%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">039</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para realizar a inclusão de um produto:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Na janela de Manutenção do cadastro de &nbsp;Produto, clique em </span><span class="f_Topicos" style="font-weight: bold;">"Incluir"</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a tela de inclusão. Observe que ela divide-se em duas áreas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Área superior: serão informados os dados cadastrais do produto. Os dados dessa área são provenientes do ambiente Estoque e qualquer movimentação realizada no cadastro de Produto será também movimentada pelas rotinas do Estoque. Os dados são divididos por pastas:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_pasta_cadastrais.htm">Pasta Cadastrais</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_pasta_impostos.htm">Pasta Impostos</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_pasta_mrp_pcp.htm">Pasta MRP/ PCP</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_pasta_outros.htm">Pasta Outros</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="17"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos">Área inferior: serão informados os dados do produto e valores de comercialização. Os dados cadastrados e informações sobre os principais campos nesta área são provenientes do Gestão Hospitalar, relatados na pasta:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_pasta_dados_complementares.htm">Pasta Dados Complementares</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Veja também a definição para as seguintes opções:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_opcao_docs_relatorios.htm">Opção "Docs/Relatórios"</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2"><a href="hspaha53_opcao_prescricao.htm">Opção "Configuração da Prescrição"</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Após o preenchimento, confira os dados e confirme.</span></td></tr></table></div><p style="margin: 27px 0px 0px 12px;"><span style="font-size: 12pt; font-family: 'Verdana'; font-weight: bold; color: #00468c;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

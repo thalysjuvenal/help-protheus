@@ -1,0 +1,66 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Retenção de IB e Ganancias</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Retenção de ingressos brutos e ganâncias</span></p>
+<p class="p_CorpodoTexto"><img src="arg.jpg" width="27" height="18" border="0" alt="arg"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A base de cálculo para efetuar a retenção de ganâncias e ingressos brutos passa a ser composta pelo valor das mercadorias e pelo valor dos impostos incidentes na nota fiscal, conforme a RG - AFIP nº 830/2000.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Haverá cálculo para retenção de Pagamentos Antecipados (PA) gerados automaticamente, levando em consideração os impostos relacionados no Tipo de Entrada e Saida (TES).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Fórmula</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O valor do pagamento antecipado será o valor de diferença gerado mais o valor total de retenções.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Fórmula da base de cálculo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Saldo = Valor do PA a ser gerado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Percentual = Percentual de impostos relacionados na TES.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Base de Calculo = Saldo/(Percentual+1)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo de Ganâncias pode ser efetuado com base nas informações da tabela de escalas. A tabela de escalas deve ser definida previamente, por meio da rotina <a href="mata994.htm" target="_top" class="weblink">Tabela de Retenções</a>, do Fiscal. </span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Fórmula:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O cálculo de Ganância utilizando a tabela de escalas será:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Imposto Atual</span><span class="f_CorpodoTexto"> = Retenção + (Base de Cálculo-Faixa Tabela) * (Percentual/100)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Imposto</span><span class="f_CorpodoTexto"> = Imposto Atual - Impostos já retidos no mês</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Fundamentação legal</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2" style="font-style: italic;">Resolución General AFIP Nº 830/2000</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que mediante las citadas normas se establecieron los regímenes de retención y de pagos a cuenta del impuesto a las ganancias sobre determinadas rentas de distintas categorías.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que la reforma fiscal sancionada por las Leyes N° 25.063 y su modificatoria y N° 25.239 introdujeron, en el impuesto a las ganancias, modificaciones en diversas materias, que obligan a una reformulación de los mencionados regímenes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que el análisis de determinados aspectos, efectuado por las áreas asesoras competentes, señala la necesidad de producir adecuaciones que conduzcan a una aplicación homogénea de las normas que regulan los referidos regímenes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que en virtud de los objetivos expresados, se incorporan al texto normativo las figuras de fideicomiso y fondos comunes de inversión, introducidas oportunamente como sujetos del impuesto, reflejándose también las operaciones realizadas hacia, desde y entre zonas francas.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que resulta necesario disponer adecuaciones en las alícuotas, la escala aplicable, y los montos no sujetos a retención deducibles, los que no serán aplicables a quienes revistan la calidad de no inscriptos en el gravamen.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que por otra parte, cabe modificar el régimen excepcional de pago -cuyo antecedente es la Resolución General N° 2.793 (DGI), sus modificatorias y complementaria-, manteniéndose el carácter optativo para sujetos de considerable envergadura empresaria, acotando el plazo de autorización para encuadrarse en dicho régimen.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que la reciente reformulación de las normas relativas a información e ingreso de retenciones y/o percepciones -SICORE- incorpora nuevos elementos informáticos de control que, por su importancia en el proceso fiscalizatorio, imponen -en el precitado régimen excepcional- la necesidad de ajustar las disposiciones vinculadas al ingreso de los respectivos importes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que por lo expuesto, se entiende razonable reunir en un solo cuerpo normativo todas las disposiciones relacionadas con la materia, para su consulta y aplicación.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que para facilitar la lectura e interpretación de las normas, se considera conveniente la utilización de notas aclaratorias y citas de textos legales, con números de referencia, explicitados en el Anexo I.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que han tomado la intervención que les compete las Direcciones de Legislación, de Asesoría Legal, de Asesoría Técnica, de Programas y Normas de Fiscalización y de Programas y Normas de Recaudación.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Que la presente se dicta en ejercicio de las facultades conferidas por los artículos 22 y 24 de la Ley N° 11.683, texto ordenado en 1998 y sus modificaciones, y 7° del Decreto N° 618, de fecha 10 de julio de 1997.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar a retenção do imposto:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">Para calcular retenção ao incluir um pagamento antecipado (PA) configura o parâmetro <a href="sigafin_r.htm" class="weblink">MV_RETPA</a> com conteúdo igual a S.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Efetue a baixa de uma ordem de Pago.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Com as condições descritas a seguir atendidas, haverá a geração de um saldo negativo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 62px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Pagamento diferenciado.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 62px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Valor superior ao valor a ser pago.</span></td></tr></table></div><p class="p_Topicos" style="text-indent: -23px; margin: 8px 0px 4px 37px;"><span style="width:56px">&nbsp;</span><span class="f_Topicos">3. Gere um Pagamento Antecipado (PA) deste valor.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">4. O Sistema exibe uma pergunta solicitando a confirmação para geração do PA.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">5. Visualize na tela a geração do PA. Preencha os campos solicitados para TES e Província.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">6. Confirme para calcular a retenção dos impostos.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

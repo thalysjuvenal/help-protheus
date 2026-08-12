@@ -1,0 +1,70 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Integração PLS e GRC</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Integração PLS e GRC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O processo de integração entre os módulos Plano de Saúde e Gestão de Rede Credenciada funcoiona num processo baseado em troca de informações via arquivo XML e o fluxo dessas informações deve ocorrer em ambos o sentidos, exceto em caso de Especialidades e da Tabela Padrão em procedimentos médicos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">AS informações são enviadas ao GRC e não haverá manutenção ou futuro retorno. Neste caso, as informações são enviadas ao GRC e não haverá manutenção e futuro retorno. Como o PLS trabalha com um padrão de funcionamento, o parâmetro <a href="sigapls_parametros_p.htm" class="weblink">MV_PLINGRC</a> indica se a integração com o GRC está ativa dependendo do valor cadastrado (.T .= integração ativa / .F. = integração inativa). </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Assim, qualquer particularidade existente para implementação da integração será diferenciada pela ativação desse parâmetro.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Geração do Arquivo XML</span></p>
+<p style="text-align: justify; text-indent: 47px; line-height: 1.15;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O Arquivo XML é gerado através de um JOB que deve ser configurado com a inclusão de um novo processo no Wizard localizado em \bin\smartclient\wizard.exe com as seguinte informações:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Função Executada : PLSINTGRC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ambiente de Execução(Environment): “Ambiente no qual será executado o processo”</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Número de Instancias: 1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">  &nbsp; &nbsp; &nbsp; &nbsp;Número de Parâmetros: 4 </span></p>
+<p class="p_CorpodoTexto"><span style="width:22px">&nbsp;</span><span class="f_CorpodoTexto">Parâmetros: “Empresa” + “Filial” + “Usuário” + “Senha”</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A geração do arquivo XML será feita pelo PLS em dois estágios.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1° Através da funcionalidade Carga Inicial (PLSCARGRC). Serão gerados arquivos de todos os dados relacionados ao cadastro de todas as mensagens de troca de informações XML existentes para que seja feita uma carga inicial das informações presentes no SIGAPLS e persistidas no GRC.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2° A Geração dos arquivos XML acontece na manutenção dos registros no Plano de Saúde, onde será feita a coleta das informações que sofreram manutenção e um arquivo XML será gerado conforme a mensagem a ser enviada. Para que isso ocorra, deve ser criado um JOB que fará a chamada da rotina PLSINTGRC. Esse JOB deverá ser configurado para ser executado dentro de um intervalo de tempo, por exemplo, de 5 em 5 segundos.</span></p>
+<p style="text-align: justify; text-indent: 47px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:58px; border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para que o processo funcione devidamente, na geração dos arquivos para carga inicial, o JOB deve estar inativo.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Nomenclatura e Ordem de Geração dos Arquivos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os arquivos contem uma nomenclatura padrão na troca de informação entre os sistemas SIGAPLS e GRC que é composto da seguinte maneira: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">00000001-providerdata-create.xml</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Onde: </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">00000001 = identificador do registro. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">providerdata = nome da mensagem.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">create = ação a ser realizada conforme tipo da mensagem. Pode ser create, update, remove.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Segue abaixo a ordem de geração, onde os arquivos de ação Create tem prioridade sobre as ações update e remove:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Speciality</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ProviderData</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ProviderAddress</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ProviderSpeciality</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">MedicalProcedure</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">ProspectProcedure</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Leitura e Processamento do Arquivo XML</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na importação do arquivo XML, o JOB deverá estar criado e configurado para que seja chamada a rotina PLSINTGRC conforme descrito em Geração do Arquivo XML. A rotina monitora a pasta de Entrada conforme Estrutura de Diretórios e, ao encontrar um arquivo, será lido, processado e posteriormente movido para o diretório Processado ao término da transação. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Na integração, existem informações no GRC que não possuem informações correspondentes no SIGAPLS e que são obrigatórias no cadastro de uma RDA, como o Cálculo do Imposto (BAU_CALIMP), Cálculo do IR (BAU_CALIRF) e Forma de pagamento (BAU_FORPGT). &nbsp; </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Com isso, foram criados parâmetros para que sejam configurados valores padrão que devem ser assumidos quando um arquivo for importado.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Controle das Transações</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cada operação realizada na integração, podem ser visualizadas as principais informações referentes aos arquivos importados/exportados bem como o Log gerado durante a transação. Essas informações estão contidas na tela Histórico de Transações. Além da visualização do Log, ele poderá ser gravado através da opção Salvar Log, em Ações Relacionadas. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

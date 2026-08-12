@@ -1,0 +1,47 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Tp. Limite</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tp. Limite (tipo de limite)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este campo indica se o limite estabelecido no campo “Limite Med.” será aplicado com base no cronograma financeiro ou físico, no momento do encerramento da medição.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O campo “Tp. Limite” será aplicado em conjunto com o campo “Limite Med.”, podendo ser configurado com:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 5px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1=Financeiro</span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Calcula o valor do limite excedente permitido para as medições do contrato a partir do valor previsto no cronograma financeiro.</span></p>
+<p style="text-align: justify; text-indent: -21px; margin: 15px 0px 4px 77px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79; vertical-align: sub;">Exemplo:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Limite Med. (CN1_LMTMED)= 10%</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Previsão da parcela informada no cronograma financeiro (CNF_VLPREV)= R$ 100,00</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Limite excedente permitido = R$ 10,00</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Valor total com o limite excedente permitido (CND_VLTOT) = R$ 110,00.</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Nesse exemplo, o valor total da medição não pode ultrapassar R$ 110,00.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 11px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2=Físico</span></td></tr></table></div><p style="text-align: justify; margin: 8px 0px 4px 57px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Calcula as quantidades de limite excedente permitido por item para as medições do contrato a partir das quantidades previstas no cronograma físico.</span></p>
+<p style="text-align: justify; text-indent: -21px; margin: 15px 0px 4px 77px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79; vertical-align: sub;">Exemplo:</span></p>
+<p style="text-align: justify; margin: 13px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Limite (CN1_LMTMED)= 10%</span></p>
+<p style="text-align: justify; margin: 19px 0px 5px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">Estrutura planilha:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 01 – Quantidade = 100,00</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 02 – Quantidade = 230,00</span></p>
+<p style="text-align: justify; margin: 19px 0px 5px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">Cronograma físico previsto na parcela:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 01 – Quantidade = 20,00</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 02 – Quantidade = 46,00</span></p>
+<p style="text-align: justify; margin: 19px 0px 5px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">Quantidade limite excedente calculada:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 01 – Quantidade = 2,00</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 02 – Quantidade = 4,60</span></p>
+<p style="text-align: justify; margin: 19px 0px 5px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; color: #4b4e79;">Quantidade limite excedente calculada que não pode ultrapassar a medição:</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 01 – Quantidade = 22,00 (20,00 + 2,00)</span></p>
+<p style="text-align: justify; margin: 8px 0px 4px 76px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">Item 02 – Quantidade = 50,60 (46,00 + 4,60)</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

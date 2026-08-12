@@ -1,0 +1,68 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>PosCpo</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">PosCpo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a posição do campo na linha corrente na função GetDados, nas posições 3, 4 e 6, sendo Medições, Não-conformidades associadas e Instrumentos, respectivamente. Há duas formas de utilizar as posições armazenadas no vetor aResultados:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Utilização dos vetores aHeader e aCols na maneira convencional; realizando a pesquisa do campo no aHeader, salvando a posição referente no aCols, desde que esteja sendo editada uma dos opções 3, 4 ou 6.</span></td></tr></table></div><p class="p_Exemplo"><span style="width:22px">&nbsp;</span><span class="f_Exemplo">  </span><br>
+<span style="width:22px">&nbsp;</span><span class="f_Exemplo"> &nbsp; Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">nPosmed := Ascan(aHeader,{|x|AllTrim(x[2])=="QES_MEDICA"})</span><br>
+<span class="f_ExemploTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Diretamente na estrutura do vetor aResultados:</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Existe o vetor público aSavHeadEns, que armazena somente a estrutura do aHeader utilizado nas medições, de acordo com o ensaio selecionado no Laboratório, ou seja somente a posição 3 do vetor aResultados. A existência e utilização deste vetor se justifica devido a carta utilizada para cada ensaio, sendo que o aHeader e aCols é montado de maneira dinâmica.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para podermos pesquisar uma posição de um campo das medições coletadas no ensaio X, sem a necessidade de estar em medições devemos proceder da seguinte forma:</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 63px;"><span class="f_CorpodoTexto">aHeaderTmp := &nbsp;aSavHeadEns[nFldLab,nFldEns]  </span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 63px;"><span class="f_CorpodoTexto">nPosMed := Ascan(aHeaderTmp,{|x|Alltrim(x[2])=="QES_MEDICA"})</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 63px;"><span class="f_CorpodoTexto">cResMed := aResultados[nFldLab,3,nFldEns,Z,nPosMed]</span></p>
+<p class="p_CorpodoTexto" style="margin: 0px 0px 11px 63px;"><span class="f_CorpodoTexto">//onde Z é a linha da função Getdados armazenada</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O exemplo acima demonstra como conseguimos localizar um campo no vetor aResultados sem estar na função GetDados. Neste exemplo utilizamos as variáveis públicas nFldLab e nFldEns, que indicam respectivamente a posição do Laboratório corrente e Ensaio selecionado. Notamos que o vetor aResultados armazena uma cópia fiel do aCols editado na função GetDados e/ou Enchoice.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para encontrarmos a posição de um campo editado nas posições 4 e 6, o aHeader é armazenado no vetor aSavaHeader, onde o mesmo possui duas dimensões que armazenam respectivamente a estrutura referente a: Não-conformidades e Instrumentos</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">aHeaderNco := aSavaHeader[1] //não-conformidades</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">aHeaderIns &nbsp; := aSavaHeader[2] //instrumentos</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Importante" style="margin: 4px 8px 4px 17px;"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span><br>
+<span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">&nbsp;</span><br>
+<span class="f_FontedaTabela">Caso a Getdados esteja sendo editada não há necessidade de referenciar os vetores aSavaHeader e/ou aSavHeadEns, basta utilizar o padrão no aHeader e aCols.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para referenciar a posição de um campo na função Enchoice (Laudo dos Laboratório e Final), posição 7 no aResultados[PosLab....] e posição 1 em aResultados[nPosLauFin...], devemos efetuar uma pesquisa do nome do campo a ser manipulado no vetor público aCpoEnc.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">//Laudo do Laboratório</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">nPosLau := Ascan(aCpoEnc,{|x|AllTrim(x)=="QEL_LAUDO"})</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">cLaudo := aResultados[nFldLab,7,nPosLau]</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para referenciarmos o campo via customização padrão através do SX3, por validação, pré-validação ou gatilho, basta utilizarmos a variável de memória.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">M-&gt;QEL_LAUDO := "A"</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">...</span></p>
+<div style="text-align: justify; text-indent: -19px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Importante" style="margin: 4px 8px 4px 29px;"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span><br>
+<span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">&nbsp;</span><br>
+<span class="f_FontedaTabela">O laudo do Laboratório e Final são referenciados pelos campos do arquivo QEL, portanto quando houver customização, haverá necessidade de distinguir o Laudo do Laboratório e o Laudo Final, como será demonstrado no próximo item.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

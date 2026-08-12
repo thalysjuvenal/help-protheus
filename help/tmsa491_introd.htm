@@ -1,0 +1,153 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Fatura Automática por Documento de Transporte</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Fatura Automática por Documento de Transporte</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina será executada quando o conteúdo do parâmetro <a href="sigatms_t.htm" class="weblink">MV_TMSMFAT</a> estiver preenchido com "2" (DT6 - Documentos de Transporte), permitindo gerar faturas automáticas conforme configuração do perfil do cliente e os dados informados no "Tipo de Faturamento", atualizando o cadastro de contas a receber do módulo Financeiro.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Uma fatura pode gerar diversas parcelas, de acordo com a condição de pagamento (campo "Cond. Pagto.") cadastrada em Clientes.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Ao cancelar uma fatura gerada com diversas parcelas, a fatura será cancelada para todos os documentos (CTRC), que estiverem vinculados à fatura. Neste caso, será necessário gerar uma nova fatura.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom44.gif" width="26" height="21" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O processo de geração de fatura automática pode ser executado de duas formas, conforme configuração do parâmetro "MV_TMSMFAT", que indica se as faturas serão geradas com base no arquivo SE1 - Contas a Receber (MV_TMSMFAT=1) ou DT6 - Documentos de Transporte (MV_TMSMFAT=2).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Antes de iniciar o processamento desta rotina verifique:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No módulo Configurador, os parâmetros:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_FATPREF</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o prefixo do título da fatura de transporte a ser gerado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_TIPFAT</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o tipo do título da fatura de transporte a ser gerado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MV_NATFAT</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o código da natureza do título da fatura de transporte a ser gerado.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">A existência da condição de pagamento no cadastro de clientes (pasta "Vendas").</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_CorpodoTexto">No cadastro perfil do cliente (pasta "Financeiro"), os campos:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base Fatura</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de emissão ou data de entrega.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da fatura</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código do tipo de faturamento.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Base Fatura</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data de emissão ou data de entrega.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da fatura</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código do tipo de faturamento.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Comprov. Ent.</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Emissão do comprovante de entrega.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sep. Grup. Prod.</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Separa faturas por grupo de produtos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sep. FOB + REM</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Separa faturas por tipo de frete FOB + cliente remetente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Qtd. CTRC. Fat.</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade de CTRC por fatura.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sep. Tp. Transp.</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Separa faturamento por tipo de transporte.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Sep. CIF/FOB</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Separa fatura por tipo de frete.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="150" bgcolor="#efeff8" style="width:150px; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Vlr Max. Fat.</span></p>
+</td>
+<td valign="top" width="744" style="width:744px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor máximo da fatura.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">No cadastro do tipo de faturamento, as regras para a geração da fatura automática.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_Topicos"><span class="f_Topicos">Para gerar faturas automáticas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Fatura Automática</span><span class="f_Topicos">, clique em </span><span class="f_Topicos" style="font-weight: bold;">Gerar</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">É apresentada a janela "Faturas a Receber por Cliente", indicando o objetivo da rotina.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Clique em </span><span class="f_Topicos" style="font-weight: bold;">Parâmetros</span><span class="f_Topicos"> para configurar os parâmetros que serão considerados na geração da fatura automática.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Configure-os conforme orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">Em seguida, clique em </span><span class="f_Topicos" style="font-weight: bold;">Ok</span><span class="f_Topicos"> para continuar.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Se ocorrer algum problema durante o processamento, será exibida a janela </span><span class="f_Topicos" style="font-weight: bold;">Verifique os dados</span><span class="f_Topicos">, destacando as divergências encontradas.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Exemplo: Informar condição de pagamento no cadastro do cliente "000001/01".</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Nesta janela, é possível verificar os detalhes do cadastro do cliente ao clicar em </span><span class="f_Conttopicos" style="font-weight: bold;">Mais detalhes</span><span class="f_Conttopicos">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">Caso contrário, será apresentada a janela "Faturas por Cliente", exibindo: os clientes considerados, valor da fatura por cliente, o valor total das faturas, separa por produto, separa por transporte, filial de débito, etc.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Nesta janela, é possível marcar/desmarcar os clientes considerados para fatura automática. Para isto, dê duplo clique no registro desejado e observe que, ao marcar/desmarcar um item, será alterado o campo "Total da(s) Fatura(s)" (exibido no rodapé).</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">7.</span></td><td><span class="f_Topicos">Confira os dados e confirme a geração da fatura automática.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Ao confirmar, serão gerados no contas a receber as faturas conforme perfil do cliente e a condição de pagamento determinada.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Além da geração do título para a cobrança total do serviço (Componentes da Tabela (TAXA) + valor fixo do contrato). O sistema irá gerar uma nota fiscal de serviço, ou conhecimento de frete para o embasamento legal. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="1" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #4b4e79 #d2d3de #d2d3de #4b4e79; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><img src="help_button.zoom44.gif" width="26" height="21" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Na geração de fatura automática é possível que &nbsp;o valor cobrado do cliente possa ser negociado com o mesmo, independentemente da quantidade de coletas e entregas realizadas no período, com exceção às taxas. Para isso:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">a)</span></td><td><span class="f_FontedaTabela"> Configure os parâmetros, o parâmetro MV_CODCOMP e confirme. Selecione também o tipo de documento de apoio. Confirme a tela de faturas por cliente e a tela de séries. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">b)</span></td><td><span class="f_FontedaTabela"> Será exibida uma tela de confirmação da geração da fatura.</span></td></tr></table></div><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Ao visualizar a fatura a receber (gerada) observe que o valor fixo informado no contrato do cliente foi dividido pela quantidade de documentos emitidos no período e informado no campo “VL. Acresc. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Após a confirmação da fatura, o sistema emitirá um título para cobrança total do serviço (componentes da tabela (taxa) + valor fixo do contrato). </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">É possível que o &nbsp;valor cobrado do cliente possa ser negociado com o mesmo, independentemente da quantidade de coletas e entregas realizadas no período, com exceção às taxas. Para isso, o parâmetro MV_CODCOMP deve estar configurado. Ao visualizar a fatura a receber (gerada) observe que o valor fixo informado no contrato do cliente foi dividido pela quantidade de documentos emitidos no período e informado no campo “VL. Acresc. Após a confirmação da fatura, o sistema emitirá um título para cobrança total do serviço (componentes da tabela (taxa) + valor fixo do contrato). </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Ações Relacionadas</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Pesquisa</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Pesquisa um cliente específico.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Detalhar</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Apresenta os títulos do cliente considerados para a geração da fatura, podendo ser quebrada por serviço, conforme a configuração no perfil do cliente. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="mata030.htm" target="_top" class="weblink">Cadastro de Clientes</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa480.htm" target="_top" class="weblink">Perfil do Cliente</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="tmsa580.htm" target="_top" class="weblink">Tipo de Faturamento</a></span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="fina040.htm" target="_top" class="weblink">Contas a Receber</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,823 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Ausências&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Ausências</span></p>
+<p class="p_CorpodoTexto" style="text-align: left;"><img src="mex.jpg" width="27" height="18" border="0" alt="mex"><span class="f_CorpodoTexto"> </span><img src="cos.jpg" width="27" height="18" border="0" alt="cos"><span class="f_CorpodoTexto"> </span><img src="dom.jpg" width="27" height="18" border="0" alt="dom"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este cadastro permite que seja realizada a manutenção dos afastamentos dos funcionários. Nesta operação, se o mês/ano de afastamento for igual ao mês/ano do processamento, o programa atualizará o cadastro de Funcionários.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para este arquivo, os </span><span class="f_FontedaTabela" style="font-weight: bold;">Tipos de ausência</span><span class="f_FontedaTabela"> devem ter sido pré-cadastrados na rotina correspondente.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">As </span><span class="f_FontedaTabela" style="font-weight: bold;">férias</span><span class="f_FontedaTabela">, também consideradas um tipo de afastamento, não devem ser informadas neste cadastro. Os registros correspondentes serão gerados automaticamente pelo</span><span class="f_FontedaTabela" style="font-weight: bold;"> Cálculo</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<th valign="top" width="257" bgcolor="#ebf0ff" style="width:257px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERANDO 1</span></p>
+</th>
+<th colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERADOR</span></p>
+</th>
+<th colspan="2" valign="top" width="185" bgcolor="#ebf0ff" style="width:185px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERANDO 2</span></p>
+</th>
+<th colspan="2" valign="top" width="265" bgcolor="#ebf0ff" style="width:265px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">RESULTADO</span></p>
+</th>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<th valign="top" width="257" bgcolor="#ebf0ff" style="width:257px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Data de Início</span></p>
+</th>
+<th colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Días_Hábiles</span></p>
+</th>
+<th colspan="2" valign="top" width="185" bgcolor="#ebf0ff" style="width:185px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Data Final</span></p>
+</th>
+<th colspan="2" valign="top" width="265" bgcolor="#ebf0ff" style="width:265px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">N</span></p>
+</th>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Com este operador são obtidos os dias úteis de um intervalo de data. Neste módulo são considerados 4 tipos de dias: </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Trabalhados, Não trabalhados, Compensados e Descanso Remunerado (DSR)</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">. Os dias úteis são apenas os marcados como trabalhados e que não estão dentro do calendário dos dias feriados.  </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Por exemplo: Em uma empresa, na </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">última semana</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> de Dezembro se efetua o pagamento das férias para todos os funcionários. Porém, só os dias úteis podem ser considerados dias de férias. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" bgcolor="#ebf0ff" style="width:216px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 1</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operador</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 2</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FECHINIPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_HABILES</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FECHFINPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">VACACIONES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data de Início</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_HAB_PROG</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data Final</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Com este operador são obtidos os dias úteis de um intervalo de datas, da verba que está sendo &nbsp;calculada. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O cálculo é feito por funcionário.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se somente foi definido o calendário oficial, todos os funcionário terão esse calendário como referência.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Também é possível especificar </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">calendários por departamento</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">, </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">centro de custo</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> e </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">localidade de pagamento</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se foi definido um calendário por departamento, então todos os funcionários que pertencem a esse departamento priorizarão este, no lugar do oficial.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se o funcionário não tem essa </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">verba por ausência</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> programada, o resultado será 0 zero.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Em caso que a verba esteja associada a um horário, o calendário será o horário, levando em conta os dias de folga no calendário oficial.</span></td></tr></table></div><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Por exemplo, se as férias de um funcionário abrangem várias semanas, com dias feriados no meio delas, e for pago o salário ou as férias, a cada semana a pagar é necessário que sejam determinados os dias de férias em cada período.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Levando em conta que o dia 16 de setembro de 2003 é feriado, e que o funcionário descansa nos sábados e domingos, se o funcionário solicita 10 dias de férias a partir do dia 11 de setembro, estas terminarão no dia 23 de setembro. Portanto, devem ser pagos 3 dias de salário e 2 de férias na 1ª semana, 4 dias de férias e um dia feriado na 2ª semana e 3 dias de férias e 2 de salário na 3ª semana.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" bgcolor="#ebf0ff" style="width:216px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Operando 1</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Operador</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Operando 2</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALDO_AUS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SI_IGUAL</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">0</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FIN</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FECHINIPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_HAB_PROG</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FECHFINPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALDIA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TOTPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TOTPER</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">PERGRAV</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">PERGRAV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FIN</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> ETIQUETA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="345" bgcolor="#ebf0ff" style="width:345px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">{TODOS_LOS_DIAS}</span></p>
+</td>
+<td colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_DERECHO</span></p>
+</td>
+<td colspan="2" valign="top" width="151" bgcolor="#ebf0ff" style="width:151px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data</span></p>
+</td>
+<td valign="top" width="211" bgcolor="#ebf0ff" style="width:211px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="2" valign="top" width="345" bgcolor="#ebf0ff" style="width:345px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">{SIN_PROGRAMAR}</span></p>
+</td>
+<td colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_DERECHO</span></p>
+</td>
+<td colspan="2" valign="top" width="151" bgcolor="#ebf0ff" style="width:151px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data</span></p>
+</td>
+<td valign="top" width="211" bgcolor="#ebf0ff" style="width:211px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Este operador calcula os dias restantes aos quais tem direito o funcionário sobre uma verba que valida os dias de direito, que geralmente é denominada </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">férias</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79; text-decoration: underline;">Operador 1</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TODOS_LOS_DIAS</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">. Indica ao operador </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIAS_DERECHO</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> que sejam calculados todos os dias restantes considerando os &nbsp;programados, ou seja, mesmo quando o movimento não tenha sido aplicado na folha de pagamento.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo:  &nbsp; &nbsp; &nbsp; &nbsp;Dias de direito &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10</span><br>
+<span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dias gozados &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</span><br>
+<span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dias programados &nbsp; &nbsp; &nbsp; &nbsp;5</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O resultado do operando seria  &nbsp; &nbsp; &nbsp; &nbsp;8, porque considera a substração dos dias de direito menos os dias gozados e programados.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">SIN_PROGRAMAR</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> Indica ao operador </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIAS_DERECHO</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> que calcule todos os dias restantes, porém, excluindo os dias programados, ou seja, os dias não gozados</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo:  &nbsp; &nbsp; &nbsp; &nbsp;Dias de direito &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10</span><br>
+<span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dias gozados &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</span><br>
+<span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Dias programados &nbsp; &nbsp; &nbsp; &nbsp;5</span><br>
+<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O resultado do operando seria 3, porque considera apenas os dias de direito menos os dias gozados. </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">NÃO</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> desconta os dias programados.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79; text-decoration: underline;">Operador 2</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data, transferível ou auxiliar. Data até onde é desejado calcular os dias de direito. Em caso que seja capturada uma constante, deve ter o formato </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">mm/dd/aaaa</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">. </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Para esta verba não é necessário especificar em Verbas por Processo que devem ser lidos os absentismos. Se for indicado para que sejam lidos, a fórmula será repetida tantas vezes tenham acontecido as ausências no período.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo: Utilizando SIN_PROGRAMADOS</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Quitação:</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> Férias gozadas  &nbsp; &nbsp; &nbsp; &nbsp;5 dias para o SALDO de absentismos.</span></p>
+<p class="p_FontedaTabela"><span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; &nbsp; &nbsp;Férias pagas &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp;3 dias para utilizar em </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIAS_DERECHO</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> com </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">SIN_PROGRAMADOS</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Férias propor. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;vs. dias a utilizar na data de admissão ou readmissão por antiguidade.</span></p>
+<p class="p_FontedaTabela"><span style="width:40px">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; &nbsp;Utilizar o operador </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">BUSCA_TABLAXXXX</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> em dias de férias.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Calcular os proporcionais</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo:</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> Para a folha de pagamento de quitações, obter os dias de férias, conforme o tempo de serviço mais um ano (correspondente às férias que estão vencendo, mas que ainda não geraram direito). Nesses dias devem ser adicionados os dias programados de férias e os dias não programados nem gozados para que sejam pagos.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" bgcolor="#ebf0ff" style="width:216px; background-color:#ebf0ff;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># OBTIENE LOS</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS VACACIONES</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DEL AÑO</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ANTIGUEDAD</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">BUSCA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TABLA_S008</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ELEMENTO_01</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">HASTA_MAYOR</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ELEMENTO_02</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIVIDE</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">365</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ANTIGDIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># AGREGA DIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">PROGRAMADOS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALDO_AUS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># AGREGA DIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DERECHO</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TODOS_LOS_DIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DIAS_DERECHO</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FECHBAJCAL</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_02</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># AGREGA DIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CAPTURADOS POR</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">INCIDENCIAS</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES </span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIINC</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># OBTIENE IMPORT</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALDIA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="width:40px">&nbsp;</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">COMPROM</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">UNIDADES </span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TOTPER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">TOTPER</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">PERGRAV</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SUMA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">IMPORTE</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">PERGRAV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">PAGA_DIA_DER</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="216" style="width:216px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">FINAL</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ETIQUETA</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" style="width:217px;"><p style="text-align: center; margin: 4px 8px 4px 8px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="257" bgcolor="#ebf0ff" style="width:257px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data de Início</span></p>
+</td>
+<td colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">DÍAS_FERIADOS</span></p>
+</td>
+<td colspan="2" valign="top" width="185" bgcolor="#ebf0ff" style="width:185px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data Final</span></p>
+</td>
+<td colspan="2" valign="top" width="265" bgcolor="#ebf0ff" style="width:265px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Esse operador retorna o número de dias feriados (SP3) em um intervalo de data. Isso é usado para determinar os dias de salário e feriados a pagar.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo: </span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Supondo que seja calculada a quinzena do dia 01/05 até o dia 15/05.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="267" bgcolor="#ebf0ff" style="width:267px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Data</span></p>
+</td>
+<td valign="top" width="575" bgcolor="#ebf0ff" style="width:575px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Descrição do Feriado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="267" style="width:267px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">01/05/2012</span></p>
+</td>
+<td valign="top" width="575" style="width:575px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Dia do Trabalho</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="267" style="width:267px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">12/05/2012</span></p>
+</td>
+<td valign="top" width="575" style="width:575px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Dia da Independência </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 1</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operador</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 2</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">FECHINIPER</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIAS_FERIADOS</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">FECHFINPER</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">01/05/2012</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">15/05/2012</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIASSUELDO</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">RESTA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIASSUELDO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">15</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">13</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data de Início</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TIPO_DIA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Data Final</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> &nbsp; </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Esse operador serve para identificar o tipo de dia para uma data específica: </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">S=Trabalhado, D=Descanso remunerado, C=Compensado; N=NÃO trabalhado. </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Exemplo:</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> Em Costa Rica, se o pagamento é semanal, quando se trabalha em um dia feriado de </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Pagamento NÃO Obrigatório</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">, e é um </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Dia útil</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">, o pagamento deve se efetuado de forma simples, se é menor ou igual a 8 horas, ou 1.5, pelo excedente das 8 horas. Quando se trabalha em um feriado de </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Pagamento NÃO Obrigatório</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> no </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Dia DSR</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> deve ser pago em dobro.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 1</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operador</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 2</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="849" style="width:849px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># SEPARA 8 HORAS Y EL RESTO </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MUEVE</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">INCUNIINC</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SI_MENOR</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">8</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CONT_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">RESTA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">8</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MUEVE</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">8</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CONT_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ETIQUETA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="849" bgcolor="#ebf0ff" style="width:849px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;"># DETERMINA TIPO DE DIA </span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TIPO_DIA</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">INCFECINC</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">CAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="849" style="width:849px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># FESTIVO PAGO NO OBLIGATORIO EN DIA HABIL O DSR</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALHORA</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_02</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALHORA</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1.5</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="849" style="width:849px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"># FESTIVO NO PAGO OBLIGATORIO EN DIAS DSR</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CAUX_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SI_IGUAL</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">“S”</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CONT_02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALHORA</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_03</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_02</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">SALHORA</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">MULTIPLICA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_04</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" style="width:207px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">CONT_02</span></p>
+</td>
+<td valign="top" width="198" style="width:198px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">ETIQUETA</span></p>
+</td>
+<td valign="top" width="220" style="width:220px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="200" style="width:200px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="257" bgcolor="#ebf0ff" style="width:257px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Data de Início</span></p>
+</td>
+<td colspan="2" valign="top" width="176" bgcolor="#ebf0ff" style="width:176px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">HORAS_HABILES</span></p>
+</td>
+<td colspan="2" valign="top" width="185" bgcolor="#ebf0ff" style="width:185px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Data Final</span></p>
+</td>
+<td colspan="2" valign="top" width="265" bgcolor="#ebf0ff" style="width:265px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="7" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O operador </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">DIAS_HABILES</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> calcula o número de horas trabalhadas de um determinado intervalo de data. Analisa o horário padrão e determina as horas correspondentes em um intervalo de datas. Se é informada apenas uma data, serão mostradas as horas correspondentes a esse dia.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Se o funcionário está ausente, continua a ser considerado como dia útil, pois esse dia deveria ter sido trabalhado. Ao analisar o horário, determina as horas que tem cada dia. Por exemplo, se forem analisados a sexta-feira e o sábado, e nesse último dia apenas são trabalhadas 4 horas, serão consideradas 12 horas úteis. </span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Para que o operador funcione corretamente, o usuário deve ter certeza que configurou os catálogos do relógio associados com o expediente do funcionário (turnos, jornadas, horário, tipo de dias e horários padrão), e que o funcionário tenha os campos do expediente e da sequência.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-style: italic; font-weight: bold; color: #4b4e79;">Exemplo 1: O funcionário trabalha de Segunda a Sexta-feira, das 8 às 12 e das 13 às 17 horas, e aos Sábados das 8 às 12. O funcionário tem uma incapacidade de Quinta-feira até Domingo. Determinar as horas úteis a descontar para este absentismo.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 1</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operador</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Operando 2</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">AUSFECINI</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">HORAS_HABILES</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">AUSFECFIN</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">NAUX_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="207" bgcolor="#ebf0ff" style="width:207px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">22/03/2012</span></p>
+</td>
+<td valign="top" width="198" bgcolor="#ebf0ff" style="width:198px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">25/03/2012</span></p>
+</td>
+<td valign="top" width="220" bgcolor="#ebf0ff" style="width:220px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">20 horas</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span style="font-size: 9pt; font-weight: bold; color: #4b4e79;">Debug de fórmulas</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<th valign="top" width="173" bgcolor="#ebf0ff" style="width:173px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERANDO 1</span></p>
+</th>
+<th valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERADOR</span></p>
+</th>
+<th valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">OPERANDO 2</span></p>
+</th>
+<th valign="top" width="293" bgcolor="#ebf0ff" style="width:293px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">RESULTADO</span></p>
+</th>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="173" bgcolor="#ebf0ff" style="width:173px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE_ON</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="293" bgcolor="#ebf0ff" style="width:293px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="173" bgcolor="#ebf0ff" style="width:173px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="217" bgcolor="#ebf0ff" style="width:217px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE_OFF</span></p>
+</td>
+<td valign="top" width="200" bgcolor="#ebf0ff" style="width:200px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="293" bgcolor="#ebf0ff" style="width:293px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top" width="883" style="width:883px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">O </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE_ON</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> ativa o processo de revisão das fórmulas. Quando o cálculo encontra este operador, cada instrução e os valores de seus mnemônicos são impressos no relatório de status do cálculo até encontrar o operador TRACE_OFF, que desativa o processo de revisão das fórmulas, ou até que terminem as formulas se não existir o TRACE_OFF.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Esses operadores podem estar em diferentes fórmulas ou serem iniciados em uma fórmula e terminar em outra. No relatório serão impressos o funcionário, a verba e a fórmula que será processada no início de cada fórmula.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Em caso de cálculo remoto é possível ver o resultado do </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> no arquivo LOG que se encontra no servidor de executáveis. Em caso de cálculo local (como no caso do cálculo de quitações), o resultado do TRACE se encontra localizado no arquivo trace.out, no diretório definido na OPCI90 da parametrização geral, que se ainda não foi definida, será considerado por default no C:\ do PC Cliente.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">Em cada execução é reescrito o arquivo trace.out.</span></p>
+<p class="p_FontedaTabela"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">É aconselhável o uso desses operadores, pois são de muita utilidade, mas também é recomendável que sejam excluídos os </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE_ON</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> e </span><span style="font-size: 8pt; font-family: 'Verdana'; font-weight: bold; color: #4b4e79;">TRACE_OFF</span><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;"> de todas as fórmulas quando sejam liberadas pela produção, pois diminui a performance do cálculo.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Podem ser controlados nesta rotina os afastamentos inferiores a 15 dias, sejam eles por motivo de doença ou por acidente do trabalho. Dessa forma, o sistema numera a seqüência de afastamentos automaticamente, inclusive os cadastrados anteriormente.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Aqueles por motivo de auxílio-doença e acidente do trabalho devem ser cadastrados com os códigos </span><span class="f_CorpodoTexto" style="font-weight: bold;">P</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">O</span><span class="f_CorpodoTexto">, respectivamente, qualquer que seja o período de afastamento, no campo <a href="gpea240_principais_campos_controles_bra.htm">Tipo Afastam</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando um novo afastamento corresponder à continuação de um afastamento anterior, já cadastrado, é necessário informar </span><span class="f_CorpodoTexto" style="font-weight: bold;">Sim</span><span class="f_CorpodoTexto"> no campo "<a href="gpea240_principais_campos_controles_bra.htm">Cont. Af. Ant.</a>" (continuação do afastamento anterior) e, no campo <a href="gpea240_principais_campos_controles_bra.htm">Cont. Seq.</a> (continua seqüência), a seqüência correspondente ao afastamento ao qual está sendo dada a continuidade.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpoTextoDestaque"><span class="f_CorpoTextoDestaque">Para cadastrar ausências:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Em </span><span class="f_Topicos" style="font-weight: bold;">Ausências</span><span class="f_Topicos">, selecione a opção </span><span class="f_Topicos" style="font-weight: bold;">Incluir</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a tela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados conforme a orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">No menu está disponível a opção <a href="gpea010_legenda.htm" class="weblink">Legenda</a>, que apresenta a classificação dos funcionários cadastrados.</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold; background-color: #ffffff;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold; background-color: #ffffff;">&nbsp;</span><span class="f_FontedaTabela" style="background-color: #ffffff;">Quando aprovada uma solicitação de férias pela rotina Efet. Solic. Portal, é apresentada a tela de Ausências para que seja possível complementar as informações necessárias. Os campos (Data da alteração, Data inicial, Duração e Data final) são apenas para visualização e preenchidos com as informações da solicitação.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="background-color: #ffffff;">A Ausência de férias é adicionada no Sistema após o preenchimento e confirmação das informações necessárias e a solicitação fica com o&nbsp;</span><span class="f_FontedaTabela" style="font-style: italic; background-color: #ffffff;">status</span><span class="f_FontedaTabela" style="background-color: #ffffff;">&nbsp;</span><span class="f_FontedaTabela" style="font-weight: bold; background-color: #ffffff;">Atendida.</span><span class="f_FontedaTabela" style="background-color: #ffffff;">&nbsp;&nbsp; &nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para consultar os afastamentos cadastrados, veja a tabela SR8 - Afastamentos no tópico <a href="lerda.htm" target="_top" class="weblink">Consulta Cadastros Genéricos</a>.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

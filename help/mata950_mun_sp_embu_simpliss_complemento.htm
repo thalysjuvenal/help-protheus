@@ -1,0 +1,29 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Informações Complementares</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Informações Complementares</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que o Simpliss seja gerado corretamente, observe:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1. Caso seja necessário o tratamento do ISS retido nas prestações de serviço, será necessário criar/configurar os parâmetros abaixo, pois, caso contrário, somente o imposto a recolher será calculado, desde que o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Recolhe ISS</span><span class="f_CorpodoTexto"> (A1_RECISS) do Cadastro de Clientes esteja configurado como </span><span class="f_CorpodoTexto" style="font-weight: bold;">Não</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2. Caso o cliente seja responsável pelo recolhimento (A1_RECISS = 1 - Sim) e este parâmetro esteja com o conteúdo </span><span class="f_CorpodoTexto" style="font-weight: bold;">F</span><span class="f_CorpodoTexto">, o cálculo do ISS não será realizado e nem destacado no rodapé do documento fiscal.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">3. O valor do ISS somente será abatido do título financeiro nos casos em que o Cadastro do Cliente indique que ele é o responsável pelo recolhimento (campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Recolhe ISS</span><span class="f_CorpodoTexto"> (A1_RECISS = 1)), se o parâmetro MV_DESCISS estiver preenchido com T e o parâmetro MV_TPABISS = 1, ou seja, ambos indicando o desconto na duplicata. Caso o parâmetro MV_TPABISS não exista, o sistema assume como default o conteúdo 1.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">4. Para que seja possível identificar o CFPS do movimento, os campos F4_CFPS, F3_CFPS, D1_CFPS e D2_CFPS devem ser criados como o descrito acima. O TES utilizado na movimentação deverá conter o CFPS configurado (F4_CFPS) para que, no momento do lançamento do documento fiscal, o sistema efetue a gravação do código nos itens e no Livro Fiscal, possibilitando, assim, a correta geração do meio magnético.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">5. Para a correta geração da atividade, preencha o campo B1_CODISS, conforme códigos de atividade relacionados no Decreto. Exemplo: 1.01 – (deve-se incluir, também, o ponto).</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

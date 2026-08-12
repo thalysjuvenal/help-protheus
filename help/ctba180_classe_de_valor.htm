@@ -1,0 +1,122 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Classe de Valor</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Classe de Valor</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Permite cadastrar a Classe de Valor, tornando possível visualizar de forma tradicional ou em estrutura de área.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Principais campos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cód. Cl. Valor</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica qual o Código da Classe de Valor, cujo tamanho pode variar entre 9 e 20 caracteres. Entretanto, o tamanho padrão é de 9 caracteres que pode ser alterado, através do módulo Configurador. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Classe</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica a classe contábil da Classe de Valor, sendo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1 = Sintética (Classes de Valor Totalizadoras das Classes de Valor Analíticas);</span><br>
+<span class="f_CorpodoTexto">2 = Analítica (Classes de Valor que recebem os valores dos lançamentos contábeis).</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Ao contrário das Contas Contábeis, nas quais a classe Sintética precisa existir para a emissão dos Demonstrativos Contábeis, essa regra não se aplica para as Classes de Valor. Porém, recomenda-se que as Classes de Valor sejam cadastradas da mesma forma que um Plano de Contas (níveis Analíticos e Sintéticos).</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cond. Normal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a classificação da classe de valor, que pode ser 0 = Nenhum, 1 = Receita e 2 = Despesa.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Desc. Moeda 1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a nomenclatura da Classe de Valor na Moeda 01. O modulo contabilidade gerencial permite que a descrição da Classe de Valor seja cadastrada nas demais moedas. Para tal, coloque em uso o respectivo campo, por exemplo, a Descrição na Moeda 3 utilizará o campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">CTH_DESC03</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cl Vl Bloq</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica se a Classe de Valor está ou não bloqueada para os lançamentos contábeis, sendo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">1 = Classe de Valor Bloqueada;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">2 = Classe de Valor Ativo;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se a Classe de Valor for bloqueada nenhum lançamento contábil pode ser feito com essa Classe de Valor.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A Classe de Valor é considerada bloqueada para qualquer data, se não for especificada nenhuma data de bloqueio. Para utilizar as datas de bloqueio configure os campos </span><span class="f_FontedaTabela" style="font-weight: bold;">CTH_DTBLIN</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">CTH_DTBLFI</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Ini. Exist.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Especifica qual a data de início de existência para essa Classe de Valor.  </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não são permitidos lançamentos Contábeis que utilizam essa Classe de Valor, e que possuem datas anteriores a esta.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cl Valor LP</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a Classe de Valor de Apuração de Resultado. Nessa Classe de Valor são lançados os valores apurados de lucros e perdas durante o processamento da rotina especificada. O Sistema preenche automaticamente esse campo com o mesmo conteúdo do campo Cl Valor LP. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tecle &lt;F3&gt; para selecionar uma Classe de Valor.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se esse campo não for preenchido, a rotina de Apuração de Resultado não considerará essa Classe de Valor para efeito de cálculo.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cl. Vlr. Ponte</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica a Classe de Valor Ponte de Apuração de Resultado. Se informada, essa Classe será utilizada como contrapartida do lançamento contábil de Apuração de Resultado, deixando, dessa forma, intactos os saldos da Classe de Valor na qual se apurou a diferença.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se esse campo não for preenchido, a rotina Apuração de Resultado não considera essa Classe de Valor para efeito de lançamentos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tecle &lt;F3&gt; para selecionar uma Classe de Valor já cadastrada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Conf. Livros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse é o elo entre o Cadastro Configuração de Livros e a Classe de Valor. Informe nesse campo a qual/quais livro(s) pertence essa Classe de Valor. Separe os códigos dos Livros por / (barra). Exemplo: 001/003/004</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Quando informado em um relatório que se deseja obter o livro 001 esta Classe de Valor aparecerá nesse livro. Mas, quando se informar o livro 002, essa Classe de Valor não aparecerá.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cl Superior</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual é a Classe de Valor superior à que está sendo cadastrada (dentro da hierarquia das Classes de Valor). Essa Classe de Valor é utilizada para calcular os valores dos saldos nas Classes de Valor sintéticas superiores. Tecle &lt;F3&gt; para selecionar uma &nbsp;Classe de Valor já cadastrada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse campo não precisa ser preenchido quando não existirem Classes de Valor sintéticas no Plano de Classes de Valor.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cód. Red. ClVl</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica um </span><span class="f_CorpodoTexto" style="font-weight: bold;">apelido</span><span class="f_CorpodoTexto"> para a Classe de Valor, no qual pode conter letras ou números, e é utilizado na digitação dos lançamentos contábeis, facilitando a digitação.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o código reduzido for menor que o sugerido pelo Sistema, altere no módulo Configurador o tamanho deste campo (CTH_RES) antes de iniciar o cadastramento das Classes de Valor.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para utilizar o Código Reduzido de uma entidade, configure o parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_REDUZID</span><span class="f_FontedaTabela">. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Ao configurar esse parâmetro com</span><span class="f_FontedaTabela" style="font-weight: bold;"> S</span><span class="f_FontedaTabela">, o Sistema considera que a digitação de qualquer entidade contábil será feita pelo seu código reduzido. Se o parâmetro for mantido com </span><span class="f_FontedaTabela" style="font-weight: bold;">N</span><span class="f_FontedaTabela">, a digitação de qualquer código reduzido deve ser precedido de * (asterisco). Digite o código reduzido, para o Sistema converter automaticamente para a entidade original. Todo e qualquer lançamento será gravado com os códigos das entidades originais.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cnt. Reg. Niv1</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a Contra-Regra de Nível 1, isto é, a regra de amarração que será utilizada durante o Lançamento Contábil. A Contra-Regra Nível 1 é a ligação entre uma entidade qualquer (neste caso a Classe de Valor) e a Conta Contábil.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esse é um recurso que pode ser utilizado para evitar que Classes de Valor sejam lançadas com Contas Contábeis erradas, por exemplo.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cnt. Reg. Niv2</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a Contra-Regra de Nível 2, isto é, a regra de amarração que será utilizada durante o Lançamento Contábil. A Contra-Regra Nível 2 é a ligação entre uma entidade qualquer, nesse caso a Classe de Valor e o Centro de Custo. Esse é um recurso que pode ser utilizado para evitar que entidades de Classes de Valor sejam lançadas em Centros de Custo errados, por exemplo. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-weight: bold;">Cnt. Reg. Niv3</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Indica qual a Contra-Regra de Nível 3, isto é, a regra de amarração que será utilizada durante o Lançamento Contábil. A Contra-Regra Nível 3 é a ligação entre uma entidade qualquer,, nesse caso a Classe de Valor, e os Itens Contábeis. Esse é um recurso que pode ser utilizado para evitar que Classes de Valor sejam lançadas em Itens Contábeis errados, por exemplo. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para mais detalhes, consulte a rotina <a href="ctba250.htm" target="_top" class="weblink">Amarrações</a>.</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Cada um dos níveis de Custo está ligado a um grupo no módulo Configurador. Para alterar o tamanho de cada um desses campos, deve ser alterado o tamanho do grupo, e não os campos das tabelas individualmente. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Esse processo é necessário, pois a alteração desse tamanho não se limita somente aos arquivos de dados. Os arquivos de perguntas também serão alterados para contemplar esse novo tamanho.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: -13px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 35px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Ao aumentar o tamanho de um dos níveis de custo, aumente o tamanho dos demais, e, pelo módulo Configurador, também aumente o tamanho do campo.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

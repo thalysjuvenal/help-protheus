@@ -1,0 +1,116 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Tipos de Registros Gerados</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Tipos de Registros Gerados</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 01 Registro mestre</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro contém informações sobre o conteúdo do arquivo a ser gerado.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 05 Registro cabeçalho do documento fiscal</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro contém informações sobre o contribuinte e informações gerais sobre o documento fiscal, tais como referência e regime tributário. Os tipos de registros </span><span class="f_CorpodoTexto" style="font-weight: bold;">Detalhes CFOPs</span><span class="f_CorpodoTexto">, </span><span class="f_CorpodoTexto" style="font-weight: bold;">Ocorrências</span><span class="f_CorpodoTexto">, </span><span class="f_CorpodoTexto" style="font-weight: bold;">DIPAM-B</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">Registro de Exportação</span><span class="f_CorpodoTexto">, estão relacionados diretamente a este tipo de registro.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 10 Registro detalhes CFOPs</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro contém lançamentos de valores totalizados por CFOPs (Código Fiscal de Operações e Prestações). Cada registro do tipo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Detalhes CFOPs</span><span class="f_CorpodoTexto">, pertence a um único registro do tipo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cabeçalho do &nbsp;Documento Fiscal CR=05</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 14 Registro detalhes interestaduais</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os registros lançados em Detalhes Interestaduais possuem informações sobre operações relativas às entradas interestaduais (CFOPs do grupo 2) e/ou saídas interestaduais (CFOPs do grupo 6) agrupadas por estados. Portanto, registros desse tipo existirão sempre que houver registros-pai </span><span class="f_CorpodoTexto" style="font-weight: bold;">Detalhes CFOPs CR=10</span><span class="f_CorpodoTexto"> com valor do campo CFOP=2xxxxx ou 6xxxxx.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 18 Registro ZFM/ALC</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Neste tipo de registro, detalham-se as informações relativas às saídas interestaduais, quando houver lançamentos de CFOPs do grupo 6 (Saídas Interestaduais) e a operação permitir o benefício da isenção &nbsp;devido aos municípios destinos pertencerem à Zona Franca de Manaus </span><span class="f_CorpodoTexto">ou &nbsp;Áreas de Livre Comércio.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 20 Registro de ocorrências</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações correspondentes a Outros Débitos, Estorno de Créditos, Outros Créditos, Estorno de Débitos, Deduções e Outras, necessárias para a apuração do ICMS próprio e Subst. Tributária.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Somente é possível preencher o código de subitem 00226, se este não estiver preenchido com o código de subitem 00748. O mesmo ocorre com o código de subitem 00748, que somente é possivel o preenchimento caso não esteja informado o código de subitem 00226.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 25 Registro de Inscrições Estaduais</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações lançadas no CR = 20, com códigos de subitem 00218, 00219, 00704, 00705, 00706, 00707, 00729 ou 00730, indicando os valores associados a cada Inscrição Estadual.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 26 Registro de Inscrições Estaduais Substitutas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações lançadas no CR = 20, com códigos de subitem 00210 ou 00211, indicando os valores associados a cada Inscrição Estadual.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 26 Registro de Inscrições Estaduais Substituídas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações lançadas no CR = 20, com códigos de subitem 00701 ou 00702., indicando os valores associados a cada Inscrição Estadual.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 27 Registro de Inscrições Estaduais Substituídas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações lançadas no CR = 20, com códigos de subitem 00701 ou 00702, indicando os valores associados a cada Inscrição Estadual.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 28 Crédito Acumulado</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este registro detalha informações lançadas no CR = 20, com códigos de subitem 00220,00221,00740 ou 00741 </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para cada subitem acima deve ser preenchido o respectivo valor e visto eletrônico válidos (alfanumérico de 12 posições, sendo composto de apenas letras minúsculas).</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 30 Registro Dipam-B</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estes registros armazenam informações referentes à Dipam-B. Vale ressaltar que esse tipo de registro tem como pai o tipo de registro </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cabeçalho do Documento Fiscal CR=05</span><span class="f_CorpodoTexto">.</span></p>
+<p>&nbsp;</p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Observação:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Conforme o manual da DIPAM-B da Sefaz-SP, o valor de prestação de serviço de comunicação (CFOPs 5301 a 5307, 6301 a 6307 e 7301) deve ser calculado deduzindo-se o valor das aquisições da prestação de serviços de comunicação (CFOPs 1301, 2301 e 3301) do valor total do subsequente serviço prestado, rateando-se o resultado proporcionalmente entre os municípios onde se prestou serviço.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Exemplo</span><span class="f_FontedaTabela">: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela" style="font-weight: bold;">Nota de entrada (CFOP 1301)</span><span class="f_FontedaTabela"> de São Paulo onde a soma do valor da base de ICMS + valor de isenção de ICMS + valor Outros seja igual a 500,00</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela" style="font-weight: bold;">Nota de saída (CFOP 5301)</span><span class="f_FontedaTabela"> de São Paulo onde a soma do valor da base de ICMS + valor de isenção de ICMS + valor Outros seja igual a 1.500,00</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela" style="font-weight: bold;">Nota de saída (CFOP 5301) </span><span class="f_FontedaTabela">de Santos onde a soma do valor da base de ICMS + valor de isenção de ICMS + valor Outros seja igual a 2.000,00</span></td></tr></table></div><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O valor final da prestação de serviço de comunicação = (1.500,00 + 2.000,00) – 500,00 = 3.000,00</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Rateando o valor para os municípios onde se prestou serviço, temos:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">1.Cálculo do Percentual</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="1" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">São Paulo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.500,00/3.500,00</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">42,86 %</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Santos</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">2.000,00/3.500,00</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">57,14 %</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Obs: o total 3.500,00 é o valor total sem considerar as entradas</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">2.Cálculo do valor para cada município rateando o valor final da prestação de serviço de comunicação</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="1" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">São Paulo</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3.000,00 * 42,86 %</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.285,80</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="34%" bgcolor="#efeff8" style="width:34%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Santos</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">3.000,00 * 57,14 %</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">1.714,20</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Obs: Total 3.000,00</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">CR = 31 Registro de exportação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Estes registros armazenam informações referentes à Registro de Exportação. Vale ressaltar que esse registro tem como pai o tipo de registro </span><span class="f_CorpodoTexto" style="font-weight: bold;">Cabeçalho do Documento Fiscal CR=05</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Considerações:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Para os registros CR = 01 e CR=05</span><span class="f_CorpodoTexto"> </span><span class="f_CorpodoTexto" style="font-weight: bold;">-</span><span class="f_CorpodoTexto"> As informações são geradas de acordo com: Inscrição Estadual, CNPJ e CNAE, obtidos por meio do Cadastro da Empresa, além do preenchimento dos parâmetros do programa.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Para os registros CR = 10 a CR = 31 - </span><span class="f_CorpodoTexto">As informações são geradas por meio do processamento das movimentações do arquivo de Livros Fiscais.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto" style="font-weight: bold;">Para os registros CR = 28</span><span class="f_CorpodoTexto"> </span><span class="f_CorpodoTexto" style="font-weight: bold;">-</span><span class="f_CorpodoTexto"> As informações são geradas por meio de valores lançados na apuração de ICMS.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

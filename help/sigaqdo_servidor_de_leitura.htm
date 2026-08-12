@@ -1,0 +1,129 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Servidor de Leitura</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Servidor de Leitura</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Objetivo</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em alguns ambientes, o Servidor de Aplicação poder ser onerado pelas inúmeras requisições de leitura de documentos, com isso é gerado uma lentidão devido ao meio de transmissão entre servidor e algumas estações de trabalho. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após um levantamento minucioso, foi identificado que se houvesse um ou mais servidores de leitura de documentos, a lentidão ocasionada por múltiplas requisições de leitura ao servidor ou pelo meio de transmissão servidor/estação, esta seria eliminada.</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Solução</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Disponibilizada uma solução para a leitura de documentos gerenciados pelo ambiente Controle de Documentos, por meio da configuração da tabela "SX5" - “QX”. Foi implementado o conceito de Servidor de Leitura de Documentos, para os documentos em fase de Leitura.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O conceito de Servidor de Leitura de Documentos funciona da seguinte forma:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Caso exista a chave ”QX” na tabela "SX5", o Sistema irá verificar se existe um Servidor de Leitura de Documentos designado para a sub-rede em que a máquina solicitante estiver conectada. Sendo assim, considere o seguinte cenário como exemplo:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Imaginemos que a máquina do cliente use o seguinte IP: 192.1.1.200, o Sistema irá pesquisar na tabela "SX5", o Servidor de Leitura de Documentos com o prefixo “192.1.1”. &nbsp;Caso não encontre, o Sistema realizará o mesmo procedimento, só que desta vez procurando um servidor com o prefixo “192.1”. &nbsp;E por fim, caso não tenha encontrado a situação anterior, o procedimento será refeito a fim de ser verificada a existência de um servidor com o prefixo “192”. </span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Após as três tentativas acima, teremos duas situações:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#9658;</span></td><td><span class="f_Topicos2">Caso não exista um Servidor de Leitura de Documentos, o Sistema irá utilizar o arquivo do servidor da aplicação.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#9658;</span></td><td><span class="f_Topicos2">Caso exista um Servidor de Leitura de Documentos, o Sistema irá verificar e copiar o documento do servidor de aplicação para o Servidor de Leitura de Documentos. Os demais procedimentos serão realizados no servidor local de rede.</span></td></tr></table></div><p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Aplicando a Funcionalidade</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Supondo que uma empresa tenha uma filial nas cidades de Manaus e Campinas e a sede na cidade de São Paulo. O link entre a Matriz e a cidade de Campinas é feito via Fibra Ótica, por uma velocidade de 1GB e a conexão com a cidade de Manaus no estado do Amazonas é feita via Satélite.</span></p>
+<p style="text-align: center; margin: 4px 0px 8px 0px;"><img src="sigaqdo_servidor_de_leitura.jpg" width="648" height="500" border="0" alt="sigaqdo_servidor_de_leitura" style="margin:0 auto;margin:0px;"></p>
+<p style="text-align: justify; line-height: 1.50; margin: 4px 0px 8px 0px;"><span style="width:36px">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Por meio de uma análise do fluxo de rede entre Matriz e Filial, concluiu-se que em alguns períodos há uma lentidão no Sistema, entre a empresa e as filiais causadas pela transferência excessiva de documentos entre elas. &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Utilizando-se do recurso “Servidor de Leitura de Documentos”, por meio da configuração da Tabela "SX5" – “QX”, o administrador do Sistema diminuirá consideravelmente o fluxo de tais documentos entre a Matriz e as Filiais. Segue abaixo, o exemplo da configuração da Tabela “QX”:</span></p>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0px;"><table align="center" cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="86" bgcolor="#808080" style="width:86px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">X5_TABELA</span></p>
+</td>
+<td valign="top" width="178" bgcolor="#808080" style="width:178px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">X5_CHAVE</span></p>
+</td>
+<td valign="top" width="179" bgcolor="#808080" style="width:179px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">X5_DESCRIÇÃO</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="86" style="width:86px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">QX</span></p>
+</td>
+<td valign="top" width="178" style="width:178px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">001</span></p>
+</td>
+<td valign="top" width="179" style="width:179px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">\\192.1.1.1\docs</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="86" style="width:86px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">QX</span></p>
+</td>
+<td valign="top" width="178" style="width:178px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">002</span></p>
+</td>
+<td valign="top" width="179" style="width:179px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">\\192.1.2.1\documentos</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="86" style="width:86px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">QX</span></p>
+</td>
+<td valign="top" width="178" style="width:178px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">003</span></p>
+</td>
+<td valign="top" width="179" style="width:179px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">\\192.2.1.1\erp\docs</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;">&nbsp;</p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Importante"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_CorpodoTexto">Importante</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 35px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Importante">Esta funcionalidade é aplicável somente a documentos em fase de Leitura.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 35px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Importante">O usuário do Protheus, no servidor de aplicação, deve ter privilégio de escrita no servidor(es) de leitura.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 35px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Importante">Alguns sistemas são ‘case sensitive’, isto deverá ser considerado na configuração da tabela "QX".</span></td></tr></table></div></td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 0px 0px 0px 19px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Compartilhamento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para habilitar este recurso, num ambiente em que se trabalha com a tabela "QDH" (Documentos) em modo exclusivo e a tabela "SX5" (Tabelas Genéricas) em modo compartilhado, será necessário habilitar o parâmetro “<a href="sigaqdo_q.htm" target="_top" class="weblink">MV_QCOMPQX</a>”. Este parâmetro fará com que durante a carga da tabela genérica "QX", a filial do Documento seja considerada.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Importante"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_CorpodoTexto">Importante</span></p>
+<p class="p_Importante"><span class="f_Importante">Sempre que a tabela "QDH" (Documentos), for configurada como </span><span class="f_Importante">exclusiva</span><span class="f_Importante">, o parâmetro “<a href="sigaqdo_q.htm" target="_top" class="weblink">MV_QPATHW</a>”, deverá ser configurado por filial, apontando para pastas diferentes. Caso apontem para pastas iguais, o documento poderá ser substituído por um documento de outra filial, veja o exemplo:</span></p>
+<div style="text-align: center; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0px;"><table align="center" cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="62" bgcolor="#808080" style="width:62px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">Filial</span></p>
+</td>
+<td valign="top" width="162" bgcolor="#808080" style="width:162px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">Parâmetro</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#808080" style="width:96px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">Tipo</span></p>
+</td>
+<td valign="top" width="196" bgcolor="#808080" style="width:196px; background-color:#808080; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers'; font-weight: bold; color: #ffffff;">Conteúdo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="62" style="width:62px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">01</span></p>
+</td>
+<td valign="top" width="162" style="width:162px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">MV_QPATHW &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+</td>
+<td valign="top" width="96" style="width:96px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">C</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">\SYSTEM\DOCS_01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="62" style="width:62px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">02</span></p>
+</td>
+<td valign="top" width="162" style="width:162px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">MV_QPATHW &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+</td>
+<td valign="top" width="96" style="width:96px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">C</span></p>
+</td>
+<td valign="top" width="196" style="width:196px; border: solid 2px #000000;"><p style="text-align: center; margin: 4px 0px 8px 0px;"><span style="font-family: 'Univers';">\SYSTEM\DOCS_02</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify; margin: 16px 0px 8px 19px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

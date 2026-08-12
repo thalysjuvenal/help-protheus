@@ -1,0 +1,680 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Histórico de acumulados</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Histórico de Acumulados</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<th valign="top" width="182" bgcolor="#ebf0ff" style="width:182px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">OPERANDO 1</span></p>
+</th>
+<th colspan="3" valign="top" width="171" bgcolor="#ebf0ff" style="width:171px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">OPERADOR</span></p>
+</th>
+<th valign="top" width="96" bgcolor="#ebf0ff" style="width:96px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">OPERANDO 2</span></p>
+</th>
+<th valign="top" width="206" bgcolor="#ebf0ff" style="width:206px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">RESULTADO</span></p>
+</th>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" bgcolor="#ebf0ff" style="width:182px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td colspan="3" valign="top" width="171" bgcolor="#ebf0ff" style="width:171px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_ANO_EMPRES</span></p>
+</td>
+<td valign="top" width="96" bgcolor="#ebf0ff" style="width:96px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Año</span></p>
+</td>
+<td valign="top" width="206" bgcolor="#ebf0ff" style="width:206px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O histórico de acumulados no Modelo 2 tem um ano de início e um ano final, por isso, é necessário indicar de que ano são os acumulados que procuramos, quando são usados os operadores </span><span class="f_FontedaTabela" style="font-weight: bold;">IMPORTE_EMPRESA</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">UNIDADES_EMPRESA</span><span class="f_FontedaTabela">. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se se indica com o operador </span><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_ANO_EMPRES</span><span class="f_FontedaTabela"> tanto o ano inicial quanto o final irão ter o ano designado neste operador. Em caso que não seja ocupado este operador, irá trazer os acumulados do ano corrente, tanto para o ano de início quanto para o ano final. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Em caso que os anos sejam diferentes, devido a que o acumulado é iniciado em um mês diferente de janeiro, será necessário que seja indicado diretamente nos mnemônicos reservados </span><span class="f_FontedaTabela" style="font-weight: bold;">ANO_INI_ACU</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">ANO_FIM_ACU</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="170" style="width:170px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">BUSCA_PROCESO</span></p>
+</td>
+<td colspan="3" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Processo</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quando são utilizados </span><span class="f_FontedaTabela" style="font-weight: bold;">SUMA_UNIDADES</span><span class="f_FontedaTabela"> ou </span><span class="f_FontedaTabela" style="font-weight: bold;">SUMA_IMPORTES</span><span class="f_FontedaTabela"> por default se efetua a pesquisa no processo que está designado para o funcionário. Se é necessário extrair acumulados de outros processos, com </span><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_PROCESO</span><span class="f_FontedaTabela"> serão carregados os acumulados do processo usado e a verba indicada, porque o escopo deste operador corresponde à fórmula que está sendo avaliada. O processo é um campo caráter. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><br>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_PROCESO</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“01 &nbsp; “</span></p>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">C </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">&lt;VACIO&gt;</span></p>
+</td>
+<td valign="top" width="170" style="width:170px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span></p>
+</td>
+<td colspan="3" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">&lt;campo SRV&gt;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">&lt;lista conceptos&gt;</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">&lt;VACIO&gt;</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">O operador </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela"> tem por objetivo efetuar um pré-filtro de Acumulados (RG7), usando como parâmetro o campo de verba (RG7_PD), e este filtro será enviado para o próximo operador de Acumulados.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Um ponto importante é que os operadores: SUMA_UNIDADES, SUMA_IMPORTES, </span><span class="f_FontedaTabela" style="font-weight: bold;">UNIDADESA_EMPRESA, IMPORTE_EMPRESA, UNIDADES_TOTAL, IMPORTE_TOTAL</span><span class="f_FontedaTabela">, podem funcionar sem necessidade de utilizar o filtro de verbas.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">No </span><span class="f_FontedaTabela" style="font-weight: bold;">Catálogo de Verbas por Processo</span><span class="f_FontedaTabela"> (SRM), deve ser associada uma verba (RM_VERBA) com uma fórmula (RM_CODFOR), mas, se for utilizado o operador </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela">, a verba (RM_VERBA) não será levada em consideração, porque o operador </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela">, irá realizar o pré-filtro das verbas indicadas neste.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se a condição do filtro usado em FILTRO_ACUM não existe, o retorno do operador será Zero(0).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Em caso que seja necessário limpar o conteúdo do </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela"> use a 1ª e 2ª expressão da fórmula com dados vazios.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Em uma mesma fórmula é possível usar várias vezes o </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela">, e cada um será agregado ao interior, aplicando o tratamento de E (AND) (desde que não seja colocado um filtro sem a 1ª e 2ª expressão, pois esta limpa todos os filtros). A cada nova fórmula, o </span><span class="f_FontedaTabela" style="font-weight: bold;">FILTRO_ACUM</span><span class="f_FontedaTabela"> será limpado.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“2”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">FILTRO ACUM</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">CONISR</span></p>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“2”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">FILTRO_ACUM</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">CONCCSS</span></p>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PERMESPER</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">VALOR_EMPRESA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">PERMESPER</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">VALOR</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&lt;tipo&gt;</span></p>
+</td>
+<td valign="top" width="170" style="width:170px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_SUCURSAL</span></p>
+</td>
+<td colspan="3" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Filiais</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quando é utilizado </span><span class="f_FontedaTabela" style="font-weight: bold;">UNIDADES_EMPRESA</span><span class="f_FontedaTabela"> ou </span><span class="f_FontedaTabela" style="font-weight: bold;">IMPORTE_EMPRESA</span><span class="f_FontedaTabela">, por default, são lidos os acumulados da sucursal que está designada para o funcionário. Se é necessário extrair acumulados de outras filiais, com </span><span class="f_FontedaTabela" style="font-weight: bold;">BUSCA_SUCURSAL</span><span class="f_FontedaTabela"> serão carregados os acumulados das filiais e a verba indicada. O escopo desse operador é para TODAS as fórmulas de verbas por processo a partir da fórmula em que é usado, por isso, é recomendável inclui-lo na primeira fórmula definida. Para indicar as filiais, estas devem ser copiadas, separadas por vírgula (,), e esta filial deve existir no sigamat. </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Se está sendo usada a </span><span class="f_FontedaTabela" style="font-weight: bold;">Gestão Corporativa</span><span class="f_FontedaTabela">, na 1ª expressão debe constar:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">1.</span></td><td><span class="f_FontedaTabela"> Para indicar que sejam filtradas todas as filiais de uma mesma Empresa, com base no acesso ao Módulo de Gestão de Pessoal ou no conteúdo usado na 2ª expressão deste operador.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="12"><span style="font-size: 8pt; font-family: 'Verdana'; color: #4b4e79;">2.</span></td><td><span class="f_FontedaTabela"> Para indicar que sejam filtradas todas as filiais de uma mesma Empresa e Unidade de Negócios ou no conteúdo usado na 2ª expressão deste operador.</span></td></tr></table></div><p class="p_FontedaTabela"><span class="f_FontedaTabela">Colocar em branco a 1ª expressão para limpar o filtro de filiais.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Levando em conta a seguinte configuração de </span><span class="f_FontedaTabela" style="font-weight: bold;">Gestão de Empresas</span><span class="f_FontedaTabela"> e que o funcionário pertence à filial=</span><span class="f_FontedaTabela" style="font-weight: bold;">D MG 01</span><span class="f_FontedaTabela">.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" bgcolor="#ebf0ff" style="width:76px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Empresa</span></p>
+</td>
+<td valign="top" width="135" bgcolor="#ebf0ff" style="width:135px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Unidade de Negócio</span></p>
+</td>
+<td valign="top" width="65" bgcolor="#ebf0ff" style="width:65px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PR</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M PR 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PR</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M PR 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M SP 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M SP 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AM</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A AM 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AM</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A AM 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RO</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A RO 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="76" style="width:76px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A</span></p>
+</td>
+<td valign="top" width="135" style="width:135px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RO</span></p>
+</td>
+<td valign="top" width="65" style="width:65px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A RO 02</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+<p class="p_FontedaTabela"><span class="f_Exemplo">Exemplo 1:</span><span class="f_FontedaTabela"> Formulação para obter os acumulados da empresa </span><span class="f_FontedaTabela" style="font-weight: bold;">D</span><span class="f_FontedaTabela">:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Empresa</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Unidade de Negócio</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 02</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“1”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">BUSCA_SUCURSAL</span></p>
+</td>
+<td valign="top"><br>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">UNIDADES_EMPRESA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">NAUX_01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_Exemplo">Exemplo 2:</span><span class="f_FontedaTabela"> Formulação para obter os acumulados da empresa </span><span class="f_FontedaTabela" style="font-weight: bold;">D</span><span class="f_FontedaTabela"> e </span><span class="f_FontedaTabela" style="font-weight: bold;">M.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" bgcolor="#ebf0ff" style="width:50px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Empresa</span></p>
+</td>
+<td valign="top" width="150" bgcolor="#ebf0ff" style="width:150px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Unidade de Negócio</span></p>
+</td>
+<td valign="top" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">RJ</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D RJ 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PR</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M PR 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">PR</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M PR 02</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M SP 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">SP</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">M SP 02</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“1”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">BUSCA_SUCURSAL</span></p>
+</td>
+<td valign="top"><br>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“D MG 01,M PR 01”</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">UNIDADES_EMPRESA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">NAUX_01</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_FontedaTabela"><span class="f_Exemplo">Exemplo 3:</span><span class="f_FontedaTabela"> Formulação para obter os acumulados da empresa </span><span class="f_FontedaTabela" style="font-weight: bold;">D</span><span class="f_FontedaTabela"> e Unidade de Negócios </span><span class="f_FontedaTabela" style="font-weight: bold;">MG</span><span class="f_FontedaTabela">:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="4" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" bgcolor="#ebf0ff" style="width:50px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Empresa</span></p>
+</td>
+<td valign="top" width="150" bgcolor="#ebf0ff" style="width:150px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Unidade de Negócio</span></p>
+</td>
+<td valign="top" width="81" bgcolor="#ebf0ff" style="width:81px; background-color:#ebf0ff; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 01</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="50" style="width:50px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D</span></p>
+</td>
+<td valign="top" width="150" style="width:150px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">MG</span></p>
+</td>
+<td valign="top" width="81" style="width:81px; border: solid 1px #000000;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">D MG 02</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“2”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">BUSCA_SUCURSAL</span></p>
+</td>
+<td valign="top"><br>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">UNIDADES_EMPRESA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">NAUX_01</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Mês início</span></p>
+</td>
+<td valign="top" width="170" style="width:170px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">SUMA_IMPORTES</span></p>
+</td>
+<td colspan="3" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Mês início</span></p>
+</td>
+<td valign="top" width="170" style="width:170px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">SUMA_UNIDADES</span></p>
+</td>
+<td colspan="3" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estes dois operadores (SUMA_UNIDADES e SUMA_IMPORTES) lêem os acumulados do funcionário do mês inicial até o mês final do processo, no arquivo de funcionário ou naquele que foi indicado em BUSCA_PROCESO. Os meses são do tipo caráter de tamanho 2. Para indicar o ano inicial e final é necessário que sejam designados nos mnemônicos ANO_INI_ACU e ANO_FIN_ACU ou, se o ano é o mesmo para os 2, é possível usar o Operador &nbsp;BUSCA_ANO_EMPRES.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês início</span></p>
+</td>
+<td colspan="2" valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">UNIDADES_EMPRESA</span></p>
+</td>
+<td colspan="2" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês início</span></p>
+</td>
+<td colspan="2" valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">IMPORTE_EMPRESA</span></p>
+</td>
+<td colspan="2" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; height:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estes dois operadores (UNIDADES_EMPRESA e IMPORTES_EMPRESA) lêem os acumulados do funcionário, do mês inicial até o mês final, de todos os processos que pertencem à empresa em que está designado o processo que está sendo executado. Os meses são do tipo caráter de tamanho 2. Para indicar o ano inicial e final é necessário que sejam designados nos mnemônicos ANO_INI_ACU e ANO_FIN_ACU ou, se o ano é o mesmo para os 2, é possível usar o Operador &nbsp;BUSCA_ANO_EMPRES. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Este operador leva em conta se o cliente esta usando Gestão de Empresa. Da versão 11 para adiante, o campo filial é dividido em 3 partes: Empresa, Unidade de Negócio e Filial. O cliente pode usar esses 3 campos ou só 2 ou só 1. &nbsp;Uma possível definição é que a Empresa seja uma Empresa e a unidade de negócios e filiais sejam divisões lógicas. Outra definição pode ser que a Empresa seja usada como Grupo de Empresas, as Unidades de Negócio sejam as empresas e as filiais uma divisão lógica. Por último, as filiais podem ser usadas como empresas.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês início</span></p>
+</td>
+<td colspan="2" valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">UNIDADES_TOTAL</span></p>
+</td>
+<td colspan="2" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="182" style="width:182px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês início</span></p>
+</td>
+<td colspan="2" valign="top" width="166" style="width:166px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">IMPORTE_TOTAL</span></p>
+</td>
+<td colspan="2" valign="top" style="border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Mês final</span></p>
+</td>
+<td valign="top" width="206" style="width:206px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">N</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; height:62px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Estes dois operadores (UNIDADES_TOTAL e IMPORTES_TOTAL) lêem os acumulados do funcionário, do mês inicial até o mês final, de todos os processos que pertencem à empresa na que está designado o processo que está sendo executado e de todas as filiais. Os meses são do tipo caráter de tamanho 2. Para indicar o ano inicial e final é necessário que sejam designados nos mnemônicos ANO_INI_ACU e ANO_FIN_ACU.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="6" valign="top" width="643" style="width:643px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Exemplo: um cliente tem 3 processos: 01 Funcionários, 02 Sindicalizados e 03 Honorários. Os processos 01 e 02 pertencem às filiais 01, 02 e 03; e o processo 03, à filial 04. Em alguns casos, quando o pessoal é movido para a folha de pagamento, são pagadas ou descontadas as verbas da folha de pagamento que não foram realizadas em seus processos respectivos. Por isso, na declaração anual de salários, é necessário considerar para todos os funcionários os acumulados das 4 filiais. A fórmula que lêe os acumulados das verbas graváveis poderá ser a seguinte:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Operando 1</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operador</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Operando 2</span></p>
+</td>
+<td valign="top" bgcolor="#ebf0ff" style="background-color:#ebf0ff;"><p><span class="f_FontedaTabela" style="font-weight: bold;">Resultado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td colspan="4" valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela"># OBTER ACUMULADOS DE LA EMPRESA 1</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">BUSCA_SUCURSAL</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">{01,02,03,04}</span></p>
+</td>
+<td valign="top"><br>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">ANO</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">FECINIPER</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">ANO_INI_ACU</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">ANO</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">FECINIPER</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">ANO_FIN_ACU</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">“01”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">IMPORTE_EMPRESA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">“12”</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">IMPORTE</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IMPORTE</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">SUMA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">TOTAL_PERCEPCION</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">TOTAL_PERCEPCION</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IMPORTE</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">SUMA</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">TOTAL_GRAVABLE</span></p>
+</td>
+<td valign="top"><p><span class="f_FontedaTabela">TOTAL_GRAVABLE</span></p>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

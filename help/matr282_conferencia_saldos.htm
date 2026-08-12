@@ -1,0 +1,181 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head><script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if(top.frames.length==0) { top.location.href="sigaest.htm?matr282_conferencia_saldos.htm"; }
+else { parent.lazysync('matr282_conferencia_saldos.htm'); }
+//-->
+</script>
+   <title>Confer&#234;ncia de Saldos</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">&nbsp;</span></p>
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Confer&ecirc;ncia de Saldos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Este relat&oacute;rio realiza um comparativo entre os saldos dispon&iacute;veis no m&oacute;dulo “Estoque e Custos” (Saldo F&iacute;sico, Saldo por Endere&ccedil;o e Saldo por Rastreabilidade).</span></p>
+<p class="p_Heading2" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading2">Tipos de Saldos:</span></p>
+<p style="text-align: justify; text-indent: -24px; margin: 16px 0px 4px 48px;"><span class="f_Subtitulo">Saldo F&iacute;sico</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O controle de saldo f&iacute;sico &eacute; utilizado para controlar a quantidade f&iacute;sica dispon&iacute;vel no armaz&eacute;m. Seu saldo &eacute; alimentado atrav&eacute;s dos documentos de entrada/sa&iacute;da e atrav&eacute;s dos movimentos internos.</span></p>
+<p style="text-align: justify; text-indent: -24px; margin: 16px 0px 4px 48px;"><span class="f_Subtitulo">Saldo por Endere&ccedil;o</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O controle de saldo por endere&ccedil;o &eacute; utilizado quando o cliente deseja controlar a localiza&ccedil;&atilde;o f&iacute;sica de seus produtos dentro do armaz&eacute;m. Para ativar o controle de saldos por endere&ccedil;o o cliente deve configurar o par&acirc;metro MV_LOCALIZA, conte&uacute;do igual a “S” atrav&eacute;s do M&oacute;dulo Configurador. Na sequ&ecirc;ncia, dever&aacute; atrav&eacute;s da rotina de “Cadastro de Produtos” (MATA010) alterar o campo “Contr.Ender” (B1_LOCALIZ) para o conte&uacute;do igual a “Sim”.</span></p>
+<p style="text-align: justify; text-indent: -24px; margin: 16px 0px 4px 48px;"><span class="f_Subtitulo">Saldo por Rastreabilidade</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">O controle de Saldos por Rastreabilidade (Lote/SubLote) &eacute; utilizado quando o cliente deseja controlar a rastreabilidade e a data de validade de seus produtos dentro do armaz&eacute;m. Para ativar o controle de saldos por rastreabilidade o cliente dever&aacute; configurar o par&acirc;metro MV_RASTRO para conte&uacute;do igual a “S” atrav&eacute;s do M&oacute;dulo Configurador e ap&oacute;s esse procedimento dever&aacute; atrav&eacute;s da rotina de “Cadastro de Produtos” (MATA010) alterar o campo “Rastro” (B1_RASTRO) para o conte&uacute;do “Lote” ou “SubLote”.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom42.gif" width="25" height="20" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Caso o cliente utilize “Stored Procedures” &eacute; necess&aacute;rio que o pacote “sigap10.sps” seja re-instalado para o correto funcionamento do relat&oacute;rio.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_Subtitulo">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_Subtitulo">Campos do Relat&oacute;rio: </span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" bgcolor="#efeff8" style="width:47%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Coluna</span></p>
+<p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Descri&ccedil;&atilde;o</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">FL</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digo da Filial</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Produto</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digo do Produto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">AMZ</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">C&oacute;digo do Armaz&eacute;m</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Controle de Endere&ccedil;o</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verifica se o produto impresso utiliza o controle de endere&ccedil;o</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Controle Lote/Sublote</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verifica se o produto impresso utiliza o controle de lote, ou sublote</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade F&iacute;sica</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade F&iacute;sica</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade por endere&ccedil;o</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade f&iacute;sica por endere&ccedil;o</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade a endere&ccedil;ar</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade pendente de endere&ccedil;amento</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade por Lote/Sublote</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Quantidade f&iacute;sica por Lote/Sublote</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Status</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Status da confer&ecirc;ncia do saldo </span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" bgcolor="#efeff8" style="width:47%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tipos de Status</span></p>
+<p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">&nbsp;</span></p>
+</td>
+<td valign="top" width="50%" bgcolor="#efeff8" style="width:50%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Descri&ccedil;&atilde;o</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; text-indent: -64px; margin: 16px 0px 4px 71px;"><span class="f_Conttopicos">SDA=PENDENTE</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_Conttopicos">&Eacute; exibido quando existe saldo a endere&ccedil;ar para o produto listado</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Conttopicos" style="text-align: left; text-indent: -51px;"><span class="f_Conttopicos">SB2XSBF</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_Conttopicos">&Eacute; exibido quando existe diferen&ccedil;a de saldos entre o saldo f&iacute;sico e o saldo por endere&ccedil;o para realizar a equaliza&ccedil;&atilde;o dos saldos. Deve-se utilizar a rotina “Cria Endere&ccedil;os” (MATA805)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Conttopicos" style="text-indent: -49px;"><span class="f_Conttopicos">SB2XSB8</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; margin: 16px 0px 4px 9px;"><span class="f_Conttopicos">Este status &eacute; exibido quando existe diferen&ccedil;a de saldos entre o saldo f&iacute;sico e o saldo por rastreabilidade para realizar a equaliza&ccedil;&atilde;o dos saldos deve-se utilizar a rotina “Manuten&ccedil;&atilde;o de Lotes” (MATA390)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Conttopicos" style="text-indent: -49px;"><span class="f_Conttopicos">SB2xSBFxSB8</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; text-indent: -1px; margin: 16px 0px 4px 10px;"><span class="f_Conttopicos">Este status &eacute; exibido quando existe diferen&ccedil;a de saldos entre o saldo f&iacute;sico, saldo por rastreabilidade e o saldo por endere&ccedil;o para realizar a equaliza&ccedil;&atilde;o dos saldos deve-se utilizar a rotina “Manuten&ccedil;&atilde;o de Lotes” (MATA390) em conjunto com a rotina “Cria Endere&ccedil;os” (MATA805).</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="47%" style="width:47%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_Conttopicos" style="text-indent: -49px;"><span class="f_Conttopicos">OK</span></p>
+</td>
+<td valign="top" width="50%" style="width:50%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p style="text-align: justify; margin: 16px 0px 4px 10px;"><span class="f_Conttopicos">Este status &eacute; exibido quando n&atilde;o existem diferen&ccedil;as de saldos.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para emitir o relat&oacute;rio de Confer&ecirc;ncia de saldos:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Acesse o M&oacute;dulo &quot;Estoque e Custos&quot;, op&ccedil;&atilde;o Relat&oacute;rios/Gen&eacute;ricos/Confer&ecirc;ncia de Saldos:</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O Sistema apresenta uma janela com os par&acirc;metros referentes ao relat&oacute;rio.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Configure-os de acordo com orienta&ccedil;&atilde;o do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira as configura&ccedil;&otilde;es e confirme a impress&atilde;o do relat&oacute;rio.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Configure os par&acirc;metros do relat&oacute;rio conforme abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 01: Do Produto? (Informar o produto TST008)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para filtrar por produto inicial</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 02: At&eacute; Produto? (Informar o produto TST008)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para filtrar por produto final</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 03: Do Armaz&eacute;m? (Informar o armaz&eacute;m 01)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para filtrar por armaz&eacute;m inicial</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 04: Ate Armaz&eacute;m? (Informar o armaz&eacute;m 01)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para filtrar por armaz&eacute;m final</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 05: Saldo a Considerar? (Informar a op&ccedil;&atilde;o “Atual”)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para configurar o tipo de saldo a ser calculado pelo relat&oacute;rio veja abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Atual </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Considera o &uacute;ltimo saldo gravado nas tabelas SB2, SB8 e SBF</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Movimento </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Considera o saldo atrav&eacute;s da data informada na pergunta “Data de refer&ecirc;ncia”, utiliza as tabelas de movimentos para compor o saldo ate a data desejada.&nbsp; Considera B2_QATU (</span><span class="f_CorpodoTexto">‘</span><span class="f_CorpodoTexto">Saldo Atual</span><span class="f_CorpodoTexto">’</span><span class="f_CorpodoTexto">) como saldo f&iacute;sico do produto.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Fechamento </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Considera o saldo atrav&eacute;s da data informada na pergunta “Data de refer&ecirc;ncia”, utiliza as tabelas de movimentos para compor o saldo ate a data desejada. Considera B2_QFIM (</span><span class="f_CorpodoTexto">‘</span><span class="f_CorpodoTexto">Saldo de fechamento</span><span class="f_CorpodoTexto">’</span><span class="f_CorpodoTexto">) como saldo f&iacute;sico do produto. Esta op&ccedil;&atilde;o deve ser utilizada no processo de fechamento de estoque para realizar a confer&ecirc;ncia de saldos a serem virados para o pr&oacute;ximo per&iacute;odo.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 06: Data de Refer&ecirc;ncia? (N&atilde;o &eacute; necess&aacute;rio informar a data de refer&ecirc;ncia)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Utilizada em conjunto com a pergunta “Saldo a Considerar?”</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Pergunta 07: Lista Produtos? (Informar a op&ccedil;&atilde;o “Ambas”)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta pergunta &eacute; utilizada para definir quais produtos listar, veja abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Sem Diferen&ccedil;as </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Lista os produtos que n&atilde;o possuem diferen&ccedil;as de estoque.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Com Diferen&ccedil;as </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Lista os produtos que possuem diferen&ccedil;as de estoque.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Courier New'; color: #515151;">o</span></td><td><span class="f_CorpodoTexto">Ambas </span><span class="f_CorpodoTexto">–</span><span class="f_CorpodoTexto"> Lista todos os produtos com e sem diferen&ccedil;as.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>IRP</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">IRP</span></p>
+<p class="p_CorpodoTexto"><img src="uru.jpg" width="27" height="18" border="0" alt="uru"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">IRP é o Imposto de Renda.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para definir as verbas que devem incidir na base de cálculo será utilizado o campo "Incide IRPF" (RV_IR) do <a href="gpea040.htm" target="_top" class="weblink">Cadastro de Verbas</a>.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A alíquota referente à empresa é fixa. Para os funcionários dependem da faixa salarial, as faixas salariais e alíquotas estão cadastradas no parâmetro 62. Os valores estão cadastrados em Salários Mínimos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para funcionários que trabalham por hora, o Imposto de Renda é calculado somente na ultima quinzena.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O governo do Uruguai divulgou modificações tributarias a serem implementadas a partir de 1º de Julho de 2007, conforme vigência da Lei 18.083 da Reforma Tributária. O Cálculo de IRP – Imposto de Retribuição Pessoal – será substituído pelo Cálculo de IRPF – Imposto de Renda de Pessoa Física. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para tanto, foi criado o parâmetro </span><span class="f_FontedaTabela" style="font-weight: bold;">MV_VLBPC</span><span class="f_FontedaTabela">, para informar o valor do BPC – Base de Prestaciones y Contribuiciones, nas respectivas faixas de valores e alíquotas de IRPF e de Dedução de IRPF.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Deve-se informar as faixas salariais, conforme esta legislação, nos parâmetros "62 - Tabela de IRPF" e "83 - Tabela de Deduções de IRPF".</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Além disso, configurar as verbas relacionadas aos identificadores de cálculo: "709 - Fundo de Solidariedade", "710 - Valor Mensal à CJPPU" e "711 - Outras deduções".</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Tabela</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 57px;"><table width="70%" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" bgcolor="#ebf0ff" style="height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">De </span><br>
+<span class="f_FontedaTabela">(Salários Mínimos)</span></p>
+</td>
+<td valign="middle" bgcolor="#ebf0ff" style="height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Até </span><br>
+<span class="f_FontedaTabela">(Salários Mínimos)</span></p>
+</td>
+<td valign="middle" bgcolor="#ebf0ff" style="height:30px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Alíquota %</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">0</span></p>
+</td>
+<td valign="middle" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">0</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">2</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">15</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">25</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">7</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">25</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">30</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">30</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">99999999999</span></p>
+</td>
+<td valign="top" style="height:30px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">20</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Cálculo</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Base de Cálculo:   &nbsp; &nbsp; &nbsp; &nbsp;407.076,00</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Salário Mínimo:  &nbsp; &nbsp; &nbsp; &nbsp;1242,00</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Alíquota Empresa:  &nbsp; &nbsp; &nbsp; &nbsp;1%</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">407.076,00 / 1242,00 = &nbsp;327 Salários Mínimos</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">IRP Empresa   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp;407.076,00 * 1 % = 4070,76</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">IRP Funcionário   &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp;407.076,00 * 20 % = 81.415,20</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Alterações nos Comprovantes Fiscais Digitais - México&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Alterações nos Comprovantes Fiscais Digitais (CFD)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Em "Comprovantes fiscais digitais (CFD)/Faturas Eletrônicas", foram realizadas as seguintes alterações:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Tratamento para a exclusão e cancelamento de notas fiscais:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Quando uma nota fiscal for excluída, o arquivo ".XML" a ela associado também será excluído.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Se a nota fiscal for cancelada, o arquivo ".XML" será movido para o diretório determinado no conteúdo do novo parâmetro "MV_CFDANUL"(conteúdo padrão+"\cfd\anuladas").</span></td></tr></table></div><p class="p_Topicos"><span class="f_Topicos">2. Seleção das notas fiscais para a geração do arquivo magnético ("Informe Mensal de Comprovantes Fiscais") a ser enviado ao fisco e para a geração de cópias impressas dos CFDs.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Na impressão de um CFD e na geração dos arquivo magnético, serão consideradas somente as notas fiscais para as quais já se geraram os arquivos ".XML". Para isso, foram criados os campos "Flag Imp./Ger." (F3_FIMP) e "Hora" (F3_HORA), que são atualizados no momento da geração do ".XML", identificando respectivamente, se o arquivo foi gerado e o horário de geração da nota fiscal.</span></p>
+<p class="p_Topicos"><span class="f_Topicos">3. tratamento para possibilitar a utilização de modelos de leiaute diferentes para a geração do arquivo ".XML" no arquivo "FATSMEX.INI".</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Foi implementado, &nbsp;no Cadastro de Cliente/Fornecedor, o campo Modelo do CFD, por meio do qual o usuário poderá incluir no arquivo "FATSMEX.INI" os modelos de leiaute a serem utilizados.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Configuração do </span><span class="f_CorpodoTexto">FATSMEX.INI utilizando modelos diferentes:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Dentro da seção utilizar a condição (PREREG):</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Topicos2">(PREREG)If(AllTrim(SF2-&gt;F2_ESPECIE)=="NDI",SA2-&gt;A2_MODCFD=="000001",SA1-&gt;A1_MODCFD=="000001")</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos2">Dentro da seção While utilizar a condição (CHV):</span></td></tr></table></div><p class="p_Conttopicos2"><span class="f_Conttopicos2">(CHV)If(AllTrim(SF2-&gt;F2_ESPECIE)=="NDI",SA2-&gt;A2_MODCFD=="000001",SA1-&gt;A1_MODCFD=="000001")</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_Topicos"><span class="f_Topicos"><a href="cfdmultdoc_parametros_da_rotina.htm">Parâmetros</a></span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

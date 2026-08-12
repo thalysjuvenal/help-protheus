@@ -1,0 +1,307 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Pontos de Entrada</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Pontos de Entrada</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os pontos de entrada </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIUSRTAB</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIEXTGRV</span><span class="f_CorpodoTexto"> permitem que os programas extratores (BIXCliente, BIXItem, BIXVendas, BIXContab etc), do </span><span class="f_CorpodoTexto" style="font-weight: bold;">ERP Microsiga Protheus</span><span style="font-size: 9pt; font-family: 'Calibri'; font-weight: bold;">®</span><span class="f_CorpodoTexto"> para o </span><span class="f_CorpodoTexto" style="font-weight: bold;">TOTVS BA</span><span class="f_CorpodoTexto">, sejam customizados.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Tanto para os programas extratores de </span><span class="f_CorpodoTexto" style="font-weight: bold;">Dimensões</span><span class="f_CorpodoTexto">, quanto para programas extratores de tabelas </span><span class="f_CorpodoTexto" style="font-weight: bold;">Fatos</span><span class="f_CorpodoTexto">, os pontos de entrada </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIUSRTAB</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIEXTGRV</span><span class="f_CorpodoTexto"> são acionados para customização.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Ações dos Pontos de Entrada</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">BIUSRTAB</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A ação deste ponto de entrada é realizada exatamente antes da alteração da conexão com banco de dados do </span><span class="f_CorpodoTexto" style="font-weight: bold;">ERP Microsiga Protheus</span><span style="font-size: 9pt; font-family: 'Calibri'; font-weight: bold;">®</span><span class="f_CorpodoTexto"> para o banco de dados </span><span class="f_CorpodoTexto" style="font-style: italic;">Stage</span><span class="f_CorpodoTexto">. Ele realiza a abertura de todas as tabelas, não utilizadas pela extração padrão, necessárias para customização das informações, uma vez que, durante a execução do ponto de entrada de customização de informações, a conexão com o banco de dados do </span><span class="f_CorpodoTexto" style="font-weight: bold;">ERP Microsiga Protheus</span><span class="f_CorpodoTexto"> não estará mais disponível para abertura de tabelas; esta abertura de tabelas está limitada à 50 tabelas.</span></p>
+<p class="p_Topicos"><span class="f_Topicos" style="font-weight: bold;">BIEXTGRV</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para customização das informações, este ponto de entrada é acionado após a extração das informações padrões do </span><span class="f_CorpodoTexto" style="font-weight: bold;">ERP Microsiga Protheus</span><span style="font-size: 9pt; font-family: 'Calibri'; font-weight: bold;">®</span><span class="f_CorpodoTexto"> e execução do ponto de entrada </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIUSRTAB</span><span class="f_CorpodoTexto"> e, imediatamente antes, à geração das chaves de </span><span class="f_CorpodoTexto" style="font-style: italic;">lockup</span><span class="f_CorpodoTexto"> de/para dimensões, ou seja, os dados referentes às dimensões estão em seu estado natural, sem sofrer alterações em sua composição. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A customização possui algumas restrições, como:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não é possível customizar campos pertencentes à chave de identificação das dimensões (extratores de </span><span class="f_Topicos" style="font-weight: bold;">Dimensão</span><span class="f_Topicos"> e extratores de tabela </span><span class="f_Topicos" style="font-weight: bold;">Fato</span><span class="f_Topicos">).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não é possível customizar campos padrão das </span><span class="f_Topicos" style="font-weight: bold;">Dimensões</span><span class="f_Topicos"> e tabelas </span><span class="f_Topicos" style="font-weight: bold;">Fatos</span><span class="f_Topicos"> (LINPRO, ISTCIA, FILIAL etc).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Para as </span><span class="f_Topicos" style="font-weight: bold;">Dimensões</span><span class="f_Topicos"> todos os campos, exceto os identificadores de registro, podem ser alterados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Para as tabelas </span><span class="f_Topicos" style="font-weight: bold;">Fatos</span><span class="f_Topicos">, apenas campos que contenham medidas, dimensões degeneradas e atributos podem ser alterados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Dimensões</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Fatos</span><span class="f_Topicos"> possuem 10 campos intitulado "Livres” para abrigar novos valores/datas/atributos/dimensões degeneradas totalmente customizáveis pelo usuário. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não é possível utilizar os campos “Livres” para relacionamento com </span><span class="f_Topicos" style="font-weight: bold;">Dimensões</span><span class="f_Topicos"> (</span><span class="f_Topicos" style="font-style: italic;">lookup</span><span class="f_Topicos">).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não há tabelas completamente livre para customização/criação de novas </span><span class="f_Topicos" style="font-weight: bold;">Dimensões</span><span class="f_Topicos"> e/ou novas tabelas </span><span class="f_Topicos" style="font-weight: bold;">Fatos</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não é possível criar campos além dos 10 campos “Livres” disponibilizados.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Não é possível alterar o tipo dos campos “Livres”.</span></td></tr></table></div><p class="p_Subtitulo2"><span class="f_Subtitulo2">Disponibilização dos campos Livres</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todas as tabelas de </span><span class="f_CorpodoTexto" style="font-weight: bold;">Dimensões</span><span class="f_CorpodoTexto"> e tabelas </span><span class="f_CorpodoTexto" style="font-weight: bold;">Fatos</span><span class="f_CorpodoTexto"> possuem 10 campos Livres cada, seguindo a tipificação abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Dimensão:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table width="396" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Campo</span></p>
+</td>
+<td valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 0</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE0</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 1</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE1</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 2</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE2</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 3</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE3</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 4</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE4</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 5</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE5</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 6</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE6</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 7</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE7</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 8</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE8</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 9</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE9</span></p>
+</td>
+<td valign="top" width="49" style="width:49px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">Tabela Fato:</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="1" cellpadding="1" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="122" bgcolor="#ebf0ff" style="width:122px; height:20px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="top" width="130" bgcolor="#ebf0ff" style="width:130px; height:20px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Campo</span></p>
+</td>
+<td valign="top" width="127" bgcolor="#ebf0ff" style="width:127px; height:20px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Tipo</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 0</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE0</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">decimal(18,4)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 1</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE1</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">decimal(18,4)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 2</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE2</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">decimal(18,4)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 3</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE3</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">decimal(18,4)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 4</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE4</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">decimal(18,4)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 5</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE5</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">datetime</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 6</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE6</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">datetime</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 7</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE7</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">datetime</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 8</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE8</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="bottom" width="122" style="width:122px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Campo Livre 9</span></p>
+</td>
+<td valign="bottom" width="130" style="width:130px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">[TABELA]_LIVRE9</span></p>
+</td>
+<td valign="bottom" width="127" style="width:127px; height:20px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">varchar(50)</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Conttopicos"><span class="f_Conttopicos">&nbsp;</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Cada tipo pode assumir o papel de:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-weight: bold;">Decimal:</span><span class="f_Conttopicos"> medida.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-style: italic; font-weight: bold;">Datetime:</span><span class="f_Conttopicos"> dimensão degenerada representante de período (não faz </span><span class="f_Conttopicos" style="font-style: italic;">lookup</span><span class="f_Conttopicos"> com a </span><span class="f_Conttopicos" style="font-weight: bold;">Dimensão</span><span class="f_Conttopicos"> período física).</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Conttopicos" style="font-style: italic; font-weight: bold;">Varchar:</span><span class="f_Conttopicos"> atributo ou dimensão degenerada. Utilizada para caracterizar unicamente um registro ou reunir um pequeno grupo de registros com características semelhantes.</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Os campos Livres não sofrem interações dos extratores padrão nem do ponto de entrada </span><span class="f_Conttopicos" style="font-weight: bold;">BIUSRTAB</span><span class="f_Conttopicos">, sendo disponibilizados para utilização através do ponto de entrada </span><span class="f_Conttopicos" style="font-weight: bold;">BIEXTGRV</span><span class="f_Conttopicos"> diretamente pelo mecanismo de criação dos campos para manipulação nos extratores (não há referências diretas para campos livres nos extratores padrão).</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Caso não seja realizada manipulação dos campos Livres pelo ponto de entrada, eles serão automaticamente considerados nulos pelo mecanismo de extração de acordo com o tipo do campo.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Não há interferência na manipulação e atribuição de dados realizada pelo ponto de entrada aos campos Livres. As restrições são à cargo da própria linguagem de programação.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 57px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">A tabela </span><span class="f_FontedaTabela" style="font-weight: bold;">Fato HLA</span><span class="f_FontedaTabela"> </span><span class="f_FontedaTabela" style="font-weight: bold;">(Indicadores Gerenciais)</span><span class="f_FontedaTabela"> possui 10 campos “Livres” apenas no banco de dados </span><span class="f_FontedaTabela" style="font-style: italic;">Data Warehouse</span><span class="f_FontedaTabela"> com tipificação única: decimal (18,4). Esta tabela </span><span class="f_FontedaTabela" style="font-weight: bold;">Fato</span><span class="f_FontedaTabela"> possui exceções em seu processo de customização.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Customização Indicadores Gerenciais - Tabela HLA</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta tabela possui particularidade em relação aos campos livres disponíveis para customização. Os 10 campos não são criados no dicionário de dados (SX3), são somente exibidos na tela de </span><span class="f_CorpodoTexto" style="font-style: italic;">Wizard</span><span class="f_CorpodoTexto"> como indicadores de número 00000025 ao 00000029. No momento em que o </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Warehouse</span><span class="f_CorpodoTexto"> é alimentado, a ferramenta </span><span class="f_CorpodoTexto" style="font-weight: bold;">IBM Cognos</span><span class="f_CorpodoTexto"> converte estes 5 registros em campos com nomes específicos conforme a tabela abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="686" cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="167" bgcolor="#ebf0ff" style="width:167px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Número (HLA_INDICA)</span></p>
+</td>
+<td valign="top" width="222" bgcolor="#ebf0ff" style="width:222px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-weight: bold;">Nome (Identificado no Wizard)</span></p>
+</td>
+<td colspan="2" valign="top" width="49" bgcolor="#ebf0ff" style="width:49px; background-color:#ebf0ff; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Nome dos Campos Gerados após </span><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">pivot</span><span class="f_FontedaTabela" style="font-weight: bold;"> (total = 10)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="167" style="width:167px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">00000025</span></p>
+</td>
+<td valign="middle" width="222" style="width:222px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indicador Livre 25</span></p>
+</td>
+<td valign="top" width="147" style="width:147px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMS25</span></p>
+</td>
+<td valign="top" width="124" style="width:124px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMA25</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="167" style="width:167px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">00000026</span></p>
+</td>
+<td valign="middle" width="222" style="width:222px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indicador Livre 26</span></p>
+</td>
+<td valign="top" width="147" style="width:147px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMS26</span></p>
+</td>
+<td valign="top" width="124" style="width:124px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMA26</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="167" style="width:167px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">00000027</span></p>
+</td>
+<td valign="middle" width="222" style="width:222px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indicador Livre 27</span></p>
+</td>
+<td valign="top" width="147" style="width:147px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMS27</span></p>
+</td>
+<td valign="top" width="124" style="width:124px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMA27</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="167" style="width:167px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">00000028</span></p>
+</td>
+<td valign="middle" width="222" style="width:222px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indicador Livre 28</span></p>
+</td>
+<td valign="top" width="147" style="width:147px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMS28</span></p>
+</td>
+<td valign="top" width="124" style="width:124px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMA28</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="167" style="width:167px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">00000029</span></p>
+</td>
+<td valign="middle" width="222" style="width:222px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Indicador Livre 29</span></p>
+</td>
+<td valign="top" width="147" style="width:147px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMS29</span></p>
+</td>
+<td valign="top" width="124" style="width:124px; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">HLA_VLMA29</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-indent: 15px; margin: 0px 0px 0px 24px;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para customizar o valor dos Indicadores Gerenciais, tanto padrão quanto os livres através do ponto de entrada </span><span class="f_CorpodoTexto" style="font-weight: bold;">BIEXTGRV</span><span class="f_CorpodoTexto">, além de identificar a tabela cujo extrator foi executado (cTabela = HLA), é necessário identificar o indicador pelo qual o registro acionador do ponto de entrada refere-se.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Após o retorno do ponto de entrada, o mesmo tratamento recebido pelas demais tabelas é aplicado aos Indicadores Gerenciais dentro dos extratores do </span><span class="f_CorpodoTexto" style="font-weight: bold;">TOTVS BA</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Como o processo de gerar os valores dos indicadores livres é automático, quando há configuração no </span><span class="f_CorpodoTexto" style="font-style: italic;">Wizard</span><span class="f_CorpodoTexto"> de configuração de contas gerenciais, caso o usuário não customize os campos através do ponto de entrada, estes terão os valores obtidos através do processo automático e não serão considerados nulos com os indicadores das demais tabelas </span><span class="f_CorpodoTexto" style="font-weight: bold;">Fato</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A funcionalidade dos pontos de entrada disponibilizados mantêm-se a mesma.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Durante o processo de transformação dos dados realizados pelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Manager</span><span class="f_CorpodoTexto">, os 5 registros de indicadores livres são transformados em 10 colunas (conforme tabela acima) através do "pivoteamento" da estrutura para disponibilizar os indicadores para utilização.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Não há exceções ao processo de </span><span class="f_CorpodoTexto" style="font-style: italic;">Framework Manager</span><span class="f_CorpodoTexto"> e </span><span class="f_CorpodoTexto" style="font-style: italic;">Report Studio</span><span class="f_CorpodoTexto"> quanto à customização.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Campos Livres – Data Manager, Framework Manager e Report Studio</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O catálogo do </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Manager</span><span class="f_CorpodoTexto"> do </span><span class="f_CorpodoTexto" style="font-weight: bold;">TOTVS BA</span><span class="f_CorpodoTexto"> possui os campos livres em sua estrutura, transferindo os dados do banco de dados </span><span class="f_CorpodoTexto" style="font-style: italic;">Stage</span><span class="f_CorpodoTexto"> para o banco de dados </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Warehouse</span><span class="f_CorpodoTexto"> independente de sua customização. A preparação exercida no catálogo do </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Manager</span><span class="f_CorpodoTexto"> permite realizar customizações de forma transparente e sem interferências pelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Manager</span><span class="f_CorpodoTexto"> (sem necessidade de licença de desenvolvimento).</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A estrutura criada pelo </span><span class="f_CorpodoTexto" style="font-style: italic;">Data Manager</span><span class="f_CorpodoTexto"> não prevê vínculos com dimensões existes ou totalmente novas para os campos livres, assim como não prevê transformações adicionais para os mesmos.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os campos livres são disponibilizados no </span><span class="f_CorpodoTexto" style="font-style: italic;">Framework Manager</span><span class="f_CorpodoTexto"> desde a camada física até a camada dimensional, sendo nesta última configurados como ocultos (de = TRE) para que, caso não sejam customizados, não interfiram na exibição das informações padrões no portal e relatórios.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O modelo do </span><span class="f_CorpodoTexto" style="font-style: italic;">Framework Manager</span><span class="f_CorpodoTexto"> pode ser customizado de forma simplificada para que os campos livres (que possuem valores a serem exibidos) possam ser disponibilizado para utilização no portal e nos relatórios, não havendo interferência da solução padrão nesta questão.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os relatórios padrão, desenvolvidos no </span><span class="f_CorpodoTexto" style="font-style: italic;">Report Studio</span><span class="f_CorpodoTexto"> não são preparados para exibição dos campos livres. </span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">No módulo </span><span class="f_Topicos"><a href="sigacfg.htm" target="_top" class="weblink">Configurador</a>,</span><span class="f_Topicos"> acesse o <a href="cfga010.htm" target="_top" class="weblink">Schedule</a>.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Efetue todas as configurações desta ferramenta e certifique-se que estão iniciados os seus processos, agentes etc.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">No campo </span><span class="f_Topicos" style="font-weight: bold;">Rotina</span><span class="f_Topicos">, informe </span><span class="f_Topicos" style="font-weight: bold;">BIEXTRACTOR()</span><span class="f_Topicos"> para executar todas as funções extratoras.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">4.</span></td><td><span class="f_Topicos">É exibido um </span><span class="f_Topicos" style="font-style: italic;">prompt</span><span class="f_Topicos"> para a seleção do período de extração dos dados. Preencha os campos </span><span class="f_Topicos" style="font-weight: bold;">Data De</span><span class="f_Topicos"> e </span><span class="f_Topicos" style="font-weight: bold;">Data Até</span><span class="f_Topicos"> com datas válidas e que o </span><span class="f_CorpodoTexto" style="font-weight: bold;">ERP Microsiga Protheus</span><span style="font-size: 9pt; font-family: 'Calibri'; font-weight: bold;">®</span><span class="f_Topicos"> local contenha dados da área de extração desejada.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">5.</span></td><td><span class="f_Topicos">Efetue os demais procedimentos pertinentes ao funcionamento do </span><span class="f_Topicos" style="font-style: italic;">Schedule</span><span class="f_Topicos">.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">6.</span></td><td><span class="f_Topicos">O Sistema efetua a extração das informações que estão disponíveis na Base de Dados do</span><span class="f_Topicos" style="font-style: italic;"> Stage</span><span class="f_Topicos">, configurados no </span><span class="f_Topicos" style="font-style: italic;">Wizard</span><span class="f_Topicos"> do</span><span class="f_Topicos" style="font-weight: bold;"> TOTVS BA</span><span class="f_Topicos">.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Veja também</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No portal </span><span class="f_CorpodoTexto" style="font-weight: bold;">TDN</span><span class="f_CorpodoTexto"> consulte:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">BIUSRTAB:</span><span class="f_Topicos"> http://tdn.totvs.com/display/mp/BIUSRTAB+-+ABERTURA+DE+TABELAS+DO+SISTEMA.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">BIEXTGRV:</span><span class="f_Topicos"> http://tdn.totvs.com/pages/viewpage.action?pageId=49283316.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos" style="font-weight: bold;">IBM Cognos:</span><span class="f_Topicos"> http://tdn.totvs.com/pages/viewpage.action?pageId=49283449.</span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

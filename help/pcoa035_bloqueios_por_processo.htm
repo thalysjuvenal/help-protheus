@@ -1,0 +1,50 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Bloqueios por processos</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Bloqueios por processos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Todos os processos que podem ser integrados ao Planejamento e Controle Orçamentário (PCO) estão especificados no cadastro de bloqueios por processo, que é alimentado automaticamente pelo sistema com os processos que podem ser integrados, bem como suas configurações de integração.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os processos possuem uma numeração exclusiva que é preenchida automaticamente pelo sistema durante a sua carga e podem haver alterações durante uma atualização de repositório da qual, novos processos não disponíveis para integração antes, podem ficar disponíveis para configuração e utilização. A numeração abaixo de 900000 está reservada para os processos padrão do sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A inclusão de processos específicos do cliente pode ser efetuada cadastrando-os na lista de processos do PCO. Com esta finalidade também será necessário incluir funções específicas nos programas para gravar as integrações e gerar os lançamentos ou os bloqueios. A numeração disponível para utilização deverá ser superior a 900000.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os processos cadastrados e configurados nesta rotina serão utilizados para configuração dos Pontos de Bloqueio.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Um exemplo de bloqueio por processo pode ser o bloqueio de itens de pedido de compras, quando o valor da compra for maior que o valor orçado.</span></p>
+<p class="p_Subtitulo2"><span class="f_Subtitulo2">Recursos disponíveis nos bloqueios por processos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">No bloqueio por processos o sistema tem como padrão a validação linha a linha, entretanto o bloqueio também pode efetuar-se ao final da digitação da grade, tendo como principal vantagem o desempenho na digitação.</span></p>
+<p style="text-align: justify; text-indent: -13px; margin: 0px 0px 0px 35px;"><span class="f_Importante" style="color: #00468c;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Importante:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">O bloqueio por processos vale somente para os processos cujas interfaces possuam grade de digitação.</span></p>
+<p class="p_FontedaTabela" style="margin: 14px 8px 4px 8px;"><span class="f_FontedaTabela">A configuração dos campos está descrita a continuação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Interface em Grade?</span></td></tr></table></div><p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">1- Sim, a interface possui grade de digitação.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">2- Não, a interface não possui grade de digitação.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 4px 8px 4px 8px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #4b4e79;">&#8226;</span></td><td><span class="f_FontedaTabela">Tipo de Validação do Bloqueio?</span></td></tr></table></div><p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">1- Validação de bloqueio por linha, efetuado a cada linha digitada (padrão do sistema).</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">2- Validação de bloqueio por grade, efetuado após a digitação de toda a grade.</span></p>
+<p class="p_FontedaTabela" style="margin: 4px 8px 4px 32px;"><span class="f_FontedaTabela">3- Não se aplica, quando a interface não possui grade de digitação.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para incluir um bloqueio por processo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Selecione no menu o bloqueio por processos e clique na opção "Incluir".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">O sistema apresenta a janela de inclusão.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Preencha os dados de acordo com a orientação do help de campo.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Confira os dados e confirme o lançamento.</span></td></tr></table></div><p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo"> Veja também</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos"><a href="pcoa060.htm" target="_top" class="weblink">Pontos de bloqueio</a></span></td></tr></table></div>
+</td></tr></table>
+
+</body>
+</html>

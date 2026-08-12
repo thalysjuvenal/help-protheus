@@ -1,0 +1,79 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Critérios de Cálculo&nbsp;</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Critérios de Cálculo da Planilha de Seguros</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Veja a seguir os critérios de cálculo utilizados na planilha de Seguros.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">FOB US$</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">MOEDA/US$=TX PARIDADE US$</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">VALOR FOB*TX PARIDADE;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB=1000DM * paridade=0,500 ; valor FOB US$=500</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o valor FOB já for em dólar não é feita a conversão, assume-se o mesmo valor.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">FRETE US$</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">VLR FRETE (CAPA DESEMBARAÇO) * PARIDADE US$</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">VLR frete=500DM * paridade = 0,500 = US$ 250</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-style: italic; font-weight: bold;">Dica</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se o valor FOB já for em dólar não é feita a conversão, assume-se o mesmo valor.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">FOB TOTAL US$</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB + DESPESAS (PACKING/INLAND)</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB=1000DM + 5 PACK =1005DM</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Conversão: FOB total=1005DM/ 0,500 paridade US$ = FOB total us$ 502,5</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">DESPESAS</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">A despesa é calculada sobre o valor FOB com um percentual informado no parâmetro (MV_PERC_DE).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">10% (0,010)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB US$= 500US$ * 10% PERCENTUAL = 50US$</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">IMPOSTOS</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os impostos são lidos do arquivo de despesas do desembaraço, ou seja, códigos parametrizados em "MV_D_II" e "MV_D_IPI".</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II=201 (código despesa) e &nbsp;IPI=202 (código despesa)</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II + IPI (despesas lançadas no desembaraço) / TX FOB US$</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">II = 100 US$ + IPI = 100 US$ / TX FOB US$ = 1,4 = 142,86 IMPOSTOS</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">TOTAL SEG. US$</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB TOTAL US$ + DESPESAS + IMPOSTOS = TOT. SEG. US$ .</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">FOB TOT US$=502,5 + DESPESAS=50, + IMPOSTOS=142,86 = TOT SEG US$ 695,36</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">PRÊMIO S/ DESC.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TOT SEG. US$ * TX BÁSICA (TABELA SEGURO).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TOT SEG. US$=695,36 * TX &nbsp;BÁSICA=1,5 &nbsp;=</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PRÊMIO S/ DESCONTO = 1043,04US$;</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">PRÊMIO C/ DESC.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TOT SEG. US$ * TX FINAL (TABELA DE SEGURO).</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">TOT SEG. US$=695,36 * TX FINAL = 3,00 =</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">PRÊMIO C/ DESCONTO = 2086,08US$</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

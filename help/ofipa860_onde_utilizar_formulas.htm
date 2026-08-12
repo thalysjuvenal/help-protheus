@@ -1,0 +1,34 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Onde utilizar fórmulas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Onde utilizar fórmulas</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As fórmulas são utilizadas em várias rotinas do sistema, principalmente onde a flexibilidade é questão fundamental.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Lançamentos Padronizados</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Nos campos CTA. DÉBITO, CTA. CRÉDITO E HISTÓRICO, fórmulas podem ser utilizadas para indicar onde o sistema deve buscar a informação.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Se o campo CTA. DÉBITO de clientes fosse formado pelo prefixo "11101" + o código do cliente, a fórmula poderia ser a seguinte:</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">"11101"+SE1-&gt;E1_CLIENTE</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">Desta forma, o sistema interpreta que o conteúdo deve ser formado pelo código 11101 combinado com o código do cliente trazido do campo E1_CLIENTE do arquivo SE1 Contas a Receber.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">É possível também fazer sintaxes condicionadas. Por exemplo: para clientes cujo primeiro dígito do código é "1", o lançamento deve ser feito na conta 11101 + código do cliente, caso contrário deve ser lançado na conta 11102 + código do cliente.</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">IIF(SUBS(SE1-&gt;E1_CLIENTE,1,1)="1","11101"+SE1-&gt;E1_CLIENTE,"11102"+SE1-&gt;E1_CLIENTE)</span></p>
+<p class="p_ExemploTexto"><span class="f_ExemploTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_Topicos">Validações</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Os campos de validação de dados utilizam-se de sintaxes AdvPl para validar os dados digitados.</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

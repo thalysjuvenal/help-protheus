@@ -1,0 +1,86 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Alteração de visão gerencial</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Alteração de visão gerencial</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para efetuar alterações na visão gerencial, selecione na árvore o item desejado e clique em </span><span class="f_CorpodoTexto" style="font-weight: bold;">Alterar</span><span class="f_CorpodoTexto">.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se o ítem selecionado na árvore for uma conta sintética ou analítica será aberta a tela de visões gerenciais e se o item selecionado for o cadastro da visão gerencial, será aberta a tela do cadastro.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Fórmula Movimento</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px; border-collapse: collapse;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" style="border: solid 1px #4b4e79;"><p class="p_FontedaTabela"><img src="help_button.zoom40.gif" width="24" height="19" border="0" alt="Help_button"><span class="f_FontedaTabela" style="font-weight: bold;">Importante</span><span class="f_FontedaTabela">:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para utilizar esta fórmula é necessário ambiente com TopConnect ou </span><span class="f_FontedaTabela" style="font-style: italic;">DBAccess</span><span class="f_FontedaTabela"> e Banco de Dados com suporte a </span><span class="f_FontedaTabela" style="font-style: italic;">Stored Procedures</span><span class="f_FontedaTabela">.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para obter o movimento de uma entidade contábil, em determinado período, pode ser utilizada a fórmula </span><span class="f_CorpodoTexto" style="font-weight: bold;">MOVIMENTO</span><span class="f_CorpodoTexto">. </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta funcionalidade define o saldo a ser composto, a partir dos movimentos de um período, na composição da conta da visão gerencial.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os movimentos podem ser: &nbsp;Conta Débito, Centro Custo Débito, Item Contábil Débito, Classe Valor Débito, Conta Crédito, Centro Custo Crédito, Item Contábil Crédito, Classe Valor Crédito e Origem do Lançamento.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Os tipos de lançamentos devem ser separados por vírgula e estar, obrigatoriamente, nesta ordem.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para as entidades contábeis não informadas, o filtro não será executado.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo: Campo </span><span class="f_CorpodoTexto" style="font-weight: bold;">Fórmula</span><span class="f_CorpodoTexto"> preenchido com </span><span class="f_CorpodoTexto" style="font-weight: bold;">MOVIMENTO= 1000</span><span class="f_CorpodoTexto"> </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Centro de Custo base 1000 e as outras entidade contábeis em branco. Serão considerados todos os lançamentos que tiverem o centro de custo 1000.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As entidades contábeis base informadas serão utilizadas para filtrar tanto as entidades contábeis débito, quanto crédito.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se informado apenas o Centro de Custo base 1000, serão considerados os lançamentos com centro de custo débito 1000 e os lançamentos com centro de custo crédito 1000.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">As entidades contábeis contra partida informadas serão utilizadas para filtrar as entidades contábeis crédito, quando a entidade contábil base for débito ou débito quando a entidade contábil base for crédito.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Se informados apenas o Centro de Custo base 1000 e o Centro de Custo contra partida 2000, serão considerados os lançamentos com centro de custo débito 1000 e centro de custo crédito 2000 e os lançamentos com centro de custo crédito 1000 e centro de custo débito 2000.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Considerando os lançamentos abaixo:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="2" cellpadding="1" border="0" style="border: none; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="13%" bgcolor="#efeff8" style="width:13%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Lançamento</span></p>
+</td>
+<td valign="top" width="12%" bgcolor="#efeff8" style="width:12%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Conta Débtio</span></p>
+</td>
+<td valign="top" width="12%" bgcolor="#efeff8" style="width:12%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Conta Crédito</span></p>
+</td>
+<td valign="top" width="12%" bgcolor="#efeff8" style="width:12%; background-color:#efeff8; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Valor</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1000</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">2000</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">500</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="13%" style="width:13%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">2</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3000</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">1000</span></p>
+</td>
+<td valign="middle" width="12%" style="width:12%; border-color : #d2d3de #4b4e79 #4b4e79 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">150</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para </span><span class="f_CorpodoTexto" style="font-weight: bold;">MOVIMENTO=1000,,,,2000</span><span class="f_CorpodoTexto"> (conta base 1000 e conta contra partida 2000), será considerado apenas o lançamento 1, pois a conta crédito do lançamento 2 é 1000, mas a conta contra partida é 3000, portanto, o movimento será de 500 D.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para </span><span class="f_CorpodoTexto" style="font-weight: bold;">MOVIMENTO=1000</span><span class="f_CorpodoTexto"> (conta base 1000), serão considerados os dois lançamentos, 500 D do lançamento 1 (conta débito 1000) e 150 C do lançamento 2 (conta crédito 1000), portanto, o movimento será de 500 D + 150 C = 350 D.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

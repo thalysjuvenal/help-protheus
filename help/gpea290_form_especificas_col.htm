@@ -1,0 +1,128 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Fórmulas Específicas</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="border-color: #808080; border-style: solid; border-width: 1px; border-top: none; border-right: none; border-bottom: none; border-left: none; margin: 19px 0px 38px 19px;"><span style="font-size: 14pt; font-weight: bold; color: #4b4e79;">Fórmulas Específicas</span></p>
+<p class="p_CorpodoTexto"><img src="col.jpg" width="27" height="18" border="0" alt="col"></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table width="663" cellspacing="2" cellpadding="10" border="1" style="border-color : #e0e0e0 #808080 #808080 #e0e0e0; border-style: solid; border-width: 1px; border-spacing:2px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="119" bgcolor="#ebf0ff" style="width:119px; height:19px; background-color:#ebf0ff; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Fórmula</span></p>
+</td>
+<td valign="top" width="560" bgcolor="#ebf0ff" style="width:560px; height:19px; background-color:#ebf0ff; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Detalhes</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_CARGAVER</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar as verbas da competência.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_EPSEMPR</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcular a base de cálculo do EPS, verificando todas as verbas que incidem EPS (RV_INSS == “S”), atualizando o mnemônico NBSEPSEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para salário integral, considerar apenas 70% da base de cálculo.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de Percentual EPS o percentual da empresa.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar o teto do EPS. Se o teto for menor que a base de cálculo, o teto passa a ser base de cálculo (atualizar o mnemônico NBSEPSEMPR).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar este percentual sobre a base de cálculo. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Atualizar o mnemônico NEPSEMPR com o resultado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_GRVEPSEM</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adicionar ao objeto, os valores encontrados de Base de cálculo do EPS e do valor de EPS, utilizando os identificadores de cálculo “Base EPS Empresa” e “EPS Empresa”, respectivamente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_AFPEMPR</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Verificar no cadastro do funcionário se deve descontar pensão (RV_JUBILAC == “2”).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Se sim:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcular a base de cálculo do AFP, verificando todas as verbas que incidem AFP (RV_INSS == “S”) e as verbas de ausências não remuneradas da competência, atualizando o mnemônico NBSAFPEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para salário integral, considerar apenas 70% da base de cálculo.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar o teto do AFP. Se o teto for menor que a base de cálculo, o teto passa a ser base de cálculo (atualizar o mnemônico NBSAFPEMPR).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de Fundo de Pensão o percentual da empresa e trabalhador.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar o percentual da empresa sobre a base de cálculo.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Atualizar o mnemônico NAFPEMPR com o resultado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_GRVAFPEM</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adicionar ao objeto, os valores encontrados de Base de cálculo do AFP e do valor de AFP, utilizando os identificadores de cálculo “Base AFP Empresa” e “AFP Empresa”, respectivamente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_FSPEMPRE</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Funcionário em licença não remunerada.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcular a base de cálculo do FSP, verificando todas as verbas de ausências não remuneradas da competência, atualizando o mnemônico NBSFSPEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para salário integral, considerar apenas 70% da base de cálculo.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar o teto do FSP. Se o teto for menor que a base de cálculo, o teto passa a ser base de cálculo (atualizar o mnemônico NBSFSPEMPR).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de Fundo de Solidariedade Pensional o percentual da empresa, convertendo a base de cálculo em salário mínimo e verificando em qual faixa está na tabela.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar este percentual sobre a base de cálculo.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Atualizar o mnemônico NFSPEMPR com o resultado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_GRVFSPEM</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adicionar ao objeto os valores encontrados de Base de cálculo do FSP e do valor de FSP, utilizando os identificadores de cálculo “Base FSP Empresa” e “FSP Empresa”, respectivamente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_ARPEMPR</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcular a base de cálculo do ARP, verificando todas as verbas que incidem ARP (RV_RISCOS == “S”), atualizando o mnemônico NBSARPEMP.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar o teto do ARP. Se o teto for menor que a base de cálculo, o teto passa a ser base de cálculo (atualizar o mnemônico NBSARPEMP).</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para salário Integral, aplicar 70% sobre o valor encontrado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de parâmetros da empresa qual o nível de ARP da empresa: mínima, inicial ou máxima.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de Riscos Profissionais o percentual conforme a taxa ARP.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar este percentual sobre a base de cálculo. </span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Atualizar o mnemônico NARPEMPR com o resultado.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_GRVARPEM</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adicionar ao objeto, os valores encontrados de Base de cálculo do ARP e do valor de ARP, utilizando os identificadores de cálculo “Base ARP Empresa” e “ARP Empresa”, respectivamente.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_BSPARAEM</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Calcular a base de cálculo dos Parafiscais , verificando todas as verbas que incidem Parafiscais (RV_PARAFIS == “S”), atualizando o mnemônico NBSPARAEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Para salário Integral, aplicar 70% sobre o valor encontrado.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Buscar na tabela de Parafiscais o percentual de Caixas de Compensação, SENA e ICBF.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar o percentual de Caixas de Compensação e atualizar o mnemônico NCAJAEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar o percentual de SENA e atualizar o mnemônico NSENAEMPR.</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">Aplicar o percentual de ICBF e atualizar o mnemônico NICBFEMPR.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="119" style="width:119px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">S_GRVPARAF</span></p>
+</td>
+<td valign="middle" width="560" style="width:560px; height:29px; border-color : #808080 #e0e0e0 #e0e0e0 #808080; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Adicionar ao objeto os valores encontrados de Base de cálculo dos Parafiscais, o valor de Caixas de Compensação, SENA e ICBF, utilizando os identificadores de cálculo “Base Parafiscais Empresa”, “Caixa de Compensação”, “SENA – Serviço de Aprendizagem” e “ICBF – Instituto Colombiano de Bem Estar Familiar”, respectivamente.</span></p>
+</td>
+</tr>
+</table>
+</div>
+
+</td></tr></table>
+
+</body>
+</html>

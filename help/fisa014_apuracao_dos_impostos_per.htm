@@ -1,0 +1,454 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Apuração dos Impostos - Peru</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Apuração dos Impostos</span></p>
+<p class="p_CorpodoTexto"><img src="per.jpg" width="27" height="18" border="0" alt="per"></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Esta rotina tem a finalidade de efetuar a apuração dos impostos calculados pelo sistema, apresentando em tela os resultados</span><span style="font-family: 'Calibri';">. </span><span class="f_CorpodoTexto">São eles:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Impuesto General a las ventas (IGV)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Impuesto Selectivo al Consumo (ISC)</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Cada imposto será apurado seguindo uma regra distinta. Porém, a apresentação será a mesma para cada um deles.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para que seja mais fácil a visualização e controle, cada linha da apuração deve obedecer a seguinte regra:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="122" bgcolor="#efeff8" style="width:122px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Código de Item</span></p>
+</td>
+<td valign="middle" width="138" bgcolor="#efeff8" style="width:138px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Descrição</span></p>
+</td>
+<td valign="middle" width="244" bgcolor="#efeff8" style="width:244px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Observação</span></p>
+</td>
+<td valign="top" width="103" bgcolor="#efeff8" style="width:103px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela" style="font-weight: bold;">Usado na apuração do imposto</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">001</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Saída com Débito do Imposto</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não é apresentado valor, item de título</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Imposto das Vendas</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Todo o valor apurado de imposto nas saídas, já computando as notas de débito e crédito.</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">003</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Retenções</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Todas as vendas em que o cliente reteve o valor do imposto calculado</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">004</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Percepções</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Todas as vendas em que o cliente fez a percepção de parte do valor do imposto calculado</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">005</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Outros débitos</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor aberto a digitação do usuário (somente valores positivos). Neste caso, deve ser informada a coluna de observações para justificar o débito.</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">006</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Total do Débito do Imposto</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">002 - 003 - 004 + 005</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">007</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Entradas com Crédito do Imposto</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Não é apresentado valor, item de título</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">008</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Imposto nas compras</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Todo o valor apurado de imposto nas entradas, computando-se as notas de débito e crédito e excluindo-se as percepções, retenções e detrações, que devem ser apresentadas em linhas distintas.</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">009</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Retenções</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Total das retenções de IGV pagas pelo contribuinte no período</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">010</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Percepções</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Total das percepções de IGV pagas no período</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">011</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Detrações</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Total das detrações a que o contribuinte tem direito para liquidar seus impostos (o cliente para o qual foi faturado fez a detração de parte do imposto)</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">012</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Crédito do período anterior</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Crédito transportado da apuração do período anterior.</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">013</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Outros Créditos</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor aberto a digitação do usuário (somente valores positivos). Neste caso, deve ser informada a coluna de observações para justificar o crédito.</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">014</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Total do Crédito do Imposto</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">008 + 009 + 010 + 011 + 012 + 013</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">015</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Saldo devedor</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">006 – 014 (se positivo, se negativo, informar 0 pois o saldo é credor)</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="122" style="width:122px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">016</span></p>
+</td>
+<td valign="middle" width="138" style="width:138px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">Saldo credor a transportar</span></p>
+</td>
+<td valign="middle" width="244" style="width:244px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">014 – 006 (se positivo, se negativo, informar 0 pois o saldo é devedor)</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">ISC / IGV</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Após o resultado final do imposto a recolher apurado, tanto o IGV quanto o ISC:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Saldo devedor (imposto a recolher): deve ser gerado um título a pagar no financeiro a favor do governo peruano, desde que, a rotina esteja configurada para gerar o título.</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Saldo credor (mais créditos que débitos):valor de crédito deve ser transportado para o período seguinte.</span></td></tr></table></div><p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Sempre que se for apurar um imposto, é necessário verificar a existência de um arquivo de apuração do período anterior para buscar o saldo credor (se esse existir). </span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Informações do resultado da apuração</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Deve ser gerado um arquivo texto com o resultado da apuração (após a geração do título, se existir). </span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Exemplo de estrutura do nome do arquivo para armazenar as informações: ADDMMAADDMMAA0101.II, onde:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">A</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica que o arquivo em questão é de apuração de impostos.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DDMMAA</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data inicial do processamento (dia, com dois caracteres; mês, com dois caracteres; ano, com dois caracteres)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">DDMMAA</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Data final do processamento (dia, com dois caracteres; mês, com dois caracteres; ano, com dois caracteres)</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código da empresa que está efetuando a apuração.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">01</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código da filial que está efetuando a apuração.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="129" style="width:129px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">II</span></p>
+</td>
+<td valign="middle" width="509" style="width:509px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Indica o imposto apurado, sendo:</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">IG = IGV</span></p>
+<p class="p_FontedaTabela"><span class="f_FontedaTabela">IS = ISC</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">A estrutura do arquivo para armazenar as informações, apresenta 3 tipos de linhas:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Imposto apurado (IMP). Deve ser seguida a numeração do item de apuração para determinar qual dos itens está sendo gravado. </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Informações complementares (INF – usada primeiramente apenas para apresentar o valor do IPM)</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="13"><span style="font-size: 8pt; font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial'; color: #515151;">&#8226;</span></td><td><span class="f_CorpodoTexto">Título gerado (TIT). </span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="153" bgcolor="#efeff8" style="width:153px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo da Informação para a cláusula IMP</span></p>
+</td>
+<td valign="middle" width="72" bgcolor="#efeff8" style="width:72px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="282" bgcolor="#efeff8" style="width:282px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Formato</span></p>
+</td>
+<td valign="top" width="103" bgcolor="#efeff8" style="width:103px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Espaços em branco após a informação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cláusula que indica o tipo de linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Código de linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição da Linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">50</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 7pt; font-family: 'Arial';">XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor da Linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999.999.999,99</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Observações da Linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">50</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 7pt; font-family: 'Arial';">XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Exemplo"><span class="f_Exemplo">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="153" bgcolor="#efeff8" style="width:153px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tipo da Informação para a cláusula INF</span></p>
+</td>
+<td valign="middle" width="72" bgcolor="#efeff8" style="width:72px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="282" bgcolor="#efeff8" style="width:282px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Formato</span></p>
+</td>
+<td valign="top" width="103" bgcolor="#efeff8" style="width:103px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Espaços em branco após a informação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cláusula que indica o tipo de linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Descrição da Linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">50</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela" style="font-size: 7pt; font-family: 'Arial';">XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor da Linha</span></p>
+</td>
+<td valign="middle" width="72" style="width:72px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">6</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">999.999.999.999.999,99</span></p>
+</td>
+<td valign="middle" width="103" style="width:103px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<p style="text-align: justify;"><span style="font-family: 'Arial'; color: #000000;">&nbsp;</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 11px 38px;"><table cellspacing="1" cellpadding="6" border="0" style="border: none; border-spacing:1px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="153" bgcolor="#efeff8" style="width:153px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tipo da Informação para a cláusula TIT</span></p>
+</td>
+<td valign="middle" width="71" bgcolor="#efeff8" style="width:71px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Tamanho</span></p>
+</td>
+<td valign="middle" width="282" bgcolor="#efeff8" style="width:282px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Formato</span></p>
+</td>
+<td valign="top" width="102" bgcolor="#efeff8" style="width:102px; background-color:#efeff8; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">Espaços em branco após a informação</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Cláusula que indica o tipo de linha</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">3</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXX</span></p>
+</td>
+<td valign="middle" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Prefixo</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXXXXXXX</span></p>
+</td>
+<td valign="middle" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Número</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">20</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXXXXXXXXXXXXXXXXX</span></p>
+</td>
+<td valign="middle" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Parcela</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXX</span></p>
+</td>
+<td valign="middle" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:middle;">
+<td valign="middle" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Tipo</span></p>
+</td>
+<td valign="middle" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="middle" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXX</span></p>
+</td>
+<td valign="middle" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Fornecedor</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">10</span></p>
+</td>
+<td valign="top" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXXXXXXX</span></p>
+</td>
+<td valign="top" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Loja</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+<td valign="top" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">XXXXX</span></p>
+</td>
+<td valign="top" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="top" width="153" style="width:153px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela"><span class="f_FontedaTabela">Valor do imposto</span></p>
+</td>
+<td valign="top" width="71" style="width:71px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">22</span></p>
+</td>
+<td valign="top" width="282" style="width:282px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: left;"><span class="f_FontedaTabela">999.999.999.999.999,99</span></p>
+</td>
+<td valign="top" width="102" style="width:102px; border-color : #d2d3de #4b4f78 #4b4f78 #d2d3de; border-style: solid; border-width: 1px;"><p class="p_FontedaTabela" style="text-align: center;"><span class="f_FontedaTabela">5</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Fontes de Consulta</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto"><a href="http://www.sunat.gob.pe/legislacion/general/index.html" target="_blank" class="weblink">http://www.sunat.gob.pe/legislacion/</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Verificação</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+  <body style="margin:0px 0px 0px 0px; background:#FFFFFF;" onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="0" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p class="p_Heading1" style="border-top: none; border-right: none; border-bottom: none; border-left: none;"><span class="f_Heading1">Verificação</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">O processo de verificação da integridade relacional testa todos os relacionamentos cadastrados no SX9 garantindo que as informações gravadas na base estejam respeitando estes relacionamentos.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Verificação de integridade por </span><span class="f_Subtitulo" style="font-style: italic;">threads</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto" style="font-style: italic;">Thread</span><span class="f_CorpodoTexto"> é um pequeno programa que trabalha como um subsistema independente de um programa maior, executando alguma tarefa específica. Um programa dividido em várias </span><span class="f_CorpodoTexto" style="font-style: italic;">threads</span><span class="f_CorpodoTexto"> pode rodar mais rápido que um programa monolítico, pois várias tarefas podem ser executadas simultaneamente, permitindo compartilhar os recursos do Sistema.</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para ganho de performance no processamento da verificação da integridade, deve-se configurar o parâmetro "MV_INTTHR” que define o número de </span><span class="f_CorpodoTexto" style="font-style: italic;">threads</span><span class="f_CorpodoTexto"> que deverão ser executadas ao mesmo tempo pelo Sistema.</span></p>
+<p class="p_Exemplo"><span class="f_Exemplo">Exemplo de utilização:</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Considere uma Base de Dados com 300 registros a efetuar a verificação da integridade e o parâmetro “MV_INTTHR” preenchido com “3” (três), configurado para executar três </span><span class="f_CorpodoTexto" style="font-style: italic;">threads</span><span class="f_CorpodoTexto"> simultaneamente. Observe o diagrama exemplificando como será efetuado o processamento da verificação.</span></p>
+<p class="p_Subtitulo" style="border-right: none; border-bottom: none; border-left: none;"><span class="f_Subtitulo">Procedimentos</span></p>
+<p class="p_CorpodoTexto"><span class="f_CorpodoTexto">Para acessar o processo de verificação:</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">1.</span></td><td><span class="f_Topicos">Selecione "Verificação" e após ler a descrição da rotina, clique em "Ok".</span></td></tr></table></div><div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">2.</span></td><td><span class="f_Topicos">Selecione as empresas que terão a base verificada e clique em "OK".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Ao iniciar o processo, será apresentada uma régua de progressão, indicando qual tabela está tendo seu conteúdo analisado.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Ao final da verificação, não existindo divergências, o processo apresentará mensagem informando que a base está íntegra.</span></p>
+<div style="text-align: justify; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 8px 0px 4px 38px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="19"><span style="font-size: 8pt; font-family: 'Verdana'; color: #515151;">3.</span></td><td><span class="f_Topicos">Clique em "</span><span class="f_Topicos" style="font-weight: bold;">OK</span><span class="f_Topicos">".</span></td></tr></table></div><p class="p_Conttopicos"><span class="f_Conttopicos">Caso existam divergências, o programa exibirá um relatório indicando-as.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Na opção Sintética, o relatório indicará quantas ocorrências não estão íntegras para cada relacionamento.</span></p>
+<p class="p_Conttopicos"><span class="f_Conttopicos">Na opção Analítica, o relatório apresentará todas as ocorrências que violam o relacionamento cadastrado. </span></p>
+
+</td></tr></table>
+
+</body>
+</html>
