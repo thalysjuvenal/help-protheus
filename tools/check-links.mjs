@@ -69,12 +69,16 @@ if (ATUALIZAR) {
   console.log(`baseline atualizado: ${atual.size} quebras pré-existentes registradas`);
 }
 
+// Todas as contagens abaixo saem do conjunto deduplicado `atual`, nunca do array bruto
+// `quebrados`. Misturar os dois produz linha de diagnóstico impossível.
+const jaNoBaseline = [...atual].filter(q => baseline.has(q)).length;
+
 const relatorio = [
   `referências checadas: ${refsChecadas}`,
   `caixa errada (quebra no Linux): ${caixaErrada.length}`,
   ...caixaErrada.slice(0, 200),
-  `inexistentes (total): ${quebrados.length}`,
-  `  destes, já no baseline: ${quebrados.length - novos.length}`,
+  `inexistentes: ${atual.size} únicos (${quebrados.length} ocorrências)`,
+  `  destes, já no baseline: ${jaNoBaseline}`,
   `  NOVOS (barram publicação): ${novos.length}`,
   ...novos.slice(0, 200),
   `consertados desde o baseline: ${sumidos.length}`,

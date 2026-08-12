@@ -1,6 +1,6 @@
 referências checadas: 495788
 caixa errada (quebra no Linux): 0
-inexistentes (total): 36516
-  destes, já no baseline: 36516
+inexistentes: 36357 únicos (36516 ocorrências)
+  destes, já no baseline: 36357
   NOVOS (barram publicação): 0
 consertados desde o baseline: 0
