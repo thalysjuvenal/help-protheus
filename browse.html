@@ -10,20 +10,30 @@
 <div class="portal-wrap">
 
   <p><a href="index.html">← Início</a></p>
+  <main>
   <h1>Todas as rotinas</h1>
 
   <p>
+    <label for="filtro">Filtrar por código ou título</label><br />
     <input id="filtro" class="busca-grande" type="search" autocomplete="off"
-           placeholder="Filtrar por código ou título…" />
+           placeholder="Ex.: MATA010 ou romaneio" />
   </p>
   <p>
     <label>Módulo <select id="f-modulo"><option value="">todos</option></select></label>
     <label>Tipo <select id="f-tipo"><option value="">todos</option></select></label>
-    <span id="contagem"></span>
+    <span id="contagem" aria-live="polite"></span>
   </p>
 
-  <table class="rotinas"><tbody id="lista"></tbody></table>
+  <table class="rotinas">
+    <thead>
+      <tr><th scope="col">Código</th><th scope="col">Título</th>
+          <th scope="col">Módulo</th><th scope="col">Tipo</th></tr>
+    </thead>
+    <tbody id="lista" aria-live="polite"></tbody>
+  </table>
   <p><button id="mais" hidden>Mostrar mais</button></p>
+  <noscript><p>Esta listagem depende de JavaScript para carregar as 6.347 rotinas.</p></noscript>
+  </main>
 
 </div>
 <script src="portal.js" data-pagina="browse"></script>

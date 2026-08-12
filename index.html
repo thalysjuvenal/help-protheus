@@ -19,15 +19,19 @@
     Todos os direitos sobre o texto e as imagens permanecem da TOTVS.
   </div>
 
+  <main>
   <label for="q"><strong>Buscar em todo o acervo</strong></label>
   <input id="q" class="busca-grande" type="search" autocomplete="off"
          placeholder="Digite um código (MATA010) ou um termo (romaneio, ponto eletrônico)…" />
-  <div id="resultados"></div>
+  <div id="resultados" aria-live="polite"></div>
 
   <h2>Navegar por módulo</h2>
   <div id="modulos" class="grade">Carregando…</div>
+  <noscript><p>A busca e a navegação por módulo dependem de JavaScript.
+    Sem ele, o acervo continua acessível em <a href="browse.html">lista A‑Z</a>.</p></noscript>
 
   <p><a href="browse.html">Ver todas as rotinas em lista A‑Z →</a></p>
+  </main>
 
 </div>
 <script src="portal.js" data-pagina="home"></script>

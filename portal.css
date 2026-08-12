@@ -38,6 +38,8 @@ body.portal { margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Robo
 .cartao b { display: block; }
 .cartao span { color: var(--fg-fraco); font-size: .9rem; }
 table.rotinas { width: 100%; border-collapse: collapse; }
+table.rotinas th { text-align: left; padding: .45rem .5rem; border-bottom: 2px solid var(--borda);
+  font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; color: var(--fg-fraco); }
 table.rotinas td { border-bottom: 1px solid var(--borda); padding: .45rem .5rem; vertical-align: top; }
 table.rotinas td:first-child { white-space: nowrap; font-family: ui-monospace, monospace; }
 #resultados mark { background: #ffe98a; }
