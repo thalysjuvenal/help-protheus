@@ -1,9 +1,18 @@
-const REF = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
+// Só atributos COM aspas.
+//
+// O ramo sem aspas (`([^\s>]+)`) parece defensivo — o HTML 4 permite valor sem aspas — mas
+// neste acervo ele só captura lixo. Medido no acervo inteiro: 1.877 casamentos sem aspas,
+// dos quais **zero** parecem arquivo web (`.htm`, `.html`, `.gif`, `.jpg`, `.css`, `.js`).
+// São fragmentos de JavaScript: `x.oSrc;`, `a[i];}}`, `x.src;` — o regex casa o `src =` de
+// uma atribuição JS e leva junto o que vier depois. Cada um vira uma linha de "arquivo
+// inexistente" no relatório, e 1.877 falsos positivos num gate de publicação corroem a
+// confiança nele até ninguém mais ler a saída.
+const REF = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
 
 /** Coleta todos os href/src de um HTML. */
 export function extrairRefs(html) {
   const achados = [];
-  for (const m of html.matchAll(REF)) achados.push(m[1] ?? m[2] ?? m[3] ?? '');
+  for (const m of html.matchAll(REF)) achados.push(m[1] ?? m[2] ?? '');
   return achados;
 }
 

@@ -7,8 +7,15 @@ test('extrai href e src', () => {
   assert.deepEqual(extrairRefs(html).sort(), ['default.css', 'page.gif', 'x.htm']);
 });
 
-test('aceita aspas simples e sem aspas', () => {
-  assert.deepEqual(extrairRefs("<img src='a.gif'><img src=b.gif>").sort(), ['a.gif', 'b.gif']);
+test('aceita aspas simples', () => {
+  assert.deepEqual(extrairRefs("<img src='a.gif'>"), ['a.gif']);
+});
+
+test('IGNORA atributo sem aspas — no acervo é só fragmento de JavaScript', () => {
+  // Medido no acervo inteiro: 1.877 casamentos sem aspas, ZERO parecendo arquivo web.
+  // O que o ramo sem aspas pegava era `src = x.oSrc;` e afins, virando falso positivo.
+  assert.deepEqual(extrairRefs('<script>if (x.src = y.oSrc; ) {}</script>'), []);
+  assert.deepEqual(extrairRefs('<img src=b.gif>'), []);
 });
 
 test('descarta esquemas não-locais e âncoras', () => {

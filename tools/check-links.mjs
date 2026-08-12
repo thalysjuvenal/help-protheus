@@ -42,15 +42,46 @@ for (const nome of fs.readdirSync(ACERVO)) {
   }
 }
 
+// ── Gate por comparação com baseline ────────────────────────────────────
+//
+// Sair com 1 diante de qualquer quebra torna o gate inútil aqui: o acervo original chega
+// com dezenas de milhares de links quebrados — só duas páginas mortas de índice de palavras
+// respondem por ~34.000 deles. Um gate que falha sempre é ignorado sempre, e aí para de
+// proteger. O que precisa barrar publicação é **quebra nova**: regressão nossa, ou caixa
+// errada (que funciona no macOS e dá 404 no Linux do Pages).
+//
+// Então: as quebras pré-existentes ficam num baseline versionado, e o gate compara.
+// Caixa errada nunca entra em baseline — ela é sempre nossa e sempre corrigível.
+const RAIZ_ = process.argv[2] ?? '.';
+const CAMINHO_BASELINE = path.join(RAIZ_, 'data', '_links-quebrados-conhecidos.txt');
+const ATUALIZAR = process.argv.includes('--atualizar-baseline');
+
+const atual = new Set(quebrados);
+const baseline = fs.existsSync(CAMINHO_BASELINE)
+  ? new Set(fs.readFileSync(CAMINHO_BASELINE, 'utf8').split('\n').filter(Boolean))
+  : new Set();
+
+const novos = [...atual].filter(q => !baseline.has(q));
+const sumidos = [...baseline].filter(q => !atual.has(q));
+
+if (ATUALIZAR) {
+  fs.writeFileSync(CAMINHO_BASELINE, [...atual].sort().join('\n') + '\n', 'utf8');
+  console.log(`baseline atualizado: ${atual.size} quebras pré-existentes registradas`);
+}
+
 const relatorio = [
   `referências checadas: ${refsChecadas}`,
   `caixa errada (quebra no Linux): ${caixaErrada.length}`,
   ...caixaErrada.slice(0, 200),
-  `inexistentes: ${quebrados.length}`,
-  ...quebrados.slice(0, 200),
+  `inexistentes (total): ${quebrados.length}`,
+  `  destes, já no baseline: ${quebrados.length - novos.length}`,
+  `  NOVOS (barram publicação): ${novos.length}`,
+  ...novos.slice(0, 200),
+  `consertados desde o baseline: ${sumidos.length}`,
 ].join('\n');
 
-fs.writeFileSync(path.join(process.argv[2] ?? '.', 'data', '_relatorio-links.txt'), relatorio, 'utf8');
+fs.writeFileSync(path.join(RAIZ_, 'data', '_relatorio-links.txt'), relatorio, 'utf8');
 console.log(relatorio.split('\n').slice(0, 60).join('\n'));
 
-process.exit(caixaErrada.length + quebrados.length > 0 ? 1 : 0);
+// Caixa errada e quebra nova barram; quebra pré-existente registrada, não.
+process.exit(caixaErrada.length + novos.length > 0 ? 1 : 0);
