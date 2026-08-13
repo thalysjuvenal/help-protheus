@@ -66,7 +66,7 @@ avgdm400_demurrage.htm → avgde150
 cdar011_int.htm → padrao_de_operacao_configuracao_de_relatorio_personalizado.htm
 csaa050_content_dyn.html → csaa050_op��o_grafico.htm
 csaa050_resultado_da_pesquisa.htm → csaa050_op%E7%E3o_grafico.htm
-csaa070_opção_reajuste.htm → gpea010_fun%E7ao
+csaa070_opção_reajuste.htm → gpea010_fun%E7ao
 ctba380_obrigatoriedade_do_fas_52.htm → us_gaap.htm
 ctba410.htm → ' + defaulttopic + '
 ctba410.htm → ctba410_lanc_encerramento.htm
