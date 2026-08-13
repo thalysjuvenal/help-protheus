@@ -4,3 +4,10 @@ Thumbs.db
 *.log
 tools/test/tmp/
 .superpowers/
+
+# Spec e plano de implementação ficam só na máquina local, por decisão do autor.
+# Eles registram as armadilhas medidas deste acervo — duas grafias de `_head(er)frame`,
+# a regra de ler/gravar em `latin1` (ler em `utf8` já destruiu 614 arquivos aqui),
+# o motivo do `</head>` injetado, e a diferença NFD/NFC entre disco e git.
+# Quem for mexer nos scripts de `tools/` deve pedir esses arquivos ao autor antes.
+docs/
